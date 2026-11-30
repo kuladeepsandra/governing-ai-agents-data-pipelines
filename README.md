@@ -1,7 +1,7 @@
-# AI-Native Data Platforms: supplementary artefacts
+# Governing AI Agents That Change Production Data Pipelines: supplementary artefacts
 
-Supplementary material for the authors' article on governing LLM agents that change
-production data platforms (K. Sandra, A. Ramesh Kumar, T. Gankidi, K. Bhusanurmath, and
+Supplementary material for the article "Governing AI Agents That Change Production
+Data Pipelines" (K. Sandra, A. Ramesh Kumar, T. Gankidi, K. Bhusanurmath, and
 P. Maganur), submitted for publication, 2026.
 
 The repository contains every checkable artefact described in the paper: the three
