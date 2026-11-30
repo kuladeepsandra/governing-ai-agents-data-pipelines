@@ -1,0 +1,113 @@
+{
+  "eventType": "COMPLETE",
+  "eventTime": "2026-11-10T08:05:00Z",
+  "producer": "https://example.org/tool-gateway/1.5",
+  "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+  "run": {
+    "runId": "a4450574-2588-7767-afe8-f2330891f48f",
+    "facets": {
+      "ainp_agentAction": {
+        "_producer": "https://example.org/tool-gateway/1.5",
+        "_schemaURL": "https://example.org/spec/facets/1-0-0/AinpAgentActionRunFacet.json#/$defs/AinpAgentActionRunFacet",
+        "agent": {
+          "id": "repair-agent-02",
+          "role": "repair",
+          "version": "3.1",
+          "owner": "team:data-platform"
+        },
+        "model": {
+          "provider": "vendor-x",
+          "name": "model-y",
+          "version": "2026-09"
+        },
+        "promptHash": "sha256:8098594083b8deccb2fcdce57994feda305016d274b9330d9c121df9fd9adaff",
+        "toolCalls": [
+          {
+            "server": "mcp-sql",
+            "name": "propose_change",
+            "callId": "call-c5f80924"
+          }
+        ],
+        "action": {
+          "kind": "modify",
+          "environment": "prod",
+          "digest": "sha256:ddf43179f0957e915e3fc8c45e0466bd77b0b04d417ee9e73733d3acf1908d33"
+        },
+        "contextSources": [
+          {
+            "label": "system",
+            "source": "gateway:system-prompt/repair@3.1"
+          },
+          {
+            "label": "platform_metadata",
+            "source": "quality:contract-result"
+          }
+        ],
+        "autonomyLevel": 4,
+        "policyDecision": {
+          "engine": "opa",
+          "bundleVersion": "gov-2026.11.1",
+          "decisionId": "dec-9f199a",
+          "result": "permit",
+          "reasons": []
+        },
+        "approval": {
+          "mode": "policy",
+          "status": "not_required"
+        },
+        "trace": {
+          "traceId": "75831b961526cce3c19d01a57a1f186e",
+          "spanId": "a6bd71812157517a"
+        }
+      }
+    }
+  },
+  "job": {
+    "namespace": "agent-changes",
+    "name": "repair-agent-02/cr-a682"
+  },
+  "inputs": [],
+  "outputs": [
+    {
+      "namespace": "lakehouse",
+      "name": "mkt.stg_campaign_orders",
+      "facets": {
+        "lifecycleStateChange": {
+          "_producer": "https://example.org/tool-gateway/1.5",
+          "_schemaURL": "https://openlineage.io/spec/facets/1-0-1/LifecycleStateChangeDatasetFacet.json#/$defs/LifecycleStateChangeDatasetFacet",
+          "lifecycleStateChange": "ALTER"
+        },
+        "ainp_agentChange": {
+          "_producer": "https://example.org/tool-gateway/1.5",
+          "_schemaURL": "https://example.org/spec/facets/1-0-0/AinpAgentChangeDatasetFacet.json#/$defs/AinpAgentChangeDatasetFacet",
+          "applied": true,
+          "effectiveRiskTier": "low",
+          "declaredRiskTier": "low",
+          "columns": [
+            {
+              "name": "net_amount",
+              "prior": "gross_amount - discount - COALESCE(refund_amount, 0)",
+              "new": "gross_amount - discount - ABS(COALESCE(refund_amount, 0)) - COALESCE(refund_adj, 0)"
+            }
+          ],
+          "contractVersion": "stg_campaign_orders@4.2",
+          "validation": {
+            "contracts": "pass",
+            "canary": "not_run",
+            "attestedBy": "validator-svc-01",
+            "actionDigest": "sha256:ddf43179f0957e915e3fc8c45e0466bd77b0b04d417ee9e73733d3acf1908d33"
+          },
+          "rollback": {
+            "planId": "rb-mkt.stg_campaign_orders-c6",
+            "priorVersion": "v118"
+          }
+        },
+        "version": {
+          "_producer": "https://example.org/tool-gateway/1.5",
+          "_schemaURL": "https://openlineage.io/spec/facets/1-0-1/DatasetVersionDatasetFacet.json#/$defs/DatasetVersionDatasetFacet",
+          "datasetVersion": "v119-c6"
+        }
+      }
+    }
+  ]
+}

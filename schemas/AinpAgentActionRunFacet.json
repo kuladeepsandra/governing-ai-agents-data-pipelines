@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/spec/facets/1-0-0/AinpAgentActionRunFacet.json",
+  "$defs": {
+    "AinpAgentActionRunFacet": {
+      "allOf": [
+        { "$ref": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunFacet" },
+        {
+          "type": "object",
+          "required": ["agent", "model", "promptHash", "toolCalls", "action",
+                       "contextSources", "autonomyLevel", "policyDecision",
+                       "approval", "trace"],
+          "properties": {
+            "agent": {
+              "type": "object",
+              "required": ["id", "role"],
+              "properties": {
+                "id": { "type": "string" },
+                "name": { "type": "string" },
+                "version": { "type": "string" },
+                "role": { "enum": ["planner", "builder", "validator",
+                                   "operator", "repair", "steward"] },
+                "owner": { "type": "string" }
+              }
+            },
+            "model": {
+              "type": "object",
+              "required": ["provider", "name", "version"],
+              "properties": {
+                "provider": { "type": "string" },
+                "name": { "type": "string" },
+                "version": { "type": "string" }
+              }
+            },
+            "promptHash": { "type": "string", "pattern": "^sha256:[a-f0-9]{64}$" },
+            "toolCalls": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["name", "callId"],
+                "properties": {
+                  "server": { "type": "string" },
+                  "name": { "type": "string" },
+                  "callId": { "type": "string" }
+                }
+              }
+            },
+            "action": {
+              "type": "object",
+              "required": ["kind", "environment", "digest"],
+              "properties": {
+                "kind": { "enum": ["read", "create", "modify", "annotate", "destructive"] },
+                "environment": { "enum": ["prod", "nonprod"] },
+                "digest": { "type": "string", "pattern": "^sha256:[a-f0-9]{64}$" }
+              }
+            },
+            "contextSources": {
+              "description": "Origin labels of every content item in the agent context when it proposed the action. Set by the tool gateway, never by the agent. Labels are inherited across agent hand-offs.",
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["label", "source"],
+                "properties": {
+                  "label": { "enum": ["user", "system", "platform_metadata", "retrieved_data"] },
+                  "source": { "type": "string" },
+                  "inheritedFrom": { "type": "string", "description": "runId of the agent run whose output carried this label" }
+                }
+              }
+            },
+            "autonomyLevel": { "type": "integer", "minimum": 0, "maximum": 5 },
+            "policyDecision": {
+              "type": "object",
+              "required": ["engine", "bundleVersion", "decisionId", "result"],
+              "properties": {
+                "engine": { "type": "string" },
+                "bundleVersion": { "type": "string" },
+                "decisionId": { "type": "string" },
+                "result": { "enum": ["permit", "deny", "escalate"] },
+                "reasons": { "type": "array", "items": { "type": "string" } }
+              }
+            },
+            "approval": {
+              "type": "object",
+              "required": ["mode", "status"],
+              "properties": {
+                "mode": { "enum": ["policy", "human", "two_person"] },
+                "status": { "enum": ["approved", "rejected", "pending", "not_required"] },
+                "approverRefs": { "type": "array", "items": { "type": "string" } },
+                "approvedAt": { "type": "string", "format": "date-time" },
+                "signatureRef": { "type": "string" },
+                "verified": { "type": "boolean" },
+                "actionDigest": { "type": "string" }
+              }
+            },
+            "trace": {
+              "type": "object",
+              "required": ["traceId", "spanId"],
+              "properties": {
+                "traceId": { "type": "string", "pattern": "^[a-f0-9]{32}$" },
+                "spanId": { "type": "string", "pattern": "^[a-f0-9]{16}$" }
+              }
+            }
+          }
+        }
+      ],
+      "type": "object"
+    }
+  },
+  "type": "object",
+  "properties": {
+    "ainp_agentAction": { "$ref": "#/$defs/AinpAgentActionRunFacet" }
+  }
+}

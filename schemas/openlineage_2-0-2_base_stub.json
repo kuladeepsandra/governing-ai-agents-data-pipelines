@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openlineage.io/spec/2-0-2/OpenLineage.json",
+  "$comment": "Local stub for offline validation. Contains only the BaseFacet, RunFacet, JobFacet and DatasetFacet definitions, transcribed from the published OpenLineage 2-0-2 specification (spec/OpenLineage.json on the OpenLineage main branch, read 2026-11-29). Replace with the published file for production use.",
+  "$defs": {
+    "BaseFacet": {
+      "type": "object",
+      "properties": {
+        "_producer": { "type": "string", "format": "uri" },
+        "_schemaURL": { "type": "string", "format": "uri" }
+      },
+      "additionalProperties": true,
+      "required": ["_producer", "_schemaURL"]
+    },
+    "RunFacet": { "type": "object", "allOf": [{ "$ref": "#/$defs/BaseFacet" }] },
+    "JobFacet": {
+      "type": "object",
+      "allOf": [
+        { "$ref": "#/$defs/BaseFacet" },
+        { "type": "object", "properties": { "_deleted": { "type": "boolean" } } }
+      ]
+    },
+    "DatasetFacet": {
+      "type": "object",
+      "allOf": [
+        { "$ref": "#/$defs/BaseFacet" },
+        { "type": "object", "properties": { "_deleted": { "type": "boolean" } } }
+      ]
+    }
+  }
+}

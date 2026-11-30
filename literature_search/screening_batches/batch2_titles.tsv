@@ -1,0 +1,543 @@
+openalex_id	year	title
+W7153476325	2026	Lineage Collapse and the Birth of the Ungoverned Coalition: The quiet physics behind multi-agent manipulation — and the real-world incident that revealed the shape of the threat.
+W7153556177	2026	Creative Lineage: Deterministic Attribution and Budget-Preserving Multi-Generational Royalty Distribution in Autonomous AI Agent Economies
+W7154486941	2026	HDP-P: Human Delegation Provenance for Physical AI Agents
+W7152991664	2026	Nuro: Non-Stationary Optimization of Epistemic Artifacts Under Provenance-Preserving Compositional Constraints in Agentic Runtime Environments
+W7152699344	2026	The Three-Plane Blind Spot: Why Enterprise Security Cannot See AI Agents and a Telemetry-Based Approach to Observability
+W7151308873	2026	Beyond Observability: The Case for Belief State Forensics in Autonomous LLM Agents
+W7151009866	2026	Pre/Post Change Observability for LLM Agentic Systems: A Quasi-Experimental Design for Measuring Architectural Impact
+W7154276789	2026	Uncertainty-Aware Policy Optimization for Robust Multi-Agent Decision Making under Partial Observability
+W7147140810	2026	Artifact for "Safeguarding LLM Agents from Misalignment through Provenance Analysis"
+W7167702942	2026	Decision letter for "Chronology of multi-agent interactions for provenance of evolving information"
+W7167687320	2026	Author response for "Chronology of multi-agent interactions for provenance of evolving information"
+W7143535413	2026	HDP: A Lightweight Cryptographic Protocol for Human Delegation Provenance in Agentic AI Systems
+W7141597065	2026	Equipping Agents with "Perspective Glasses": Mitigating Blind Exploration via Dynamic Observability for Issue Resolution
+W7147581115	2026	The Observability Gap: Why Output-Level Human Feedback Fails for LLM Coding Agents
+W7140886509	2026	Agenity: Infrastructure for Persistent Autonomous AI Agents with Identity, Memory, Skills, and Lineage
+W7151471688	2026	A Dataset Capturing Decision Processes, Tool Interactions and Provenance Links in Autonomous AI Agents
+W7140073380	2026	Factored planning in partially observable and deterministic multi-agent domains
+W7140204812	2026	Launcher Attrition Dominates Command Architecture: Agent-Based Analysis of IRGC Missile C2 Degradation, with Phase II Residual-Force C2 Observability Extension
+W7140285860	2026	Agent-Sentry: Bounding LLM Agents via Execution Provenance
+W7140291234	2026	Observable Channels, Not Just Storage: Evaluating Privacy Leakage in LLM Agent Pipelines
+W7140176358	2026	Observable Social Life Spaces: Exploring User Interpretations of agent-side life context in human-agent interaction
+W7140194485	2026	Reasoning Provenance for Autonomous AI Agents: Structured Behavioral Analytics Beyond State Checkpoints and Execution Traces
+W7139978847	2026	Distributed Causal Memory for Multi-Agent AI Systems: A Hybrid Architecture Combining Semantic Retrieval, Causal Graph Storage, Provenance Tracking, and Confidence-Weighted Reconciliation
+W7139982442	2026	PRISM: A Pointer-Based Provenance Memory Architecture with Architectural Content Firewall for Goal-Coherent Multi-Agent Artificial Intelligence
+W7139989348	2026	A YAML-Driven Metaprompt Orchestration Framework for Governance-Aligned, Attribution-Enforced Automated Research Workflows: Integrating NIST AI RMF, ISO/IEC 42001, ORCID, and DOI Provenance in Agentic AI Systems
+W7139999825	2026	AGENTIC AI ARCHITECTURE: THE ROLE OF DETERMINISTIC OUTPUTS AND OBSERVABILITY IN ENSURING SYSTEM RELIABILITY
+W7139921609	2026	Veritas-RPM: Provenance-Guided Multi-Agent Reference Architecture for Remote Patient Monitoring (v1.1.1)
+W7139916433	2026	The Provenance Paradox in Multi-Agent LLM Routing: Delegation Contracts and Attested Identity in LDP
+W7135070226	2026	Mutual observability determines when precedent is moralized in multi-agent coordination games
+W7134985442	2026	hauntty: Stateful, observable shell sessions for LLM agents
+W7167690174	2026	Review for "Chronology of multi-agent interactions for provenance of evolving information"
+W7155409088	2026	Assertion-Conditioned Compliance: A Provenance-Aware Vulnerability in Multi-Turn Tool-Calling Agents
+W7153288600	2026	Bidirectional Communication-Based Sequential Decision-making Model for Multi-agent Systems in Partially Observable Environments
+W7131874252	2026	Observer Construction Under Observability Constraints: Conditional Requirements for Contamination Detection in Adaptive Multi-Agent Systems
+W7131664541	2026	Structural Observability and Governable Agentic AI : A Foundational Framework for Closure-Resilient Systems
+W7131672112	2026	Detecting AI Memory Poisoning from Observable Behavior: Behavioral Shadow Inference, Semantic Intent Decomposition, and Three-Tier Agentic Remediation
+W7134069801	2026	Continuous Evaluation & Observability for Enterprise AI Agents: A Unified Framework for LLM and ML Systems
+W7131209147	2026	Self-Consistent Misalignment: Observability Constraints and Structural Consequences in Adaptive Multi-Agent Systems
+W7134840754	2026	Autonomous Privacy Observability - An AI Agentic Framework for Real-Time Detection of CCPA and GPC Non-Compliance in Dynamic Web Frontends
+W7131118139	2026	ARGUS: A Debate-Native Multi-Agent Architecture for Evidence-Based Reasoning with Calibrated Uncertainty Quantification, End-to-End Provenance Tracking, and the CRUX Protocol
+W7130847887	2026	PIC Standard: Provenance & Intent Contracts for AI Agent Action Safety
+W7130508049	2026	Investigating the impact of macrophage lineage on atherosclerotic plaque development using an agent-based model
+W7131075195	2026	From Lossy to Verified: A Provenance-Aware Tiered Memory for Agents
+W7130577059	2026	When LLM Agent Teams Fail at Topological Spatial Reasoning Under Partial Observability - Appendix
+W7131098691	2026	Observability in Large-Scale Multi-Agent Ecosystems: Coordination, Emergence, and Failure Modes
+W7129289796	2026	AgentTelemetry: Towards Unified Observability for Autonomous AI Agent Systems
+W7128919945	2026	Agent Ontogeny & Lineage Physics (AOLP): A Developmental Law Framework for Artificial Intelligence
+W7163807062	2026	From Signals to Root Cause: A Systems Architecture for Agentic AI in Observability
+W7128547703	2026	Role-Aware Ego-Centric Graph Attention Networks for Heterogeneous Multi-Agent Quadrotor Navigation in Partially Observable 3D Environments
+W7128375030	2026	Addressing hallucinations in generative AI agents using observability and dual memory knowledge graphs
+W7128697492	2026	AgentTrace: A Structured Logging Framework for Agent System Observability
+W7130933599	2026	Dragons as Hazard Agents: A Provenance-Gated Geomythological Test of Volcanic/Chasm Motif Clustering
+W7127948403	2026	CCTD-MARL: Coupled Communication-Task Decoupling Framework for Multi-Agent Systems Under Partial Observability
+W7154595572	2026	An Explanation Topos: Requesting Knowledge Provenance and Consistency in Multi-Agent Systems
+W7127606055	2026	General Agents Contain World Models, even under Partial Observability and Stochasticity
+W7127089189	2026	Observable-Only Proof-Carrying Autonomy (OOPCA): Audit Compression and Hybrid Proof/Replay Gating for No-Meta Agents
+W7127065869	2026	Agent Lineage Protocol (ALP): A Governance Framework for Agent-to-Agent Interaction
+W7127592263	2026	Agentic Observability: Automated Alert Triage for Adobe E-Commerce
+W7126244966	2026	GemachDAO (GitHub Organization): On-Chain Agent Infrastructure, Governance Contracts, and the Gemach D.A.T.A. I Research Lineage (Founding Proof: Create gemach.sol, 2021-06-13)
+W7125802812	2026	Adversarial Participation Without a Judge: Fail-Closed Containment for No-Meta, Observable-Only Agents
+W7124837649	2026	The Judgment Infrastructure Gap Making Judgment Delegation Observable and Auditable in Agentic AI Systems
+W7125112452	2026	Judgment Delegation Protocols for Agentic AI Systems From Best-Practice Checklists to Observable Responsibility Chains
+W4378501850	2026	Computing Universal Plans for Partially Observable Multi-Agent Routing Using Answer Set Programming
+W7119483368	2026	Observable-Only Audit Gate for Non-Markovian Components in AI Agents under Partial Logging
+W7137846370	2026	Grounding Enterprise Data for Agentic AI: A Semantic Approach to Vertical Data Lineage using Small Language Models
+W7118485600	2026	Hallucination-Aware Audit Gate (HAAG): Observable-Only Action Gating for AI Agents
+W7118568907	2026	Observability Gaps in Agentic AI Decision Chains: A Systematic Review of Cybersecurity Implications
+W7118906584	2026	MAESTRO: Multi-Agent Evaluation Suite for Testing, Reliability, and Observability
+W7122468292	2026	End-to-End Observability for Agentic RAG: OpenTelemetry Traces with TruLens and LangSmith
+W7123357305	2026	Policy Optimization in Multi-Agent Settings Under Partially Observable Environments
+W7124278214	2026	MACRO-LLM: LLM-Empowered Multi-Agent Collaborative Reasoning under Spatiotemporal Partial Observability
+W7131099196	2026	Enhancing Remote Desktop QoE: decomposing interactivity time through a dual-agent observability architecture
+W7133168127	2026	Deep reinforce learning for autonomous agent navigation under limited observability in grid-based environments with static and dynamic obstacles
+W7138839763	2026	Breaking the Observability Tax: Dynamic Resolution Anomaly Detection via Topology-Aware Active LLM Agents
+W7148183508	2026	Partial-observable air-ground target search with multi-agent reinforcement learning
+W7152626632	2026	Strengthening Cooperation via Addressing Persistent Blocking in Partially Observable Multi-Agent Path Finding
+W7160703743	2026	Public Synchrony Infrastructure for AI-Generated Applications: How Web3 Shared State Enables Interoperability, Provenance, and Agent Guardrails
+W7161586123	2026	Telemetry-Aware Agentic Runtime Stabilization Using FEA-Inspired Observability Abstractions and Selective Agentic Inference
+W7162098376	2026	Context Objects: A Temporal, Provenance-aware Memory Primitive for Enterprise AI Agents
+W7164991756	2026	PARSE: Provenance-Aware Retrieval Sanitization for Professional Domain LLM Agents
+W7166687811	2026	Lineage: A UMA2.0 Protocol Extension for Multi-Hop LLM Agent Delegation
+W7167872592	2026	Extending Event-Based Product Analytics to AI-Augmented Software : A Hybrid Framework with Agent Observability
+W7168271831	2026	STAMP: Provenance-Guided Credit Assignment for Deep Search Agents
+W7170058005	2026	AgentDebugX: An Open-Source Toolkit for Failure Observability, Attribution, and Recovery in LLM Agents
+W7170064589	2026	Design and Gradient-Free Adaptation of Compound LLM Agents in a Partially Observable Adversarial Networked Environment
+W7171356570	2026	CPL: A Context Processing Layer for Semantic Observability in Multi-Agent AI Systems
+W7171620987	2026	Six Months at the Edge of Agentic AI: What Production Systems Taught me about the Observability Gap Nobody is Measuring
+W7171662094	2026	Structured Performance Geometry and Observability for Agentic AI: The SOSM-10 Framework
+W7171679312	2026	Provenance-Bound Context Attestation and Deterministic Policy Authorization for Agentic AI Actions
+W7171729160	2026	HDP-P: Human Delegation Provenance for Physical AI Agents A Companion Specification to the Human Delegation Provenance Protocol (draft-helixar-hdp-agentic-delegation-00)
+W7171730227	2026	Context Compaction Provenance (CCP) Lab: Measuring Trust-Boundary Drift in LLM Agent Context Compaction
+W7171816179	2026	Beyond Intent Detection: Multi-Intent Reasoning And Execution In Agentic Observability Systems
+W7172018907	2026	Why One Agent Is Never Enough: A Multi-Agent Architecture for Infrastructure Observability
+W7203536148	2026	System-Level Observability for Agentic AI Systems: From Model Evaluation to System Assurance
+W7203996404	2026	Preventing Environmental-claim Misrepresentation in the European Union: An Exploratory, Partially Agent-based Comparison of Stylised Ex-post Supervision, Voluntary Pre-Screening, and Provenance-enabled Data Exchange
+W7207536430	2026	Lineage-Aware Memory Governance: A Derivation-Gated Framework for Privacy-Preserving Column-Level Access Control in Enterprise AI Agents
+W7212940915	2026	Both Sides of the Ledger: An Agent-Based Model of a Dual-Ledger Economy with Provenance-Verified Contribution
+W7213494525	2026	PACMI: Provenance-Aware Cascading Memory Invalidation for Long-Term LLM Agents
+W7213512630	2026	When Does Execution Provenance Help Agent Memory Retrieval?
+W7213635811	2026	AI Life A Mother-agent Architecture for Heritable, Lifelong and Evolutionary Agentic Systems From Platform Competition to Governed Agent Lineages, with Financial-Market Applications
+W7214680078	2026	Evidence-Aligned Tension 2.0 Observable State and Authority Control for Reasoning Agents
+W7214961948	2026	Tool-Observation Integrity in AI Agents: A Critical Survey of Validation, Provenance, and Execution Assurance
+W7218364853	2026	Bounded Delegation: Provenance-Aware Authorization For Autonomous Multi-Agent Systems
+W7220980754	2026	CAPE: Provenance-aware Semantic Authorization for Agentic Payments
+W7222344447	2026	MemeTrace: A Multimodal LLM-Based Agent for Safety-Aware Meme Provenance Analysis
+W7222596069	2026	Trustworthy Agentic Intelligence for Enterprise CRM: A Unified Architecture for Grounded AI, Predictive Decision Automation, Retrieval Augmentation, and End-to-End Observability
+W7223094260	2026	Causally Sound Memory Invalidation For Long-Horizon Software Engineering Agents: Transitive Constraints, Partial Observability, And Verification Budgets
+W7223673586	2026	Structured Federated Multi-Agent Reinforcement Learning for Partially Observable Multi-EV Charging Networks
+W7224363660	2026	Trust Cascade through Provenance Erasure: How Multi-Agent Delegation Breaks Single-Agent Safety
+W7224995520	2026	Cloud Sentinel-AI: An Explainable Behavioral-Provenance and Self-Healing Security Framework for Autonomous AI Agents in Multi-Cloud Environments
+W7234665225	2026	Visualizing provenance in agentic and collaborative settings
+W7238797069	2026	Observability and Auditability of Autonomous Agent Decisions in Production Infrastructure
+W7239744642	2026	Telling Villain Bots from Benign Agents: Identity-Aware Host Telemetry Baselines, Process-Lineage Attestation, and Deceptive Loop Disruption
+W7137960671	2025	Agentic AI for Autonomous Defense in Software Supply Chain Security: Beyond Provenance to Vulnerability Mitigation
+W7138071996	2025	Cross-Agent Multimodal Provenance-Aware Framework for Robust Prompt Injection Defense in Large Language and Vision-Language Models
+W7116406697	2025	SIMOOB: A Lightweight Container-Based Observability Agent for Metrics and Log Monitoring in Modern Cloud Environments
+W7116909775	2025	Verifiability-First Agents: Provable Observability and Lightweight Audit Agents for Controlling Autonomous LLM Systems
+W7131881308	2025	Enterprise Memory Architecture for Agentic AI (EMA 2): A Policy-Aware, Provenance-First, Multi-Tier Memory Stack for Long-Horizon Agents
+W7148615486	2025	Towards Building Trustworthy Data Provenance for Agentic Workflows
+W7114996742	2025	The Agentic Trust Graph (ATG): Identity, Lineage, and Conflict as First-Class Graph Primitives
+W7114908575	2025	Agentic Trust Graph (ATG): A Foundational Framework for Identity, Trust Edges, and Verification Lineage in Autonomous Systems
+W7134200600	2025	Optimizing Agentic Code Generation: Cost Efficiency, Observability and Orchestration
+W4416683942	2025	A Hybrid Multi-Agent Reinforcement Learning Framework for Decentralised Search-And-Interact Tasks Under Partial Observability
+W4416582588	2025	Multi-Agent Off-Policy Actor-Critic Reinforcement Learning for Partially Observable Environments
+W4416407150	2025	MARL-CC: A Mathematical Framework forMulti-Agent Reinforcement Learning in ConnectedAutonomous Vehicles: Addressing Nonlinearity,Partial Observability, and Credit Assignment forOptimal Control
+W7106340938	2025	MAIF: Enforcing AI Trust and Provenance with an Artifact-Centric Agentic Paradigm
+W7125908856	2025	Watson: A Cognitive Observability Framework for the Reasoning of LLM-Powered Agents
+W4416004498	2025	LLM Agents for Interactive Workflow Provenance: Reference Architecture and Evaluation Methodology
+W7127155928	2025	DataLineage RCA: Root Cause Diagnosis for Data Lineage Issues Using Large Language Model-Based Agents
+W7134886164	2025	Multi-Agent Framework for Controllable and Protected Generative Content Creation: Addressing Copyright and Provenance in AI-Generated Media
+W7126026791	2025	A Hierarchical Multi-Agent Reinforcement Learning Approach for Adaptive Observability
+W4415870062	2025	Enterprise AI Agents Observability and Evaluation: A Conceptual Framework for Responsible Deployment in Business Ecosystems.
+W4416850554	2025	Typhi Mykrobe: fast and accurate lineage identification and antimicrobial resistance genotyping directly from sequence reads for the typhoid fever agent Salmonella Typhi
+W4415442475	2025	Operationalizing Agentic AI in Enterprise Delivery: Observability Conscience, Autonomy Gates, and Shared Delivery Pipelines
+W4414688275	2025	AgentSight: System-Level Observability for AI Agents Using eBPF
+W7214069565	2025	TELEOS: VALUE-AWARE ADAPTIVE TELEMETRY FOR PRIVACY-CONSTRAINED AND CAUSALLY USEFUL OBSERVABILITY IN AGENTIC AI SYSTEMS
+W4414789145	2025	Robust, Observable, and Evolvable Agentic Systems Engineering: A Principled Framework Validated via the Fairy GUI Agent
+W4414437911	2025	Counting Agents in Partially Observable Stochastic Games
+W4416257743	2025	Context Lineage Assurance for Non-Human Identities in Critical Multi-Agent Systems
+W4415254068	2025	Mind the Gap: Comparing Model- vs Agentic-Level Red Teaming with Action-Graph Observability on GPT-OSS-20B
+W7203634675	2025	Semantic Observability for Autonomous Telecom Operations Using Graph Reasoning and Multi-Agent Decision Validation
+W4414271572	2025	Observability Analysis on Discrete-Time Matrix-Weighted Multi-Agent Systems
+W4414898436	2025	PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows
+W4413358490	2025	Simurgh: Multi-Agent Adversarial Benchmarking for Proactive Microservice Observability
+W4417413621	2025	Situating AI Agents in their World: Aspective Agentic AI for Dynamic Partially Observable Information Systems
+W7137905706	2025	Advancing LLM Agents for Code Generation: Observability, Orchestration, Reliable Performance
+W4414148097	2025	Integrating AI-Powered Data-Lineage Agents with Graph Databases for Enhanced Pipeline Transparency
+W4412730404	2025	LEVERAGING METADATA, LINEAGE, AND AI AGENTS FOR INTELLIGENT REFACTORING IN CLOUD MIGRATIONS
+W4412507818	2025	POSGGym: a library for decision-theoretic planning and learning in partially observable, multi-agent environments
+W4412081559	2025	CSMAAC: Multi-Agent Reinforcement Learning Based Flight Control in Partially Observable Multi-UAV Assisted Crowd Sensing Systems
+W7221580455	2025	Observability and Fault-Tolerance Techniques for LLM-Agent Pipelines: A Systematic Comparison with Traditional Microservice Architectures
+W7124292951	2025	Networked Agents in the Dark: Team Value Learning under Partial Observability
+W7124356305	2025	On Diffusion Models for Multi-Agent Partial Observability: Shared Attractors, Error Bounds, and Composite Flow
+W7140062881	2025	Multi-agent reinforcement learning for locally observable cooperative systems with acyclic dependence structure
+W4410397924	2025	An Intention-Aware Agent Framework for Multi-Agent Decentralized Partially Observable Environments
+W4410211284	2025	AI-Powered Data Observability & Governance Agent for Cloud Analytics: Transforming Enterprise Data Management
+W7236522606	2025	MA$^2$E: Addressing Partial Observability in Multi-Agent Reinforcement Learning with Masked Auto-Encoder
+W7203993500	2025	TRACEABILITY AND LINEAGE: LINKING AGENT ACTIONS TO A HUMAN SPONSOR
+W4409703278	2025	Laplacian Controllability and Observability of Multi-Agent Systems: Recent Advances in Tree Graphs
+W4414828542	2025	Belief States for Cooperative Multi-Agent Reinforcement Learning under Partial Observability
+W4409172999	2025	TMAC: a Transformer-based partially observable multi-agent communication method
+W4408355388	2025	Multi-Agent Reinforcement Learning in Partially Observable Environments Using Social Learning
+W4409233857	2025	Eastern and western lineages of Leucotaraxis argenticollis (Diptera: Chamaemyiidae), a biological control agent for Adelges tsugae (Hemiptera: Adelgidae), are capable of hybridization in the laboratory
+W4407939416	2025	Optimizing Performance in Complex Systems: The Role of AI Agents in Observability
+W4407205740	2025	Asynchronous multi-agent deep reinforcement learning under partial observability
+W4407107670	2025	Enhanced Observability in Microservices with Agentic LLMs
+W4406612964	2025	Multiple Unmanned Aerial Vehicle Collaborative Target Search by DRL: A DQN-Based Multi-Agent Partially Observable Method
+W4410152898	2025	Relationship Between the Number of Agents and Sparse Observability Index
+W7106469384	2025	Autonomous Decision-Making for Federated Satellite Systems: A Decentralized Multi-Agent Deep Reinforcement Learning Approach in Partially Observable Dynamic Environments
+W7106848740	2025	From Models to Agents: Experiment Tracking & Observability in the LLM Era
+W7116388406	2025	A Theory of Distributed Military Artificial Intelligence: Coherence-Constrained Multi-Agent Reinforcement Learning under Partial Observability and Communication
+W7116408827	2025	A Rigorous Safety Framework for Distributed Multi-Agent Systems under Partial Observability
+W7221845498	2024	Autonomous Metadata Lineage Reconstruction Using Multi-Agent AI Systems
+W4411206374	2024	SELF-HEALING ENTERPRISE DATA PLATFORMS USING AGENTIC AI: AN AUTONOMOUS FRAMEWORK FOR PIPELINE OBSERVABILITY, ROOT-CAUSE DIAGNOSIS, AND INTELLIGENT INCIDENT REMEDIATION
+W4405269769	2024	Teaching Coordination to Selfish Learning Agents in Resource-Constrained Partially Observable Markov Games
+W4408401080	2024	Observability of Two-Time-Scale Multi-Agent Systems with Antagonistic Interactions
+W4405382983	2024	Correction: SODplex, a Series of Hierarchical Multiplexed Real-Time PCR Assays for the Detection and Lineage Identification of Phytophthora ramorum, the Causal Agent of Sudden Oak Death and Sudden Larch Death
+W4404987013	2024	PIANIST: Learning Partially Observable World Models with LLMs for Multi-Agent Decision Making
+W4404557487	2024	Engineering and characterization of Hu3A4: A novel humanized antibody with potential as a therapeutic agent against myeloid lineage leukemias
+W4404389496	2024	AgentOps: Enabling Observability of LLM Agents
+W4404096162	2024	More Like Real World Game Challenge for Partially Observable Multi-agent Cooperation
+W4403359697	2024	Centralized Stochastic Multi-agent Pathfinding Under Partial Observability
+W4402093917	2024	Identification of new phylogenetic lineage of Lasiodiplodia causing leaf spot and tip necrosis causing agent on Aloe vera in Sri Lanka and screening eco-friendly control measures
+W4400703139	2024	LLaMAR: Long-Horizon Planning for Multi-Agent Robots in Partially Observable Environments
+W4402353832	2024	Designing Reliable Navigation Behaviors for Autonomous Agents in Partially Observable Grid-world Environments
+W4399474833	2024	A method for automatically reorganizing the structure of multi-agent systems in a complex, partially observable, dynamic environment
+W4399390474	2024	Assisting Users in Privacy Conflicts with Partially Observable Multi-Agent Reinforcement Learning
+W4399151431	2024	Ontology-Enhanced Decision-Making for Autonomous Agents in Dynamic and Partially Observable Environments
+W4391416978	2024	Multi-Agent Coordination for a Partially Observable and Dynamic Robot Soccer Environment with Limited Communication
+W4401414918	2024	POAQL: A Partially Observable Altruistic Q-Learning Method for Cooperative Multi-Agent Reinforcement Learning
+W7124255902	2024	Shield Decentralization for Safe Reinforcement Learning in General Partially Observable Multi-Agent Environments
+W4395659382	2024	Multi-agent reinforcement learning for partially observable cooperative systems with acyclic dependence structure
+W4394982298	2024	Partially observable deep reinforcement learning for multi-agent strategy optimization of human-robot collaborative disassembly: A case of retired electric vehicle battery
+W4404294844	2024	An Uncertainty Decision Model for Partial Observable Agents by Dynamically Sharing Group Utilities
+W4393199587	2024	Modeling and reinforcement learning in partially observable many-agent systems
+W4393199726	2024	Model-free reinforcement learning for motion planning of autonomous agents with complex tasks in partially observable environments
+W4393147164	2024	Decentralized Monte Carlo Tree Search for Partially Observable Multi-Agent Pathfinding
+W4392964105	2024	Designing a Lightweight Network Observability Agent for Cloud Applications
+W4391169091	2024	Genome sequences of three genetic lineages of the fungus Nothophaeocryptopus gaeumannii, the causal agent of Swiss needle cast on Douglas-fir trees
+W4391117105	2024	The Observable Mind: Enabling an Autonomous Agent Sharing Its Conscious Contents Using a Cognitive Architecture
+W4415797253	2024	Long-Horizon Planning for Multi-Agent Robots in Partially Observable Environments
+W4390016069	2023	Gadolinium-Based Contrast Agents and Free Gadolinium Inhibit Differentiation and Activity of Bone Cell Lineages
+W4389833087	2023	EPPTA: Efficient partially observable reinforcement learning agent for penetration testing applications
+W4391022012	2023	Can Mean Field Game Equilibria Amongst Exchangeable Agents Survive Under Partial Observability of Their Competitors' States?
+W4391409186	2023	Transparency As Delayed Observability In Multi-Agent Systems
+W4392152285	2023	A Partially Observable Deep Multi-Agent Active Inference Framework for Resource Allocation in 6G and Beyond Wireless Communications Networks
+W4389233225	2023	Acute Leukemias of Ambiguous Lineage Have Durable Response to Hypomethylating Agents Plus Venetoclax in Older Patients
+W4391314041	2023	Decision letter for "EPPTA: Efficient partially observable reinforcement learning agent for penetration testing applications"
+W4391313981	2023	Author response for "EPPTA: Efficient partially observable reinforcement learning agent for penetration testing applications"
+W4387553211	2023	State and input observability of multi-agent systems: A necessary and sufficient condition
+W4389667574	2023	Learning Models of Adversarial Agent Behavior Under Partial Observability
+W7225194127	2023	Observability for Distributed CRM Architectures: Monitoring Salesforce, APIs, Middleware, Events, and AI Agents
+W4391314177	2023	Review for "EPPTA: Efficient partially observable reinforcement learning agent for penetration testing applications"
+W4386399500	2023	Model-free control synthesis of autonomous agents in partially observable and dynamic environments
+W4386322136	2023	When to Switch: Planning and Learning for Partially Observable Multi-Agent Pathfinding
+W4385768069	2023	Social Motivation for Modelling Other Agents under Partial Observability in Decentralised Training
+W4385068279	2023	Partially Observable Mean Field Multi-Agent Reinforcement Learning Based on Graph Attention Network for UAV Swarms
+W4385220109	2023	Mastering Stochastic Partially Observable Asymmetrical Multi-Agent Game with Rolling Horizon Evolution Algorithm
+W4383112356	2023	SACHA: Soft Actor-Critic With Heuristic-Based Attention for Partially Observable Multi-Agent Path Finding
+W4313598504	2023	Attention-Based Recurrence for Multi-Agent Reinforcement Learning under Stochastic Partial Observability
+W7238695170	2023	Partially Observable Multi-agent RL with (Quasi-)Efficiency: The Blessing of Information Sharing
+W7124318896	2023	Bayes-Adaptive Monte-Carlo Planning for Type-Based Reasoning in Large Partially Observable, Multi-Agent Environments
+W7124319857	2023	Towards Scalable and Robust Decision Making in Partially Observable, Multi-Agent Environments
+W3204399958	2023	Mixed Observable RRT: Multi-Agent Mission-Planning in Partially Observable Environments
+W7239689584	2023	Memory Gym: Partially Observable Challenges to Memory-Based Agents
+W4366283487	2023	Observability of Discrete-Time Two-Time-Scale Multi-Agent Systems with Heterogeneous Features under Leader-Based Architecture
+W4364351920	2023	Inverse agonists of retinoic acid receptor/retinoid X receptor signaling as lineage-specific antitumor agents against human adenoid cystic carcinoma
+W4379743839	2023	Reasoning about Non-Deterministic Observability and Hypothetical Action Occurrences in Multi-Agent Domains
+W4366818345	2023	Observability analysis of acoustic positioning for multi-agent underwater vehicles
+W4360994986	2023	Erratum to: Soft-HGRNs: Soft Hierarchical Graph Recurrent Networks for Multi-Agent Partially Observable Environments
+W4320919975	2023	Correction: Landmark based guidance for reinforcement learning agents under partial observability
+W4318823547	2023	SODplex, a Series of Hierarchical Multiplexed Real-Time PCR Assays for the Detection and Lineage Identification of Phytophthora ramorum, the Causal Agent of Sudden Oak Death and Sudden Larch Death
+W4317702945	2023	Quantum Reinforcement Learning: Analysis of the Influence of the Pqc Architecture, Q-Values and Observables on Agent Learning and Performance
+W4317733959	2023	Soft-HGRNs: soft hierarchical graph recurrent networks for multi-agent partially observable environments
+W4385258018	2023	Multi-Agent Partial Observable Safe Reinforcement Learning for Counter Uncrewed Aerial Systems
+W4389921764	2023	Enabling multi-agent UAV Search and target-finding in partially observable environments
+W4310724739	2022	A reactive power optimization partially observable Markov decision process with data uncertainty using multi-agent actor-attention-critic algorithm
+W4309346029	2022	Landmark based guidance for reinforcement learning agents under partial observability
+W7124426776	2022	Runtime Attestation and Provenance Tracking for Autonomous AI Agents: A Zero Trust Framework for Agentic Workflows
+W4297081632	2022	Provenance of life: Chemical autonomous agents surviving through associative learning
+W3174208054	2022	Many Agent Reinforcement Learning Under Partial Observability
+W4285040473	2022	Compartmental observability approach for the optimal transparency problem in multi-agent systems
+W4283375546	2022	POGEMA: Partially Observable Grid Environment for Multiple Agents
+W4288047836	2022	Observability based Path Planning for Multi-Agent Systems to aid Relative Pose Estimation
+W7124283705	2022	SIDE: State Inference for Partially Observable Cooperative Multi-Agent Reinforcement Learning
+W7124303578	2022	Exploration and Communication for Partially Observable Collaborative Multi-Agent Reinforcement Learning
+W4225409142	2022	Factored Beliefs for Machine Agents in Decentralized Partially Observable Markov Decision Processes
+W4226248647	2022	Controllability and observability of linear multi-agent systems over matrix-weighted signed networks
+W4213069849	2022	Experimental admixture among distinct lineages of Deladenus siricidicola, the biocontrol agent of Sirex noctilio
+W4205373322	2022	Monoclonal Antibody-Based Treatment and Other New Agents for B-Lineage Acute Lymphoblastic Leukemia
+W4319954107	2022	Macro-action-based multi-agent/robot deep reinforcement learning under partial observability
+W7235568065	2026	AgentShield Hybrid Runtime Firewall Architecture for Secure Tool Governance in Agentic Large Language Model Systems
+W7240240984	2026	From AI use to agentic delegation: Trust, autonomy, and accountability in service environments
+W7153530276	2026	Orchestrating Agentic AI in Program Management: Governance Frameworks for Autonomous Project Workflows
+W7240262751	2026	Predictive governance of agentic city digital twins through a Decision Twin architecture grounded in Artificial Complementary Intelligence
+W7240041620	2026	Global Agentic Healthcare Intelligence: A Sociotechnical Framework for Digital Innovation, Governance, and Early Detection in Ageing Health Systems
+W7240051169	2026	Governance Frameworks for Agentic AI in Enterprise Workflows
+W7240059501	2026	AOE3 — Agent Operating Engine Whitepaper v1.0: deterministic execution governance for autonomous AI agents
+W7240106137	2026	The Architecture of Trust: Mapping GRC AI Agents, Verified Auditors, and the Governance Gap in Enterprise AI Ecosystems
+W7172594248	2026	Clinical Deskilling and Professional Identity Under Agentic AI: Autonomy-Tiered Integrative Scoping Review — Protocol & Search Materials
+W7239730632	2026	Trustworthy agentic AI systems: navigating the risks and governance of autonomous AI
+W7239813152	2026	INTERSTELLAR RESOURCE ECONOMICS & HUMAN AUTHORITY FAMILIES 29–30 / F141–F150 / INTEGRATED SCIENTIFIC TECHNICAL NOTEBOOK INTERSTELLAR CITY-STATES, QUANTUM INTELLIGENCE, AUTONOMOUS REGENERATION AND SUSTAINABLE SPACE CIVILIZATION White Rainbow Era · 33 × STARLI · 26 November 2026 Let civilization never lose its warmth across distances. Let life never lose its hope amid unfamiliar worlds. Let technology never lose its humility as its power grows. Let every star retain the possibility of nurturing beauty. Prospective scientific technical notebook. All relations are proposals, conditional models or established mathematical tools. No new experimental result, autonomous operation, rights compliance, governance legitimacy or flight qualification is asserted. The master blueprint governs the flagship titles, endpoints, prototypes, comparison and independent stopping conditions. Ten flagship studies F141 | Resource Scarcity and Allocation in Closed Economies Primary endpoint: maximum essential need shortfall [1]. Minimum prototype: fictional settlement resource ledger. Strong comparator: max-min allocation under same stocks. Independent stop: any mandatory right traded away. F142 | Exchange Costs of Energy Materials and Time Primary endpoint: cost prediction error [normalized units]. Minimum prototype: synthetic exchange scenarios. Strong comparator: multiobjective accounting without aggregation. Independent stop: unacceptable minimum need hidden. F143 | Multicity Resource Trade and Logistics Cost Coupling Primary endpoint: unfulfilled contracted essential quantity [kg]. Minimum prototype: fictional city network with delays. Strong comparator: minimum-cost flow with reserve constraints. Independent stop: essential reserve violated. F144 | Labor and Value Distribution in Autonomous Manufacturing Primary endpoint: maximum subgroup resource shortfall [1]. Minimum prototype: fictional anonymized household scenarios. Strong comparator: transparent equal-needs and contribution rules. Independent stop: no coercive allocation or personal profiling. F145 | Long-Term Sustainable Space Economy and Basic Needs Guarantees Primary endpoint: unmet basic-service days [person-days]. Minimum prototype: virtual settlement with resource interruptions. Strong comparator: guaranteed minimum allocation policy. Independent stop: any protected need intentionally denied. F146 | Distributed Autonomous Governance Under Communication Delay Primary endpoint: unresolved decisions beyond deadline [count]. Minimum prototype: fictional deliberation game with delays. Strong comparator: central approval plus local emergency rules. Independent stop: unreviewable rights-affecting decision. F147 | AI Agent Intent and Authorization Boundaries Primary endpoint: unauthorized action fraction [1]. Minimum prototype: sandbox action-request ledger. Strong comparator: deny-by-default rules and human review. Independent stop: any simulated unauthorized action accepted. F148 | Transparent Decision Mechanisms for Critical Public Resources Primary endpoint: untraceable allocation fraction [1]. Minimum prototype: fictional resource council ledger. Strong comparator: published rules plus independent audit. Independent stop: personal data exposed or rights denied. F149 | Emergency Governance Activation Termination and Audit Primary endpoint: expired exceptional actions [count]. Minimum prototype: role-play emergency governance sandbox. Strong comparator: fixed expiry with independent review. Independent stop: any authority used beyond scope. F150 | Correctability and Checks on Autonomous City Institutions Primary endpoint: unresolved justified appeals [count]. Minimum prototype: fictional case docket and appeal workflow. Strong comparator: independent review with reasoned decisions. Independent stop: no independent appeal route.
+W7239832412	2026	The Agent Is the Architecture: On the Ontological Move in Volume I of the Agentic Systems Governance Review Series
+W7239859676	2026	Total Cost of Collaborative Knowledge Production (TCCKP): A Formal Metric and Governance Protocol for Human–AI, AI–AI, and Hybrid Agentic Collaboration
+W7240043573	2026	ALMOST 2,000 UNKNOWN AI AGENTS: GOVERNANCE GAPS IN SHADOW AI AND ENTERPRISE ADOPTION OF AUTONOMOUS AGENTS
+W7140285261	2026	The governance of autonomy: developing an integrated risk management framework for agentic AI systems in enterprise operations
+W7238827325	2026	CAIRA, Governance-First Reference Architecture Toward Trustworthy Agentic AI in Enterprise CRM
+W7239409991	2026	Production evidence: governance of AI agent actions in health-service IT
+W7238755638	2026	Agentic AI Risk Management: Governance Protocols for Autonomous Multi-Agent Systems in Financial Services
+W7238837567	2026	The Autonomous AI Agent Control Book Governance, Security, and Audit Evidence for Enterprise AI Agents, Mapped to ISO 42001, ISO 27090, NIST AI RMF, and the EU AI Act
+W7238894187	2026	Redefining the Antigravity Incident: Structural Governance Failures in Agentic AI and a Proposal for the International Standardization of the Control Recovery Framework (SBC/OCL)
+W7239410273	2026	Bounded Autonomy: A Trust-Anchored Defense Against Resource-Exhaustion Attacks on Tool-Augmented LLM Agents
+W7237769170	2026	Verification Before Prohibition: Algorithmic Audit, Disclosure, and the Governance of Autonomous AI Agents
+W7237837723	2026	Frozen snapshot and read-only analysis harness for "Paying for Autonomy: Real-Billing Token and Cost Economics of a Production Desktop LLM Agent"
+W7238120676	2026	From Delegated Authority to Verified Intervention: A Temporal Assurance Complement to the HKMA Discussion Paper on Agentic A.I. Governance in the Banking Sector
+W7238504266	2026	Data and analysis files for "Delegating Decisions to AI Agents: Trust, Felt Accountability, and the Limits of Autonomy"
+W7237334292	2026	Agentic Robotics: Redefining Robot Perception, Planning, Control, and Multi-Agent Autonomy through Agentic Super Intelligence
+W7237063418	2026	Policy-as-Code and Compliance Automation for Secrets Governance in Agentic AI Workloads in Regulated Industries
+W7237116285	2026	Governance, Not Prompts: A Public Forum for Examining AI Agents
+W7237132553	2026	When Software Assumes Decision Rights: A Critical Review of Agentic AI, Decision Intelligence and the Governance Limits of Intelligent Transformation Critical Review Paper on Business Digital Transformation and Intelligent Transformation Research Area: The Strategic Role of Agentic AI in Modern Organizations When Software Assumes Decision Rights A Critical Review of Agentic AI, Decision Intelligence and the Governance Limits of Intelligent Transformation
+W7237225136	2026	GAIR Reproducibility Package: Code, Validation Suites, and Supplementary Materials for Governance-Aware Agentic Incident Response
+W7237382942	2026	1319-GRP BOS Policy Gate: Deterministic Governance for Agentic AI
+W7238766404	2026	Keep the Process, Change the Supplier: Runtime Governance for Tool-Using AI Agents
+W7235893659	2026	AAE-Desk: Accountable Agentic Evidence Preparation for National Cyber Resilience Governance (Software Prototype, v0.1.0)
+W7236607905	2026	Recoverability-Centered Trajectory Governance for Long-Horizon Clinical AI Agents
+W7236617746	2026	Governing Rogue AI Agents with Valid Credentials: A Reference Architecture for Business-Aware Autonomy Assurance in Agentic Enterprise Systems
+W7236651762	2026	Governing Agentic AI: An Onto-Relational-Sophic (ORS) Framework for Deployment-Sensitive Governance
+W7236717666	2026	TRIADE: Enabling LLM Agents to Write Native Code by Hand Under Signed-Intent Governance (Academic Edition v0.31.0) — manuscript, data tables, complete sources and verification evidence
+W7237199194	2026	Democratizing Cross-Project Knowledge for Transforming Water Governance and Climate Resilience: an Agentic AI Ecosystem
+W7239691687	2026	Governance Architecture for Knowledge Graph Construction Using LLM Agents
+W7235174274	2026	Global AI and Agentic AI Governance Landscape: An Integrated Reference Map — A Review for Practitioners, Regulators and Policy Makers
+W7235837753	2026	Earned Autonomy for AI Agents: code of the pre-registered study
+W7235889122	2026	Agentic artificial intelligence in the public sector: a scoping review of applications, enablers, barriers and governance
+W7236316768	2026	Singapore AI Governance Framework for Agentic AI with IPE
+W7236359666	2026	Earned Autonomy for AI Agents: A Pre-registered Error-Budget Test of Per-Action-Type Delegation
+W7236380890	2026	Earned Autonomy for AI Agents: raw data of the pre-registered study
+W7236796802	2026	Organizational Accountability in Agentic AI: A Governance Capability Perspective
+W7236798374	2026	Capability Configurations and Delegation Governance for Agentic AI
+W7233890380	2026	From Framework to Program: Sequencing AI Autonomy in an Applied AI Associate Degree for Agentic Work
+W7234714943	2026	Computational Humanism: An Axiomatic Theory of Human Authority, Stoic Agency and Constitutional Runtime Governance in Agentic Economies
+W7235133348	2026	Earned Autonomy for AI Agents: outputs of the pre-registered final replay, exploratory analyses and public draw log
+W7235701731	2026	Ethical Risks of Medical AI Agents and a Governance Framework: A Systematic Review of Current Applications and Policy Responses
+W7236205287	2026	RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents
+W7233810439	2026	AGENTIC AI IN CLOUD COMPUTING: A QUANTITATIVE SYSTEMATIC REVIEW OF AUTONOMOUS ORCHESTRATION, SECURITY, AND FINANCIAL GOVERNANCE
+W7234111484	2026	ARGUS: Agentic Risk & Governance Unified Screening
+W7234343832	2026	Stored as Fact, Obeyed as Instruction: Cross-Session Memory Poisoning and the Write-Governance Gap in LLM Agents
+W7171477448	2026	From Tasks to Skills: Skill-Level Governance of Agentic AI for Medication Safety in Pharmacy Practice — Search Materials & Protocol
+W7233560084	2026	Operationalizing Non-Agentic AI Governance: A 32-Day Operational Record and Independent Read-Only Multi-Agent Audit of the Agentis v0.8 Process Architecture under SCF × DVE × VEROK
+W7233593711	2026	Agentic AI in Software-Defined and Intent-Based Networking Security: A Systematic Review of Plane-Level Autonomy, Adversarial Threats, and Trustworthy Control (retrospective registration of a systematic literature review)
+W7225988091	2026	A Governance Control-Plane for Agentic AI in Regulated Financial Systems: A Fraud-Detection Case Study
+W7228874505	2026	Agentic AI Integration into Clinical Workflows: Applications, Autonomy, and Implementation Challenges
+W7232253466	2026	Earned autonomy for AI agents: freeze of the confirmed verdicts before the public draw
+W7232787654	2026	From Digitalization to Intelligent Enterprise: Redesigning Authority, Leadership, and Governance for Agentic AI
+W7236234468	2026	Earned autonomy for AI agents: freeze of the confirmed verdicts before the public draw (replaces u26kr)
+W7234569716	2026	From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration
+W7225882381	2026	The Amnesic Contract: Normative Memory Loss and Obligation-Preserving Governance in Long-Horizon AI Agents
+W7225901880	2026	Good-Faith Traceability: Agentic AI Governance as Exculpatory Evidence and a Mitigating Factor in Corporate Criminal Attribution
+W7225916747	2026	One Decision-Time Question Enables Cost-Effective selective autonomy in on-premise clinical AI agents
+W7226022526	2026	Agentic Datasets: Giving AI Agents More Autonomy Without Losing Control
+W7202038668	2026	AI Agents and Agentic AI in Medicine: An Autonomy-Centred Scoping Review and Research Agenda
+W7225774116	2026	How Much Should Artificial Intelligence Do Without a Physician? An Autonomy Scale for AI Agents in Solid Organ Transplantation.
+W7225829480	2026	THE SOCIALLY DISCONNECTED KNOWLEDGE PARADOX: AGENTIC SCIENCE, POWER, CRIMINAL GOVERNANCE, AND SOCIETAL VALUE
+W7225990424	2026	Where Autonomy Belongs: A Separation of Powers for Agentic Program Evolution
+W7236061365	2026	Earned autonomy for AI agents: a preregistered offline replay test of a sequential delegation rule on public agent benchmarks
+W7225610513	2026	AI Safety for AI Agents That Call and Message in Europe: Beyond STIR/SHAKEN — Query-Scoped, Non-Bearer Communication Authority That Stops Spam, Robocalls and Post-Inquiry Harassment at the Network Edge, Supporting GDPR, ePrivacy and EU AI Act Transparency, with Technical Relevance to Orange and Nokia
+W7225618028	2026	AI Safety for AI Agents in Europe Part IV : Two Independent Checks and Endpoint-Side Reconstruction to Prevent Tool Misuse, Memory Poisoning, Unauthorized Delegation and Unlawful Data Use — Supporting EU AI Act Record-Keeping, Human Oversight and Cybersecurity, GDPR Purpose Limitation and DORA
+W7225641369	2026	AI Safety for AI Agents in Europe Part II: Hallucination-Proof, Non-Completable Execution Control for Tool Calls, Payments and Real-World Actions — Supporting EU AI Act Human Oversight, Record-Keeping and Robustness, with Technical Relevance to Claude, ChatGPT, Gemini, Copilot and European AI Platforms
+W7225644343	2026	An Agent’s Death: End-of-Life Governance for Agentic AI Systems
+W7225649259	2026	Toward Reliable LLM Agents: A Survey of Failure Modes, Metrics, and Mitigations for Long-Horizon Autonomy
+W7225653547	2026	AI Safety for AI Agents in Europe Part I : AI Output Is Not Authority to Act — Hallucination-Proof, Cryptographically Non-Completable Execution Control Supporting EU AI Act Human Oversight, Robustness and Record-Keeping
+W7225570993	2026	All Permissions Granted: Agentic AI, Delegated Access, and the Governance of Semantic Footprints
+W7225587343	2026	Before the Policy: Developing Academic Leaders and Institutional Capacity for the Governance of Agentic AI
+W7225375697	2026	Reproducibility package for "Algorithmic Cultural Extraction and Agentic AI: A Documentary Study and Governance Framework for African Cultural Heritage"
+W7225388638	2026	The Fragility of Agentic AI Governance: Why Policy Enforcement Harness Around AI Agents Fails?
+W7225422340	2026	Governance-aware agentic digital twin: measurement snapshot and evaluation records (v1.1.0)
+W7225431248	2026	Data Minimisation at the Moment of Egress: Enforcing GDPR and EU AI Act Obligations on Precise Location Shared by Apps, SDKs and AI Agents
+W7225345144	2026	Where Information Is Scarce: A Review of Mamun's "Agentic Finance Review Series – Volume VIII: Impacts of Agentic Architectures on Private Equity: Governance, Valuation, and Risk-Return Dynamics under Limited Public Information Disclosure"
+W7236276244	2026	Earned autonomy for AI agents: priority record of the working state (5 November 2026)
+W7225325272	2026	SecureGARD: Dynamic Ontology-Guided Governance for Secure Tool-Using LLM Agents
+W7225137185	2026	PREreview of "Governance Models for Agentic Software Delivery"
+W7225145103	2026	Auditing AI Autonomy in Minecraft: Skill Libraries, Human Intervention, and the Limits of Agentic Progress
+W7225149182	2026	A Reference Model for Governed Agentic Artificial Intelligence on the Mainframe: Contract and Terms Governance for Community Banks and Credit Unions
+W7225264020	2026	ActOR: Ambient AI-Based Agentic Orchestration for Humanoid Autonomy in Operating Rooms
+W7225508288	2026	Evidence-Grounded and Explainable Agentic Rag for Reliable Decision Support in Indian E-Governance
+W7225042327	2026	Bounded Autonomy: A Budget-Constrained Framework for AI Agent Operations Toward Safety-Critical Process Environments
+W7225079064	2026	Macroeconomic and Governance Frameworks for Autonomous AI Employers, Agentic Misalignment, and the Reconfiguration of Human Capital
+W7225167385	2026	Specification-Driven Governance for Fairness-by-Design in Agentic Software Engineering: How Far Can We Go?
+W7225173767	2026	ComplianceAtlas: A Taxonomy-Driven Agentic AI Framework for Automated AI Act Gap Analysis and Remediation
+W7225009715	2026	Technology as Power (Volume II): Substrate Mechanics, Topological Governance, and the Architecture of Agentic Sovereignty
+W7225013684	2026	The AI Agentic Architect Workbook: A Practical Companion: Foundations, Skills, and Governance Drills
+W7225062673	2026	SanityOps Framework: AI Agent Continuous Governance Specification (v1.1.1)
+W7225109583	2026	Governance as strategy, not checklist: Why agentic governance must rise with autonomy. A feedback submission on the Model AI Governance Framework for Agentic AI (v1.5)
+W7238889329	2026	SENTRY-DB: A Sovereign, Identity-Bound Streaming Gateway with Predictive Runtime Governance for LLM Agents
+W7223111957	2026	A TIERED LIFECYCLE GOVERNANCE FRAMEWORK FOR AGENTIC ARTIFICIAL INTELLIGENCE IN FINANCIAL SERVICES
+W7224990365	2026	Architectural Poster: Dual-Axis 8-Layer Autonomous Agentic Verification & Governance Architecture (HQAS-8)
+W7224996641	2026	ctier: Consequence-Tiered API Governance for Autonomous AI Agents
+W7225009111	2026	Human-in-the-Loop Governance for Agentic AI: Security, Accountability and Decision Control in Enterprise Business Analysis
+W7239428710	2026	Architectural Governance of Agentic Retrieval-Augmented Generation for Evidence-Grounded Generative AI Decision Support
+W7224940718	2026	Non-Human Identity as the Primary Attack Surface: A Governance Architecture for AI Agent Credentials in Regulated Multi-Cloud Enterprises
+W7225081708	2026	ЕКСПЕРИМЕНТАЛЬНА АГЕНТНА СИСТЕМА КІБЕРЗАХИСТУ НА ЦИФРОВОМУ ДВІЙНИКУ ЕНЕРГЕТИЧНОГО ОБ’ЄКТА ТА КІЛЬКІСНИЙ МЕТОД ВИЗНАЧЕННЯ ДОПУСТИМОГО РІВНЯ АВТОНОМНОСТІ
+W7240087404	2026	Agentic AI for Sustainable Development : Applications, Governance, Risks and Future Research Directions
+W7204271922	2026	Agentic AI for Inclusive Assistive Ecosystems: Architecture, Governance, and Personalized Support for People With Disabilities
+W7224193475	2026	Supplementary code, ESM-4 for "Data-Quality Governance in Agentic Retrieval-Augmented Generation for Enterprise AI: A Systematic Literature Review"
+W7224320293	2026	PharmaAgent: a real-world evaluation of high- and low-autonomy agentic systems for inpatient vancomycin dosing
+W7224353952	2026	Developing Consumer Trust in Sustainable Agentic Commerce: Conditional Signals, Auditable Governance, and Justified Non-Purchase Advice
+W7224669390	2026	The algorithmic scapegoat: Accountability evasion and the governance of autonomous promise–fulfilment misalignment in agentic AI
+W7240141154	2026	The Future(s) of HumA(I)nity: Human Agency, Agentic AI and Agentified AI Governance
+W7224131700	2026	AI Governance Maturity and Enterprise Adoption of Agentic AI: Evidence from a Mixed-Methods Study
+W7225814694	2026	ARE UNIVERSITIES READY FOR AGENTIC AI? LINKING AI READINESS AND RESPONSIBLE GOVERNANCE TO INTELLIGENT UNIVERSITY TRANSFORMATION AND EDUCATIONAL INNOVATION IN JORDAN
+W7225956469	2026	NourishGraph: Architectural Governance for Safe and Evidence-Grounded Agentic AI in Nutrition
+W7223671806	2026	Agentic AI in organizations: reimagining learning, autonomy, and human oversight
+W7223851921	2026	Who Is Accountable When the Auditor Is an Agent? A Critical Review of Agentic AI Governance in Sustainability Assurance
+W7223934655	2026	Agentic AI: Comparative Legal Applicability and Governance in Japan, the European Union, and the United States
+W7223954960	2026	An Operational Scorecard for Evaluating Enterprise AI Agents on Data Platforms: A Reproducible Test Protocol for Reliability, Governance, Security, Recovery, and Cost
+W7224132947	2026	Semantic Continuity in Agentic AI: From a Terminological Paradox to a Governance Requirement
+W7225164364	2026	Agentic AI Systems: A Taxonomy of Autonomy, Delegation and Accountability for Tool-Using Language-Model Agents
+W7223677007	2026	Policy-as-Code Governance for Agentic Enterprise Workflows
+W7222482994	2026	From Rules to Autonomous Agents: The Evolution of Artificial Intelligence, Human-AI Integration, and the Governance of Agentic Systems-A Review
+W7223557569	2026	agentic-sdd-framework: Governance Framework and Pre-Push Quality Gates for AI Coding Agents
+W7223316300	2026	Governing Agentic AI in Africa: A Systematic Literature Review of Ethical Challenges, Framework Gaps, and Ubuntu-Informed Governance Solutions
+W7223452511	2026	Governance Maturity Mapping of 131 Agentic AI Incidents
+W7223402644	2026	The Think-Propose-Decide-Act (TPDA) Cycle: A Three-Power Five-Role Governance Framework for Autonomous AI Agents
+W7215064224	2026	AI Agents in IT Infrastructure Operations: A Systematic Literature Review and the OPERA-K Reference Framework for Governed Autonomy — Supplementary Materials
+W7223171185	2026	The Reliability Gap: Repeated-Trial Consistency and the Deployable Autonomy Horizon of Frontier AI Agents
+W7223253005	2026	GovBA-GAR: Governance-Aware Agentic Retrieval for Public-Sector Knowledge Work
+W7223349351	2026	Governance-State Corruption in Long-Term Memory for LLM Agents: A Cross-Model Stress Test
+W7223373338	2026	Where Agentic Engagement Meets Autonomy Support: Unpacking the Engagement Nexus Among Moroccan EFL Learners
+W7223378181	2026	Agentic AI As a Weapon and Governed Tool: Offensive Capabilities, Agent Security, and the Governance Imperative
+W7225240035	2026	AI Governance for the Intelligent Enterprise: Security and Accountability for Generative and Agentic AI
+W7223087561	2026	Faith Framework (v1.0) - Unified Agentic AI Governance for the Indian Financial Sector
+W7223097196	2026	Below the Waterline: A Survey of Agentic AI Security, Shadow AI Governance, and LLM Supply-Chain Risk in the Enterprise
+W7223110514	2026	From Artificial Intelligence to Institutional Intelligence: the reorganization of judicial cognitive space and the governance of agentic systems in the Judiciary
+W7223113217	2026	Verifiability-Weighted Autonomy: A Conceptual Framework for Governing Agentic Artificial Intelligence in Business-to-Business Credit Risk Management
+W7223232948	2026	Hydros: Reproducibility Package for Reliability-Aware Evidence Governance in Bounded Agentic Artificial Intelligence for Agricultural Water-Management Decision Support
+W7223303594	2026	A Three-Pillar Governance Framework for Safe and Trustworthy AI Agents
+W7223008308	2026	From AI models to AI agents: governance through recursive oversight and revocable access
+W7223016514	2026	A Tier-0 Behavioral Interlock for Agentic AI: a deterministic, on-device single-token self-twin that gates a graduated governance action — with a pre-registered map of what it catches, what it cannot, and why the blind spot is representation-independent
+W7223036267	2026	Fail-Closed Epistemic Governance for Agentic AI: Immutable Claim Versions, Proposition-First Adjudication, and Promotion Control
+W7223042700	2026	The Bhagavad Gita and the Design of Governable AI Agents: Divine qualities architectural coupling and bounded autonomy
+W7223054260	2026	Advancing gender equity and inclusive digital futures through responsible agentic artificial intelligence governance
+W7223064420	2026	Agentic Architecture of Information Systems — The AAM/5C Model: A Reference Model for Distributed Autonomy
+W7223758656	2026	Replication package for: The Reliability Gap: Repeated-Trial Consistency and the Deployable Autonomy Horizon of Frontier AI Agents
+W7214155080	2026	Mapping Technologies, Support Functions, Evaluation Outcomes, and Safety Governance Related to Conversational AI Agents for Psychological Support of Patients With Cancer: Scoping Review
+W7222929994	2026	CALM — The Four Instruments: a governance framework for AI agents at scale (Version 6.1)
+W7222935905	2026	Data for: Agentic AI in Intrusion Detection Systems: A Scoping Review of Architectures, Autonomy, and Guardrails
+W7222952478	2026	Equilibrium Selection and Robust Governance in the Agentic Economy: Human AI Delegation in Strategic and Incomplete Market Models
+W7223064992	2026	From TCP/IP to MCP: Security and Governance Lessons from Internet Protocols for Agentic AI
+W7225204014	2026	AI Readiness and the User Facilities: Autonomy, Metadata, and Agentic AI at the NCNR User Facility
+W7234049053	2026	L6 Data Agents: From Individual Intelligence to Collective Autonomy
+W7234532627	2026	Mapping AI agents in Enterprise Cybersecurity: A Taxonomy of Architectures, Autonomy and Adoption Patterns
+W7222786314	2026	The SCORPS AI/ML Add-On—Architecting for Intelligence, Autonomy, and Agentic Scale
+W7222397703	2026	AI Agent Lifecycle Governance Framework
+W7222481399	2026	Guarded Autonomy for Satellites: A Policy-Gated AI Agent Framework for Safe Onboard Fault Response
+W7222533592	2026	AELAS: Agentic Emergency Landing Autonomy System: software and synthetic scenario dataset (v1.0.0)
+W7222550094	2026	Agentic Delegation Charter: A Preliminary Terminological and Governance Proposal
+W7222958942	2026	SAFE-Mem: Secure Agentic Memory with Fine-Grained Authority and Governance-Aware Retrieval
+W7237057438	2026	PRISM: Bounded Autonomy for LLM Agents via Workflow Projection and Deterministic Consequence Boundaries
+W7221884444	2026	Equity-Aware Agentic AI Architectures and Governance With SDG-Aligned Healthcare Innovation
+W7222322546	2026	ROVA-Evaluation: circularity-controlled evaluation artifacts for runtime governance of agentic AI
+W7224990411	2026	A Comparative Risk Governance Framework for Agentic AI
+W7221755156	2026	RCA-Bench v1.0: Benchmark Scenarios, Experimental Responses, and Reproducibility Materials for Risk-Calibrated LLM Agent Autonomy
+W7221758357	2026	Agentic Influence Operations: A Multi-Dimensional Governance Framework for Generative AI-Enabled Information Disorder in Multimedia Ecosystems
+W7221806070	2026	Responsible and Trustworthy Agentic AI: Governance, Assurance, Explainability, Controllability, and Human Oversight: A Comprehensive Survey
+W7222376512	2026	Autonomous Enterprise Security Governance Through Agentic AI and Intelligent Cloud-Native Policy Orchestration
+W7221806872	2026	Trust Before Autonomy: Rethinking Agentic Remote Sensing for Crisis Response
+W7221532326	2026	GAME OVER: Governance Architecture for Multimodal Agent Ethics, Oversight, Verification, Explainability and Regulation A Universal Governance Framework for AI Agents, Multi-Agent Systems and Autonomous Infrastructures
+W7221763453	2026	Computational Reflective Equilibrium for Agentic AI: A Rawlsian Alignment Scaffold for Governance
+W7221810176	2026	RelLedger: Relational Information Governance for LLM Agent Organizations
+W7214087000	2026	The Disciplinary Language Transfer Problem: How Psychological Vocabulary Produces Governance Failures in AI Agent Deployment
+W7221340964	2026	The Doors We Did Not Know We Built: AI Welfare Claims, Private Behavioural Governance, and the Accountability of Agentic Systems
+W7221460142	2026	LoRA in AI Agents: Efficiency, Security Risks, and Adapter Governance
+W7221462784	2026	Delegation Is Not Assistance: Agentic AI and Assessment Governance in Higher Education - A Comparative Documentary Analysis of 12 Universities
+W7221469980	2026	Sovereign-First, Fail-Closed LLM Routing with Agentic Workflow Governance
+W7221536157	2026	Execution Truth: The Missing Control Plane for Agentic AI — A Receipts-Based Deterministic Governance Framework for Multi-Vendor LLM Systems (v1.1)
+W7239466390	2026	ACGF-Lite: A Lightweight Agentic Code Governance Framework for Fintech Core Banking Development – An Industrial Case Study
+W7221344091	2026	The Modular Monolith as AI-Agent-Native Architecture: Crossing the Microservice Horizon Trap Under Five-Layer GxP Governance and Clustered Telemetry
+W7221550403	2026	Trust Calibration in Agentic AI Clinical Decision Support: How Autonomy Level and Transparency Mechanism Shape Clinician Reliance
+W7220953289	2026	Federated Unlearning in Agentic Energy Systems: Security and Governance Implications
+W7221135396	2026	Sovereign Acceptance Runtime: Verifiable Human Ratification and Evidentiary Audit Trails for Autonomous AI Agents under the EU AI Act
+W7220434046	2026	Toward Responsible Autonomy: A Governance Framework for Large-Scale Agentic AI Systems
+W7221008722	2026	Drift-Aware Governance-as-Code for Agentic Cloud Operations: Formalizing State Certifiability and Testing Dynamic Authority Control in an AWS Testbed
+W7221103460	2026	FROM AIOPS TO AGENTOPS: SERVICE-LEVEL OBJECTIVES AND ERROR-BUDGET-GOVERNED AUTONOMY FOR PRODUCTION AI AGENTS
+W7169833198	2026	Specifying the Delegated-Autonomy Boundary: Requirements Engineering for Agentic AI
+W7220834344	2026	AI Agents for CRISPR Diagnostics: From Automation to Bounded Autonomy
+W7220894968	2026	Evidence package for "From Audience to Trust: Lessons from Using Rings as a Governance Primitive for Enterprise AI Agents"
+W7220945963	2026	Who is in charge? Coordination and governance in agentic software engineering
+W7220951805	2026	Upstream State Attestation: Closing the Pre-Authorization Integrity Gap in Agentic AI Governance
+W7220983995	2026	HSAAI: A Sovereign, Self-Hosted Enterprise AI Platform for Secure RAG, Agentic Workflows, and AI Governance
+W7221013361	2026	EL-RAKHAWI DOCTRINE OF CONVERGENT JURISPRUDENCE AND PLANETARY-ALGORITHMIC ACCOUNTABILITY FROM LEGISLATIVE FRAGMENTATION TO ONTOLOGICAL GOVERNANCE IN THE ERA OF AGENTIC AI AND ECOCIDE
+W7221041121	2026	From Audience to Trust: Lessons from Using Rings as a Governance Primitive for Enterprise AI Agents
+W7221060466	2026	Agentic AI-Driven Identity and Access Management Frameworks: Architecture, Performance, Governance, and Future Directions
+W7220474058	2026	FROM REWARD HACKING TO RESPONSIBILITY GAP: A SYSTEMIC ANALYSIS OF AGENTIC RL FAILURES, BENCHMARK PHILOSOPHY, AND THE CASE FOR CONSTRAINT-AWARE GOVERNANCE IN FRONTIER AI
+W7220661971	2026	PREreview of "Beyond Static Sandboxing: Learned Capability Governance for Autonomous AI Agents"
+W7220981259	2026	Supplementary Material for "When Decision Context Does Not Travel with the Artifact: Requirements and Design Principles for Microdecision Governance in Agentic Software Work
+W7223376466	2026	From Governance to Deployment: Trust-Centered Strategies for Agentic AI
+W7225879339	2026	X-ELRA: Deterministic Runtime Governance for Trustworthy Agentic Adaptive Learning Systems
+W7220474558	2026	The Intellectual Structure of Research on Agentic AI Ethics and Governance in Higher Education: A Systematic Evidence Synthesis and Research Agenda
+W7223354252	2026	Guests in the Machine: Extending Third-Party Identity Governance to Vendor-Embedded AI Agents
+W7234589480	2026	Agentic Process Governance
+W7218599757	2026	FinGovBench: Evaluating Governance Contracts for Financial AI Agent
+W7218533419	2026	SWARMS OF AGENTIC AI: SWARM INTELLIGENCE, EMERGENCE, INDETERMINISM, AND GOVERNANCE IN THE DIGITAL GREY ZONE
+W7218898150	2026	Simulation Engine and Reproducibility Data for "Self-Evolving AI Agents in Tourism Service: A Double-Loop Learning Framework for Skill Evolution and Governance"
+W7218916003	2026	The Agentic Brain: Dual-Process Metacognition, Evidence-Gated Authority, and Runtime Governance
+W7220725069	2026	Control-Compute Governance in Agentic AI-RAN: AI Agents as Both Controllers and Workloads
+W7240232887	2026	Cost and Resource Governance for Autonomous AI Agent Fleets: A FinOps Reference Framework for Bursty, Stateful, Multi-Agent Workloads at Scale
+W7215698144	2026	The Colleague Error: Environment-First Governance for Agentic AI
+W7215815257	2026	Agentic AI in the Project Management Office: A Task- and Risk-Based Framework for AI Autonomy
+W7216069654	2026	The AI System of Record: Governance for Agentic AI
+W7216392203	2026	White-Box State-Transition Governance for AI Agents: Candidate-First, Evidence-Bound Control of External Side Effects
+W7166888352	2026	Verification-gated agentic mission-state governance for intelligent industrial multi-robot systems
+W7172380691	2026	Neuro-Symbolic Participation Governance for Verifiable AI Agents in Open Digital Twin Ecosystems
+W7212060894	2026	agents-inc: Cross-Vendor Governance for an Agentic-AI Workforce
+W7215074905	2026	Authority Before Autonomy: Independent Enforcement Boundaries for Self-Improving and Agentic AI
+W7215119953	2026	Study-level extraction dataset: human oversight topologies, agent autonomy, and reliance reporting in LLM-based agentic systems (247 studies, 2020–2026)
+W7216528820	2026	The missing links in agentic AI autonomy
+W7217024022	2026	Responsible Governance of Agentic Artificial Intelligence within Human Resource Management Systems: A Lifecycle Framework for Accountability, Oversight, and Risk Control
+W7220475797	2026	Governance Twin Framework: Sentinel+Council Architecture for Agentic AI Systems in Digital Twin-Enabled Predictive Maintenance
+W7220648631	2026	Agentic AI-Assisted Governance: Towards Semi-Autonomous State Oversight
+W7220850484	2026	Governing AI Agents in National Defense: From Strategic Autonomy to Accountable Decision Architectures
+W7220863218	2026	AI Agents as Policy Instruments in Education: Reducing School Abandonment through Adaptive Governance Systems
+W7221611284	2026	An Agentic AI Framework for ESG Disclosure Monitoring and Governance Evidence
+W7222793594	2026	RESPONSIBLE USE OF AGENTIC ARTIFICIAL INTELLIGENCE IN HEALTH ECONOMICS AND OUTCOMES RESEARCH: A RISK-STRATIFIED GOVERNANCE FRAMEWORK
+W7225989250	2026	Toward a Governance Maturity Model for Enterprise Agentic AI Systems
+W7226005973	2026	AgentGuard: A Framework-Agnostic Runtime Governance Architecture for Autonomous AI Agents
+W7233783349	2026	A Closed-Loop Agentic Harness for AI-Powered Static Analysis, Secrets Governance, and Supply-Chain-Aware DevSecOps in Generative-AI-Assisted Software Development
+W7233816311	2026	Human-Centered Governance Architecture for Agentic AI in Enterprise Data Systems
+W7233969048	2026	A Governance-Aware Agentic Generative AI Framework for Secure and Auditable Decision Systems in Regulated Property and Casualty Insurance
+W7233975047	2026	Capability-Scoped Containment and Cryptographically Verifiable Governance for Autonomous Financial AI Agents
+W7234109807	2026	Securing Agentic Generative AI on Financial Data Lakehouses: A Governance-Aligned Containment Architecture
+W7234540211	2026	Revocation-Safe Enterprise AI Governance for Long-Running Agentic Workflows
+W7239796115	2026	From Content Filtering to Behavior Governance: A Tiered-Intervention Security Framework for Enterprise AI Agents
+W7213308003	2026	SPEC-DRIVEN DEVELOPMENT FOR ENTERPRISE AGENTIC SOFTWARE ENGINEERING: A GOVERNANCE FRAMEWORK FOR RELIABLE AI-GENERATED SOFTWARE
+W7214885309	2026	Beyond Knowledge Editing: A Coherence-Governance Framework for Long-Horizon Multi-Module Industrial AI Agents
+W7214928165	2026	Evaluating Folder-Oriented Governance for Agentic AI with Automated SIEM-Driven Alerts
+W7214972200	2026	Runtime Policy Firewall: A Zero-Trust Governance Layer for Enterprise Agentic AI
+W7215120830	2026	AGENTIC AI FOR END-TO-END AUTOMATION OF THE DATA QUALITY LIFECYCLE: A DAMA- AND NDMO-ALIGNED GOVERNANCE FRAMEWORK FOR SAUDI ENTERPRISES
+W7221564752	2026	An AI Agent-Based Production Framework for Performing Arts Video Production: A Human-AI Collaborative Production Governance Perspective
+W7221721046	2026	The Agentic Agility Paradox : How Governable AI Autonomy Shapes Organizational Agility
+W7223148052	2026	Preliminary Reflections on the Legal Governance of Agentic AI: A Private- and Public-Law Reconstruction through the Permission–Action–Oversight–Liability Framework
+W7223356362	2026	Supplementary material for "Agentic-J: a community-grounded agentic system for biological microscopy image analysis with adjustable autonomy"
+W7214776253	2026	Bridging Governance and Sustainability in Agentic AI: A Systematic Review of Multi-Agent Architectures, Deployment, and Benchmarking
+W7214783077	2026	Adaptive Governance of Autonomous AI Agents: Rethinking Accountability and Risk in Intelligent Systems
+W7214786818	2026	AI Agents for Strategic Digital Transformation: Governance, Policy, and Organizational Applications
+W7214595011	2026	Agentic Edge Intelligence for Home Healthcare Logistics: Coordination Placement, Vehicle Autonomy and Cold-Chain Bounds — software and data
+W7214622621	2026	Technical Limitations of LLM-Based AI Agents and Their Links to Bias and Governance Challenges: A Narrative Review
+W7214634512	2026	Preregistration: Governance by Default in Agentic Digital Public Infrastructure
+W7214635297	2026	bounded-autonomy: Containing and Unwinding the Blast Radius of Agentic Workflows
+W7214682343	2026	Project M/S: Separating AI Agent Recommendations from Governance Outcomes in Cybersecurity
+W7214887608	2026	Evaluating Bounded Autonomy in Regulated Agentic AI: A Diagnostic Harness with Constitutional Rewards, Escalation Labels, and Runtime Governance
+W7239548118	2026	Generative AI Agent Governance in Business Processes
+W7165619874	2026	Agent Behavior Mining: Generative AI Agent Governance in Business Processes
+W7214520786	2026	Typed Governance Tuples: Portable Interchange and Reference Mediation for Auditable Agentic Systems
+W7214520863	2026	TRACE: Trust, Runtime Attestation, and Compliance Evidence (A Portable Attestation Format for AI Agent Runtime Governance)
+W7214563087	2026	SAPGenie: An End-to-End Agentic AI Platform for SAP Requirement Engineering, Solution Design, Code Generation, Testing, Governance, and Knowledge Assistance
+W7214431436	2026	Agentic AI for assurance of maritime autonomy: A conceptual framework and research roadmap
+W7214944537	2026	VeriWeave Govern: Evidence-Gated Deterministic Runtime Governance for Enterprise AI Agents
+W7214320803	2026	Autonomous Agentic Infiltration Beyond Sovereign Jurisdictions: Technical and Governance Implications of Agentic Misalignment for Global Healthcare Infrastructure
+W7214358000	2026	From reactive to anticipatory: a conceptual framework for agentic AI governance in smart tourism cities
+W7214152885	2026	AgentGuard – Security & Governance Control Plane for Autonomous AI Agents
+W7214177255	2026	AAIGF-E: An AI and Agentic Intelligence Governance Framework for Electric-Sector Smart-City Infrastructure
+W7214181498	2026	A Technical Challenge to Ai Security, Identity, Protocol, and Infrastructure Researchers on AI Safety and Agentic AI Governance
+W7214702367	2026	SMARtCARE: Privacy-Preserving Agentic AI Systems for Bounded-Autonomy Clinical Decision Support
+W7214099610	2026	A Blockchain-Enabled Governance, Risk, and Compliance Framework for Agentic AI in Healthcare
+W7214111312	2026	Digital Twins and Agentic AI: Applications, Risks, and Governance Frameworks
+W7214119180	2026	Enterprise AI Agent Governance Framework
+W7214368678	2026	Progressive Skill Discovery as Access Control for Tool-Using LLM Agents: Structural Governance through Role-Scoped Capability Delivery
+W7213894354	2026	Effects of proactivity, autonomy, and transparency on user perception in human-AI agent interactions
+W7213968032	2026	Bounded Autonomy and Verifiable Safety for Agentic AI Enabled Automation
+W7213986937	2026	A systematic review and Zero Trust governance framework for agentic UAV robotics in public safety
+W7213879129	2026	Title: Leveraging the CIGET Framework for Effective Agentic AI System Governance. A Universal Toolkit for Trustworthy deployment in digitally resilient societies
+W7213885913	2026	Leveraging Human Rights Frameworks for Agentic AI Governance
+W7213782637	2026	UAS-OS: An Operating-System-Oriented Runtime Action Governance Architecture for Autonomous AI Agents
+W7214007653	2026	Governing Agentic AI in Enterprise Workflows: A Bounded-Autonomy Framework for Delegated Authority and Controlled Execution
+W7213615656	2026	VERITAS OS: From Authorization to Verified External Effect in AI Agent Execution Governance
+W7213745628	2026	Risk-Calibrated Autonomy for Healthcare AI Agents: live-agent benchmark harness
+W7213875661	2026	The Agentic Stack Architecture, Coordination, and Governance of Autonomous AI
+W7213902529	2026	The Cognitive Power Mini-Grid with Distributed AI, Semantic Control and Agentic Autonomy: Concepts, Applications, Challenges and Future Directions
+W7214453012	2026	Vertical AI Governance Stack v1.0: A Layered Reference Architecture for High-Assurance Agentic Systems
+W7213546711	2026	Realizing Agentic AI Value:A Systems Approach to Autonomy and Risk
+W7213609156	2026	Agentic AI Governance: A Practical Framework for Overseeing Autonomous AI Agents in the Enterprise
+W7214043909	2026	A Governance-Aware Large Language Model Orchestrated Agentic Digital Twin for Transmission System Operator Control Room Decision Support
+W7213471743	2026	Autonomous governance integrating agentic AI and zero trust for intelligent cybersecurity in distributed enterprise ecosystems

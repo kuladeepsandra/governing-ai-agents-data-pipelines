@@ -1,0 +1,543 @@
+openalex_id,stage,decision,reason
+W7239730329,1,PASS,agentic data work
+W7236616014,1,PASS,agentic data work
+W7233714710,1,PASS,agentic data work
+W7225609634,1,PASS,agentic data work
+W7225073692,1,PASS,agentic data work
+W7225297153,1,PASS,agentic data work
+W7225423497,1,PASS,agentic data work
+W7225139506,1,PASS,agentic data work
+W7225042248,1,PASS,agentic data work
+W7225044495,1,PASS,agentic data work
+W7220843279,1,PASS,agentic data work
+W7224764794,1,PASS,agentic data work
+W7225844678,1,PASS,agentic data work
+W7223987769,1,PASS,agentic data work
+W7233798677,1,PASS,agentic data work
+W7234120354,1,PASS,agentic data work
+W7234299395,1,PASS,agentic data work
+W7221509669,1,PASS,agentic data work
+W7221684506,1,PASS,agentic data work
+W7221351211,1,PASS,agentic data work
+W7221778828,1,PASS,agentic data work
+W7215079455,1,PASS,agentic data work
+W7220356223,1,PASS,agentic data work
+W7221111090,1,PASS,agentic data work
+W7214725773,1,PASS,agentic data work
+W7214284972,1,PASS,agentic data work
+W7221655896,1,PASS,agentic data work
+W7172520192,1,PASS,agentic data work
+W7212003522,1,PASS,agentic data work
+W7207784737,1,PASS,agentic data work
+W7224845187,1,PASS,agentic data work
+W7202124168,1,PASS,agentic data work
+W7214363464,1,PASS,agentic data work
+W7204826709,1,PASS,agentic data work
+W7204139021,1,PASS,agentic data work
+W7203688268,1,PASS,agentic data work
+W7196991954,1,PASS,agentic data work
+W7172501738,1,PASS,agentic data work
+W7172438911,1,PASS,agentic data work
+W7213083197,1,PASS,agentic data work
+W7223108267,1,PASS,agentic data work
+W7171973514,1,PASS,agentic data work
+W7236110392,1,PASS,agentic data work
+W7168183052,1,PASS,agentic data work
+W7168183441,1,PASS,agentic data work
+W7167460732,1,PASS,agentic data work
+W7203448407,1,PASS,agentic data work
+W7203832764,1,PASS,agentic data work
+W7203839475,1,PASS,agentic data work
+W7167455370,1,PASS,agentic data work
+W7163559776,1,PASS,agentic data work
+W7163710186,1,PASS,agentic data work
+W7168736439,1,PASS,agentic data work
+W7171401255,1,PASS,agentic data work
+W7204756698,1,EXCLUDE,E2
+W7160984007,1,PASS,agentic data work
+W7162398594,1,PASS,agentic data work
+W7161990879,1,PASS,agentic data work
+W7161581658,1,PASS,agentic data work
+W7160887687,1,PASS,uncertain relevance
+W7160785141,1,PASS,agentic data work
+W4415933363,1,PASS,agentic data work
+W7161498211,1,PASS,agentic data work
+W7168140629,1,PASS,agentic data work
+W7154689917,1,PASS,agentic data work
+W7154221227,1,PASS,agentic data work
+W7161997834,1,PASS,agentic data work
+W7153558914,1,PASS,agentic data work
+W7165802522,1,PASS,agentic data work
+W7152595661,1,PASS,agentic data work
+W7149483601,1,PASS,agentic data work
+W7148711138,1,PASS,agentic data work
+W7147618234,1,PASS,agentic data work
+W7154666807,1,PASS,agentic data work
+W7143302603,1,PASS,agentic data work
+W7161543731,1,PASS,agentic data work
+W7160245764,1,PASS,agentic data work
+W7160276210,1,PASS,agentic data work
+W7140221061,1,PASS,agentic data work
+W7137351952,1,PASS,agentic data work
+W7154981218,1,PASS,agentic data work
+W7154069087,1,PASS,agentic data work
+W7128619520,1,PASS,agentic data work
+W7125686304,1,PASS,agentic data work
+W7125503848,1,PASS,agentic data work
+W7118609457,1,PASS,agentic data work
+W7127930274,1,PASS,agentic data work
+W7154128759,1,PASS,agentic data work
+W7155548464,1,PASS,agentic data work
+W7155552581,1,PASS,agentic data work
+W7160516551,1,EXCLUDE,E4
+W7160920860,1,PASS,agentic data work
+W7162520220,1,PASS,agentic data work
+W7163066505,1,PASS,agentic data work
+W7164783345,1,PASS,agentic data work
+W7165663472,1,PASS,agentic data work
+W7171356797,1,PASS,agentic data work
+W7203735189,1,PASS,agentic data work
+W7203788672,1,PASS,agentic data work
+W7213559039,1,PASS,agentic data work
+W7220408431,1,PASS,agentic data work
+W7223310666,1,PASS,agentic data work
+W7117529567,1,PASS,agentic data work
+W7162800430,1,PASS,agentic data work
+W7163895694,1,EXCLUDE,E5
+W7155394335,1,PASS,agentic data work
+W7143420330,1,PASS,agentic data work
+W7116742341,1,PASS,agentic data work
+W7131398377,1,PASS,agentic data work
+W7117901872,1,PASS,uncertain relevance
+W7138835836,1,PASS,agentic data work
+W7160821929,1,PASS,agentic data work
+W7109167731,1,PASS,agentic data work
+W4416157255,1,PASS,agentic data work
+W4415697133,1,PASS,agentic data work
+W7125685347,1,PASS,agentic data work
+W7117537371,1,PASS,agentic data work
+W7137814683,1,PASS,agentic data work
+W4416684447,1,PASS,agentic data work
+W4414590767,1,PASS,uncertain relevance
+W4412453758,1,PASS,agentic data work
+W7110590040,1,PASS,agentic data work
+W4410188078,1,PASS,agentic data work
+W4410158388,1,PASS,agentic data work
+W4410462250,1,PASS,agentic data work
+W7162567596,1,PASS,agentic data work
+W4408410455,1,PASS,agentic data work
+W7202324331,1,PASS,agentic data work
+W4410998761,1,PASS,agentic data work
+W4411521803,1,PASS,agentic data work
+W4414188522,1,PASS,agentic data work
+W7115973648,1,PASS,agentic data work
+W7132642692,1,PASS,agentic data work
+W7204492065,1,PASS,agentic data work
+W7163754251,1,PASS,agentic data work
+W7165371347,1,PASS,agentic data work
+W7167614879,1,PASS,agentic data work
+W7165384833,1,PASS,agentic data work
+W7214435459,1,PASS,agentic data work
+W7240079695,1,PASS,agent provenance/observability
+W7240224252,1,PASS,agent provenance/observability
+W7240239781,1,PASS,uncertain relevance
+W7239872332,1,PASS,uncertain relevance
+W7239808347,1,PASS,agent provenance/observability
+W7239872825,1,PASS,agent provenance/observability
+W7239353438,1,PASS,agent provenance/observability
+W7239751789,1,PASS,agent provenance/observability
+W7238878395,1,PASS,agent provenance/observability
+W7239401663,1,PASS,agent provenance/observability
+W7238076703,1,PASS,uncertain relevance
+W7239419835,1,PASS,uncertain relevance
+W7237349465,1,PASS,agent provenance/observability
+W7238740493,1,PASS,agent provenance/observability
+W7238747324,1,PASS,agent provenance/observability
+W7236754807,1,PASS,agent provenance/observability
+W7236850800,1,PASS,agent provenance/observability
+W7224189761,1,PASS,agent provenance/observability
+W7235256163,1,PASS,agent provenance/observability
+W7236474854,1,EXCLUDE,E2
+W7236481976,1,EXCLUDE,E2
+W7237003235,1,PASS,agent provenance/observability
+W7236259991,1,PASS,agent provenance/observability
+W7236422448,1,PASS,agent provenance/observability
+W7233938917,1,PASS,agent provenance/observability
+W7233995965,1,EXCLUDE,E2
+W7234548886,1,PASS,agent provenance/observability
+W7233545778,1,EXCLUDE,E2
+W7233553491,1,PASS,agent provenance/observability
+W7233556774,1,PASS,agent provenance/observability
+W7233561663,1,EXCLUDE,E2
+W7233572876,1,EXCLUDE,E2
+W7233574383,1,EXCLUDE,E2
+W7233588067,1,EXCLUDE,E2
+W7233591041,1,EXCLUDE,E2
+W7233595234,1,EXCLUDE,E2
+W7233603778,1,EXCLUDE,E2
+W7233608465,1,PASS,agent provenance/observability
+W7233609885,1,EXCLUDE,E2
+W7233614129,1,EXCLUDE,E2
+W7233617906,1,EXCLUDE,E2
+W7234885008,1,PASS,agent provenance/observability
+W7234975243,1,PASS,agent provenance/observability
+W7225622068,1,PASS,agent provenance/observability
+W7228972268,1,PASS,agent provenance/observability
+W7233563028,1,PASS,agent provenance/observability
+W7226001052,1,PASS,agent provenance/observability
+W7226022564,1,EXCLUDE,E2
+W7233706153,1,PASS,agent provenance/observability
+W7225892065,1,PASS,agent provenance/observability
+W7225821639,1,PASS,agent provenance/observability
+W7225830733,1,PASS,agent provenance/observability
+W7223055490,1,EXCLUDE,E4
+W7225644041,1,PASS,agent provenance/observability
+W7225748943,1,PASS,uncertain relevance
+W7225693249,1,PASS,agent provenance/observability
+W7225380820,1,PASS,uncertain relevance
+W7225385615,1,PASS,agent provenance/observability
+W7225394160,1,PASS,agent provenance/observability
+W7225313270,1,EXCLUDE,E2
+W7225423607,1,EXCLUDE,E2
+W7239462353,1,PASS,agent provenance/observability
+W7225257060,1,PASS,uncertain relevance
+W7225262594,1,PASS,agent provenance/observability
+W7225265235,1,PASS,agent provenance/observability
+W7225141240,1,EXCLUDE,E2
+W7225145700,1,PASS,agent provenance/observability
+W7225156680,1,EXCLUDE,E2
+W7225157424,1,EXCLUDE,E2
+W7225173246,1,PASS,agent provenance/observability
+W7225176460,1,PASS,agent provenance/observability
+W7225192071,1,PASS,agent provenance/observability
+W7225194274,1,EXCLUDE,E2
+W7225269517,1,PASS,agent provenance/observability
+W7225308881,1,PASS,agent provenance/observability
+W7225106039,1,PASS,agent provenance/observability
+W7163565702,1,PASS,agent provenance/observability
+W7225047967,1,EXCLUDE,E2
+W7225065397,1,EXCLUDE,E2
+W7225065916,1,PASS,agent provenance/observability
+W7225159631,1,PASS,agent provenance/observability
+W7225183838,1,PASS,agent provenance/observability
+W7225006319,1,EXCLUDE,E2
+W7225007207,1,PASS,uncertain relevance
+W7225125042,1,PASS,agent provenance/observability
+W7225207371,1,PASS,agent provenance/observability
+W7224861043,1,PASS,agent provenance/observability
+W7224888978,1,EXCLUDE,E1
+W7224186263,1,PASS,agent provenance/observability
+W7224327932,1,EXCLUDE,E4
+W7224895600,1,PASS,agent provenance/observability
+W7224077035,1,PASS,uncertain relevance
+W7224086533,1,PASS,agent provenance/observability
+W7225804447,1,PASS,uncertain relevance
+W7223696698,1,EXCLUDE,E2
+W7223834539,1,PASS,agent provenance/observability
+W7224087092,1,PASS,agent provenance/observability
+W7224116356,1,PASS,agent provenance/observability
+W7224639612,1,PASS,agent provenance/observability
+W7223556161,1,PASS,agent provenance/observability
+W7223695315,1,PASS,agent provenance/observability
+W7223806466,1,PASS,agent provenance/observability
+W7223913009,1,PASS,agent provenance/observability
+W7223453599,1,PASS,agent provenance/observability
+W7223454559,1,EXCLUDE,E4
+W7223466009,1,PASS,agent provenance/observability
+W7225783202,1,PASS,agentic data work
+W7223306886,1,PASS,agent provenance/observability
+W7223337105,1,EXCLUDE,E2
+W7223393458,1,EXCLUDE,E2
+W7223401479,1,EXCLUDE,E4
+W7223659689,1,PASS,agent provenance/observability
+W7223091038,1,EXCLUDE,E2
+W7223147548,1,PASS,agent provenance/observability
+W7223208686,1,PASS,agent provenance/observability
+W7223223128,1,PASS,agent provenance/observability
+W7223232026,1,PASS,agent provenance/observability
+W7240055468,1,PASS,agent provenance/observability
+W7223015347,1,EXCLUDE,E2
+W7223029131,1,EXCLUDE,E2
+W7223035008,1,EXCLUDE,E2
+W7223039647,1,EXCLUDE,E2
+W7223048154,1,EXCLUDE,E2
+W7223066950,1,EXCLUDE,E2
+W7223100958,1,PASS,agent provenance/observability
+W7223482888,1,EXCLUDE,E1
+W7213631281,1,PASS,agent provenance/observability
+W7215071848,1,EXCLUDE,E2
+W7222878302,1,EXCLUDE,E2
+W7222961588,1,EXCLUDE,E2
+W7222975069,1,EXCLUDE,E2
+W7223148919,1,PASS,agent provenance/observability
+W7223159757,1,PASS,agent provenance/observability
+W7222883210,1,EXCLUDE,E2
+W7222887928,1,EXCLUDE,E2
+W7222891849,1,EXCLUDE,E2
+W7222899461,1,EXCLUDE,E2
+W7222797926,1,EXCLUDE,E2
+W7222842213,1,PASS,uncertain relevance
+W7222434673,1,PASS,agent provenance/observability
+W7222714072,1,EXCLUDE,E2
+W7237121025,1,PASS,agent provenance/observability
+W7222301673,1,PASS,agent provenance/observability
+W7222469912,1,PASS,agent provenance/observability
+W7222852317,1,PASS,agent provenance/observability
+W7223084949,1,PASS,agent provenance/observability
+W7221781061,1,PASS,agent provenance/observability
+W7221814070,1,EXCLUDE,E2
+W7222144949,1,EXCLUDE,E2
+W7221548281,1,PASS,uncertain relevance
+W7221616166,1,PASS,agent provenance/observability
+W7221626916,1,EXCLUDE,E2
+W7221782228,1,PASS,agent provenance/observability
+W7221522812,1,EXCLUDE,E2
+W7221537718,1,EXCLUDE,E1
+W7221540700,1,EXCLUDE,E1
+W7221542446,1,EXCLUDE,E2
+W7222995795,1,PASS,agent provenance/observability
+W7221480694,1,PASS,uncertain relevance
+W7223107836,1,PASS,agent provenance/observability
+W7221161006,1,EXCLUDE,E2
+W7167101603,1,PASS,agent provenance/observability
+W7221124735,1,PASS,uncertain relevance
+W7225822593,1,PASS,agent provenance/observability
+W7167248074,1,PASS,agent provenance/observability
+W7220984256,1,PASS,agent provenance/observability
+W7220989872,1,PASS,agent provenance/observability
+W7220923060,1,PASS,agent provenance/observability
+W7220959652,1,PASS,agent provenance/observability
+W7220980858,1,PASS,agent provenance/observability
+W7220402207,1,PASS,agent provenance/observability
+W7220661454,1,PASS,agent provenance/observability
+W7218583911,1,PASS,agent provenance/observability
+W7220741856,1,EXCLUDE,E1
+W7220747431,1,PASS,agent provenance/observability
+W7216289026,1,PASS,agent provenance/observability
+W7221518946,1,PASS,agent provenance/observability
+W7234044862,1,PASS,agent provenance/observability
+W7234442527,1,PASS,agent provenance/observability
+W7237108711,1,PASS,agent provenance/observability
+W7239357875,1,PASS,agent provenance/observability
+W7214919608,1,EXCLUDE,E1
+W7215052942,1,PASS,agent provenance/observability
+W7223754176,1,PASS,agent provenance/observability
+W7162670749,1,PASS,uncertain relevance
+W7214780047,1,PASS,agent provenance/observability
+W7215106671,1,PASS,agent provenance/observability
+W7215125226,1,PASS,agent provenance/observability
+W7222940405,1,PASS,agent provenance/observability
+W7224841285,1,PASS,agent provenance/observability
+W7214624749,1,EXCLUDE,E1
+W7214537103,1,PASS,agent provenance/observability
+W7214627274,1,PASS,agent provenance/observability
+W7214715551,1,PASS,agent provenance/observability
+W7214297365,1,PASS,agent provenance/observability
+W7214376740,1,PASS,agent provenance/observability
+W7214603931,1,PASS,agent provenance/observability
+W7214662697,1,PASS,agent provenance/observability
+W7214066123,1,EXCLUDE,E1
+W7214091370,1,PASS,agent provenance/observability
+W7214002953,1,PASS,agent provenance/observability
+W7214007481,1,PASS,agent provenance/observability
+W7214239941,1,PASS,agent provenance/observability
+W7214312564,1,PASS,agentic data work
+W7213776914,1,PASS,uncertain relevance
+W7213896671,1,PASS,agent provenance/observability
+W7213938264,1,PASS,agent provenance/observability
+W7213751470,1,PASS,agent provenance/observability
+W7213430986,1,PASS,agent provenance/observability
+W7213531353,1,PASS,agent provenance/observability
+W7212433815,1,PASS,agent provenance/observability
+W7212283706,1,PASS,agent provenance/observability
+W7212319970,1,EXCLUDE,E2
+W7218444328,1,PASS,agent provenance/observability
+W7214555551,1,PASS,agent provenance/observability
+W7211930222,1,PASS,agent provenance/observability
+W7210270251,1,PASS,agent provenance/observability
+W7208775337,1,PASS,agent provenance/observability
+W7211904510,1,PASS,agent provenance/observability
+W7207673588,1,PASS,agent provenance/observability
+W7207764188,1,PASS,agent provenance/observability
+W7207543213,1,PASS,agent provenance/observability
+W7207609155,1,PASS,agent provenance/observability
+W7224688262,1,PASS,agent provenance/observability
+W7226003970,1,PASS,agent provenance/observability
+W7226024063,1,PASS,agent provenance/observability
+W7226037033,1,PASS,agent provenance/observability
+W7234770293,1,PASS,agent provenance/observability
+W7235317708,1,PASS,agent provenance/observability
+W7239412617,1,PASS,agent provenance/observability
+W7204824045,1,PASS,agent provenance/observability
+W7204824160,1,PASS,agent provenance/observability
+W7204838808,1,PASS,agent provenance/observability
+W7204885105,1,EXCLUDE,E1
+W7213867979,1,PASS,agent provenance/observability
+W7204896465,1,PASS,agent provenance/observability
+W7213664957,1,PASS,agent provenance/observability
+W7204558938,1,PASS,agent provenance/observability
+W7204586322,1,PASS,agent provenance/observability
+W7204481663,1,PASS,agent provenance/observability
+W7204526542,1,PASS,agent provenance/observability
+W7204187021,1,PASS,agent provenance/observability
+W7204074564,1,PASS,agent provenance/observability
+W7204136393,1,PASS,agent provenance/observability
+W7204081283,1,EXCLUDE,E1
+W7203911012,1,PASS,agent provenance/observability
+W7203936212,1,PASS,agent provenance/observability
+W7204122721,1,PASS,agent provenance/observability
+W7204180844,1,PASS,uncertain relevance
+W7203880275,1,PASS,uncertain relevance
+W7204014523,1,PASS,uncertain relevance
+W7203620352,1,PASS,agent provenance/observability
+W7203902329,1,PASS,agent provenance/observability
+W7203643579,1,PASS,agent provenance/observability
+W7203573125,1,PASS,agent provenance/observability
+W7204106861,1,PASS,agent provenance/observability
+W7203454362,1,PASS,agent provenance/observability
+W7203454427,1,PASS,agent provenance/observability
+W7203447915,1,PASS,agent provenance/observability
+W7203496708,1,PASS,agent provenance/observability
+W7202214541,1,PASS,agent provenance/observability
+W7202282401,1,PASS,agent provenance/observability
+W7202363615,1,EXCLUDE,E1
+W7202135580,1,PASS,agent provenance/observability
+W7202136132,1,PASS,agent provenance/observability
+W7208812968,1,PASS,uncertain relevance
+W7172495754,1,PASS,agent provenance/observability
+W7201869221,1,PASS,agent provenance/observability
+W7172453993,1,PASS,agent provenance/observability
+W7172246548,1,PASS,agent provenance/observability
+W7220241472,1,EXCLUDE,E1
+W7172094721,1,PASS,agent provenance/observability
+W7203904815,1,PASS,agent provenance/observability
+W7212771062,1,PASS,agent provenance/observability
+W7215065064,1,EXCLUDE,E1
+W7220674640,1,PASS,agent provenance/observability
+W7172050783,1,PASS,agent provenance/observability
+W7172274006,1,EXCLUDE,E1
+W7172287493,1,PASS,agent provenance/observability
+W7171768996,1,PASS,agent provenance/observability
+W7171774862,1,PASS,agent provenance/observability
+W7171998456,1,PASS,agent provenance/observability
+W7204021391,1,PASS,agent provenance/observability
+W7171717643,1,PASS,agent provenance/observability
+W7171501194,1,PASS,agent provenance/observability
+W7171501338,1,PASS,agent provenance/observability
+W7171563254,1,PASS,agent provenance/observability
+W7171360357,1,PASS,agent provenance/observability
+W7171396084,1,PASS,agent provenance/observability
+W7171435423,1,PASS,agent provenance/observability
+W7171505992,1,PASS,agent provenance/observability
+W7171530788,1,PASS,agent provenance/observability
+W7170461370,1,PASS,agent provenance/observability
+W7170063172,1,PASS,agent provenance/observability
+W7222950903,1,PASS,agent provenance/observability
+W7170041567,1,PASS,agent provenance/observability
+W7169655131,1,PASS,agent provenance/observability
+W7223732880,1,PASS,agent provenance/observability
+W7212548570,1,EXCLUDE,E1
+W7169091041,1,PASS,agent provenance/observability
+W7168351457,1,PASS,agent provenance/observability
+W7168820958,1,PASS,agent provenance/observability
+W7167424295,1,PASS,agent provenance/observability
+W7168050004,1,PASS,agent provenance/observability
+W7168287082,1,PASS,agent provenance/observability
+W7167692841,1,EXCLUDE,E1
+W7204034665,1,PASS,uncertain relevance
+W7167468479,1,PASS,agent provenance/observability
+W7167491801,1,PASS,agent provenance/observability
+W7167492914,1,PASS,agent provenance/observability
+W7167425705,1,PASS,agent provenance/observability
+W7167825513,1,PASS,agent provenance/observability
+W7169616624,1,PASS,agent provenance/observability
+W7167327742,1,PASS,agent provenance/observability
+W7167342950,1,PASS,agent provenance/observability
+W7167250370,1,PASS,uncertain relevance
+W7167083439,1,PASS,uncertain relevance
+W4417090127,1,PASS,agent provenance/observability
+W7171618434,1,PASS,agent provenance/observability
+W7202298448,1,PASS,agent provenance/observability
+W7167797599,1,PASS,agent provenance/observability
+W7166554708,1,PASS,uncertain relevance
+W7166730347,1,PASS,agent provenance/observability
+W7165849592,1,PASS,agent provenance/observability
+W7217033689,1,PASS,agent provenance/observability
+W7165620260,1,PASS,agent provenance/observability
+W7165665211,1,PASS,agent provenance/observability
+W7165394454,1,PASS,agent provenance/observability
+W7165186174,1,EXCLUDE,E1
+W7164940077,1,PASS,agent provenance/observability
+W7164801495,1,EXCLUDE,E4
+W7164829877,1,EXCLUDE,E4
+W7164832002,1,EXCLUDE,E4
+W7154743760,1,PASS,uncertain relevance
+W7167920938,1,PASS,agentic data work
+W7164333680,1,PASS,agent provenance/observability
+W7164392850,1,PASS,agent provenance/observability
+W7164175407,1,PASS,agent provenance/observability
+W7239559728,1,PASS,agent provenance/observability
+W7164048629,1,PASS,agent provenance/observability
+W7164048760,1,PASS,agent provenance/observability
+W7163654154,1,PASS,agent provenance/observability
+W7163182537,1,PASS,agent provenance/observability
+W7163514742,1,PASS,agent provenance/observability
+W7168381174,1,PASS,agent provenance/observability
+W7168709899,1,PASS,agent provenance/observability
+W7169830851,1,EXCLUDE,E1
+W7171940385,1,PASS,agent provenance/observability
+W7222945551,1,EXCLUDE,E2
+W7162948086,1,PASS,uncertain relevance
+W7163141189,1,PASS,agent provenance/observability
+W7162851785,1,PASS,agent provenance/observability
+W7163051415,1,PASS,agent provenance/observability
+W7162441391,1,PASS,agent provenance/observability
+W7162542657,1,PASS,agent provenance/observability
+W7162393643,1,PASS,agent provenance/observability
+W7162462260,1,PASS,agent provenance/observability
+W4414487281,1,PASS,agent provenance/observability
+W7162239003,1,EXCLUDE,E1
+W7168266214,1,PASS,agent provenance/observability
+W7162130250,1,PASS,agent provenance/observability
+W7161808337,1,EXCLUDE,E1
+W7161586716,1,PASS,agent provenance/observability
+W7169214643,1,PASS,agent provenance/observability
+W7161477954,1,PASS,agent provenance/observability
+W7161486402,1,PASS,agent provenance/observability
+W7161411096,1,PASS,agent provenance/observability
+W7161725019,1,PASS,agent provenance/observability
+W7167608708,1,EXCLUDE,E1
+W7161300865,1,PASS,agent provenance/observability
+W7161112753,1,PASS,agent provenance/observability
+W7161126705,1,PASS,agent provenance/observability
+W7160904716,1,PASS,agent provenance/observability
+W7160939135,1,PASS,agent provenance/observability
+W7160999798,1,PASS,agent provenance/observability
+W7160756960,1,PASS,agent provenance/observability
+W7160761937,1,PASS,agent provenance/observability
+W7160634470,1,PASS,agent provenance/observability
+W7160924037,1,PASS,agent provenance/observability
+W7165748161,1,EXCLUDE,E1
+W7160550555,1,PASS,agent provenance/observability
+W7160593918,1,PASS,uncertain relevance
+W7160727055,1,PASS,agent provenance/observability
+W7160441058,1,PASS,agent provenance/observability
+W7236963715,1,PASS,uncertain relevance
+W7161477990,1,PASS,agent provenance/observability
+W7158510698,1,PASS,agent provenance/observability
+W7158982046,1,PASS,agent provenance/observability
+W7157756524,1,EXCLUDE,E5
+W7158100772,1,PASS,agent provenance/observability
+W7155651554,1,PASS,agent provenance/observability
+W7155627894,1,PASS,agent provenance/observability
+W7170197633,1,PASS,agent provenance/observability
+W4415689625,1,PASS,agent provenance/observability
+W7215925637,1,PASS,agent provenance/observability
+W7130330182,1,EXCLUDE,E1
+W7154948154,1,PASS,uncertain relevance
+W7160921932,1,PASS,agent provenance/observability
+W7154329240,1,PASS,agent provenance/observability
+W7155057181,1,PASS,agent provenance/observability
+W7153997407,1,PASS,agentic data work
+W7167738555,1,PASS,agent provenance/observability
+W7153461656,1,PASS,agent provenance/observability

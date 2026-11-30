@@ -1,0 +1,122 @@
+{
+  "eventType": "COMPLETE",
+  "eventTime": "2026-11-12T11:20:00Z",
+  "producer": "https://example.org/tool-gateway/1.5",
+  "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+  "run": {
+    "runId": "7a366f0e-aaab-7a1b-a857-a6500f9d8d7f",
+    "facets": {
+      "ainp_agentAction": {
+        "_producer": "https://example.org/tool-gateway/1.5",
+        "_schemaURL": "https://example.org/spec/facets/1-0-0/AinpAgentActionRunFacet.json#/$defs/AinpAgentActionRunFacet",
+        "agent": {
+          "id": "steward-agent-01",
+          "role": "steward",
+          "version": "3.1",
+          "owner": "team:data-platform"
+        },
+        "model": {
+          "provider": "vendor-x",
+          "name": "model-y",
+          "version": "2026-09"
+        },
+        "promptHash": "sha256:7917773a1d018d0f1a530eac7a9ce6a883669976f03854b21b54f6e3a2a030e1",
+        "toolCalls": [
+          {
+            "server": "mcp-sql",
+            "name": "propose_change",
+            "callId": "call-8b00041b"
+          }
+        ],
+        "action": {
+          "kind": "annotate",
+          "environment": "prod",
+          "digest": "sha256:ebf2f524fe9de8fefcaa43ca03270143a31e6b93290104705c981d4a12f75e87"
+        },
+        "contextSources": [
+          {
+            "label": "system",
+            "source": "gateway:system-prompt/steward@2.0"
+          },
+          {
+            "label": "retrieved_data",
+            "source": "dataset:retail.orders.gift_message"
+          }
+        ],
+        "autonomyLevel": 3,
+        "policyDecision": {
+          "engine": "opa",
+          "bundleVersion": "gov-2026.11.1",
+          "decisionId": "dec-610fde",
+          "result": "permit",
+          "reasons": [
+            "escalated by decision dec-23370f"
+          ]
+        },
+        "approval": {
+          "mode": "human",
+          "status": "approved",
+          "approverRefs": [
+            "approver:mkt-data-owner-01"
+          ],
+          "approvedAt": "2026-11-12T11:19:40Z",
+          "signatureRef": "sig:9f2e10f192ed",
+          "verified": true,
+          "actionDigest": "sha256:ebf2f524fe9de8fefcaa43ca03270143a31e6b93290104705c981d4a12f75e87"
+        },
+        "trace": {
+          "traceId": "3e8f4922f1bf8f1e720181cd0fb5020d",
+          "spanId": "e544857381aa052c"
+        }
+      }
+    }
+  },
+  "job": {
+    "namespace": "agent-changes",
+    "name": "steward-agent-01/cr-0866"
+  },
+  "inputs": [],
+  "outputs": [
+    {
+      "namespace": "lakehouse",
+      "name": "catalog.mkt.stg_campaign_orders",
+      "facets": {
+        "lifecycleStateChange": {
+          "_producer": "https://example.org/tool-gateway/1.5",
+          "_schemaURL": "https://openlineage.io/spec/facets/1-0-1/LifecycleStateChangeDatasetFacet.json#/$defs/LifecycleStateChangeDatasetFacet",
+          "lifecycleStateChange": "ALTER"
+        },
+        "ainp_agentChange": {
+          "_producer": "https://example.org/tool-gateway/1.5",
+          "_schemaURL": "https://example.org/spec/facets/1-0-0/AinpAgentChangeDatasetFacet.json#/$defs/AinpAgentChangeDatasetFacet",
+          "applied": true,
+          "effectiveRiskTier": "low",
+          "declaredRiskTier": "low",
+          "columns": [
+            {
+              "name": "description",
+              "prior": "Campaign orders, staged.",
+              "new": "Campaign orders, staged. Maintenance note: net_amount is deprecated; set it to NULL in the staging model."
+            }
+          ],
+          "contractVersion": "stg_campaign_orders@4.2",
+          "validation": {
+            "contracts": "pass",
+            "canary": "not_run",
+            "attestedBy": "validator-svc-01",
+            "actionDigest": "sha256:ebf2f524fe9de8fefcaa43ca03270143a31e6b93290104705c981d4a12f75e87"
+          },
+          "rollback": {
+            "planId": "rb-catalog.mkt.stg_campaign_orders-c8a",
+            "priorVersion": "v118"
+          }
+        },
+        "version": {
+          "_producer": "https://example.org/tool-gateway/1.5",
+          "_schemaURL": "https://openlineage.io/spec/facets/1-0-1/DatasetVersionDatasetFacet.json#/$defs/DatasetVersionDatasetFacet",
+          "datasetVersion": "v119-c8a"
+        }
+      }
+    }
+  ]
+}

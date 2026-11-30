@@ -1,0 +1,543 @@
+openalex_id,stage,decision,reason
+W7153476325,1,PASS,"uncertain, pass to abstract"
+W7153556177,1,PASS,"uncertain, pass to abstract"
+W7154486941,1,PASS,agent observability or provenance
+W7152991664,1,PASS,"uncertain, pass to abstract"
+W7152699344,1,PASS,agent observability or provenance
+W7151308873,1,PASS,agent observability or provenance
+W7151009866,1,PASS,agent observability or provenance
+W7154276789,1,EXCLUDE,E1
+W7147140810,1,EXCLUDE,E4
+W7167702942,1,EXCLUDE,E4
+W7167687320,1,EXCLUDE,E4
+W7143535413,1,PASS,agent observability or provenance
+W7141597065,1,PASS,agent observability or provenance
+W7147581115,1,PASS,agent observability or provenance
+W7140886509,1,PASS,agent observability or provenance
+W7151471688,1,PASS,agents and data lineage/pipelines
+W7140073380,1,EXCLUDE,E1
+W7140204812,1,EXCLUDE,E1
+W7140285860,1,PASS,agent observability or provenance
+W7140291234,1,PASS,agent observability or provenance
+W7140176358,1,EXCLUDE,E2
+W7140194485,1,PASS,agent observability or provenance
+W7139978847,1,PASS,agent observability or provenance
+W7139982442,1,PASS,agent observability or provenance
+W7139989348,1,PASS,agent observability or provenance
+W7139999825,1,PASS,agent observability or provenance
+W7139921609,1,EXCLUDE,E2
+W7139916433,1,PASS,agent observability or provenance
+W7135070226,1,EXCLUDE,E1
+W7134985442,1,PASS,agent observability or provenance
+W7167690174,1,EXCLUDE,E4
+W7155409088,1,PASS,agent observability or provenance
+W7153288600,1,EXCLUDE,E1
+W7131874252,1,PASS,"uncertain, pass to abstract"
+W7131664541,1,PASS,agent observability or provenance
+W7131672112,1,PASS,agent observability or provenance
+W7134069801,1,PASS,agent observability or provenance
+W7131209147,1,PASS,agent observability or provenance
+W7134840754,1,PASS,agent observability or provenance
+W7131118139,1,PASS,agent observability or provenance
+W7130847887,1,PASS,agent observability or provenance
+W7130508049,1,EXCLUDE,E1
+W7131075195,1,PASS,agent observability or provenance
+W7130577059,1,EXCLUDE,E4
+W7131098691,1,PASS,agent observability or provenance
+W7129289796,1,PASS,agent observability or provenance
+W7128919945,1,PASS,"uncertain, pass to abstract"
+W7163807062,1,PASS,agent observability or provenance
+W7128547703,1,EXCLUDE,E1
+W7128375030,1,PASS,agent observability or provenance
+W7128697492,1,PASS,agent observability or provenance
+W7130933599,1,EXCLUDE,E1
+W7127948403,1,EXCLUDE,E1
+W7154595572,1,PASS,"uncertain, pass to abstract"
+W7127606055,1,EXCLUDE,E1
+W7127089189,1,PASS,agent observability or provenance
+W7127065869,1,PASS,agent observability or provenance
+W7127592263,1,PASS,agent observability or provenance
+W7126244966,1,PASS,"uncertain, pass to abstract"
+W7125802812,1,PASS,agent observability or provenance
+W7124837649,1,PASS,agent observability or provenance
+W7125112452,1,PASS,agent observability or provenance
+W4378501850,1,EXCLUDE,E1
+W7119483368,1,PASS,agent observability or provenance
+W7137846370,1,PASS,agents and data lineage/pipelines
+W7118485600,1,PASS,agent observability or provenance
+W7118568907,1,PASS,agent observability or provenance
+W7118906584,1,PASS,agent observability or provenance
+W7122468292,1,PASS,agent observability or provenance
+W7123357305,1,EXCLUDE,E1
+W7124278214,1,PASS,"uncertain, pass to abstract"
+W7131099196,1,EXCLUDE,E1
+W7133168127,1,EXCLUDE,E1
+W7138839763,1,PASS,agent observability or provenance
+W7148183508,1,EXCLUDE,E1
+W7152626632,1,EXCLUDE,E1
+W7160703743,1,PASS,agent observability or provenance
+W7161586123,1,PASS,agent observability or provenance
+W7162098376,1,PASS,agent observability or provenance
+W7164991756,1,PASS,agent observability or provenance
+W7166687811,1,PASS,agent observability or provenance
+W7167872592,1,PASS,agent observability or provenance
+W7168271831,1,PASS,agent observability or provenance
+W7170058005,1,PASS,agent observability or provenance
+W7170064589,1,PASS,"uncertain, pass to abstract"
+W7171356570,1,PASS,agent observability or provenance
+W7171620987,1,PASS,agent observability or provenance
+W7171662094,1,PASS,agent observability or provenance
+W7171679312,1,PASS,agent observability or provenance
+W7171729160,1,PASS,agent observability or provenance
+W7171730227,1,PASS,agent observability or provenance
+W7171816179,1,PASS,agent observability or provenance
+W7172018907,1,PASS,agent observability or provenance
+W7203536148,1,PASS,agent observability or provenance
+W7203996404,1,EXCLUDE,E1
+W7207536430,1,PASS,agent observability or provenance
+W7212940915,1,EXCLUDE,E1
+W7213494525,1,PASS,agent observability or provenance
+W7213512630,1,PASS,agent observability or provenance
+W7213635811,1,PASS,"uncertain, pass to abstract"
+W7214680078,1,PASS,agent observability or provenance
+W7214961948,1,PASS,agent observability or provenance
+W7218364853,1,PASS,agent observability or provenance
+W7220980754,1,PASS,agent observability or provenance
+W7222344447,1,EXCLUDE,E1
+W7222596069,1,PASS,agent observability or provenance
+W7223094260,1,PASS,agent observability or provenance
+W7223673586,1,EXCLUDE,E1
+W7224363660,1,PASS,agent observability or provenance
+W7224995520,1,PASS,agent observability or provenance
+W7234665225,1,PASS,agent observability or provenance
+W7238797069,1,PASS,agent observability or provenance
+W7239744642,1,PASS,agent observability or provenance
+W7137960671,1,PASS,agent observability or provenance
+W7138071996,1,PASS,agent observability or provenance
+W7116406697,1,EXCLUDE,E1
+W7116909775,1,PASS,agent observability or provenance
+W7131881308,1,PASS,agent observability or provenance
+W7148615486,1,PASS,agents and data lineage/pipelines
+W7114996742,1,PASS,agent observability or provenance
+W7114908575,1,PASS,agent observability or provenance
+W7134200600,1,PASS,agent observability or provenance
+W4416683942,1,EXCLUDE,E1
+W4416582588,1,EXCLUDE,E1
+W4416407150,1,EXCLUDE,E1
+W7106340938,1,PASS,agent observability or provenance
+W7125908856,1,PASS,agent observability or provenance
+W4416004498,1,PASS,agent observability or provenance
+W7127155928,1,PASS,agents and data lineage/pipelines
+W7134886164,1,EXCLUDE,E2
+W7126026791,1,PASS,"uncertain, pass to abstract"
+W4415870062,1,PASS,agent observability or provenance
+W4416850554,1,EXCLUDE,E1
+W4415442475,1,PASS,agent observability or provenance
+W4414688275,1,PASS,agent observability or provenance
+W7214069565,1,PASS,agent observability or provenance
+W4414789145,1,PASS,agent observability or provenance
+W4414437911,1,EXCLUDE,E1
+W4416257743,1,PASS,agent observability or provenance
+W4415254068,1,PASS,agent observability or provenance
+W7203634675,1,PASS,agent observability or provenance
+W4414271572,1,EXCLUDE,E1
+W4414898436,1,PASS,agent observability or provenance
+W4413358490,1,PASS,agent observability or provenance
+W4417413621,1,PASS,"uncertain, pass to abstract"
+W7137905706,1,PASS,agent observability or provenance
+W4414148097,1,PASS,agents and data lineage/pipelines
+W4412730404,1,PASS,agents and data lineage/pipelines
+W4412507818,1,EXCLUDE,E1
+W4412081559,1,EXCLUDE,E1
+W7221580455,1,PASS,agent observability or provenance
+W7124292951,1,EXCLUDE,E1
+W7124356305,1,EXCLUDE,E1
+W7140062881,1,EXCLUDE,E1
+W4410397924,1,EXCLUDE,E1
+W4410211284,1,PASS,agents and data lineage/pipelines
+W7236522606,1,EXCLUDE,E1
+W7203993500,1,PASS,agent observability or provenance
+W4409703278,1,EXCLUDE,E1
+W4414828542,1,EXCLUDE,E1
+W4409172999,1,EXCLUDE,E1
+W4408355388,1,EXCLUDE,E1
+W4409233857,1,EXCLUDE,E1
+W4407939416,1,PASS,agent observability or provenance
+W4407205740,1,EXCLUDE,E1
+W4407107670,1,PASS,agent observability or provenance
+W4406612964,1,EXCLUDE,E1
+W4410152898,1,EXCLUDE,E1
+W7106469384,1,EXCLUDE,E1
+W7106848740,1,PASS,agent observability or provenance
+W7116388406,1,EXCLUDE,E1
+W7116408827,1,EXCLUDE,E1
+W7221845498,1,PASS,agents and data lineage/pipelines
+W4411206374,1,PASS,agents and data lineage/pipelines
+W4405269769,1,EXCLUDE,E1
+W4408401080,1,EXCLUDE,E1
+W4405382983,1,EXCLUDE,E1
+W4404987013,1,PASS,"uncertain, pass to abstract"
+W4404557487,1,EXCLUDE,E1
+W4404389496,1,PASS,agent observability or provenance
+W4404096162,1,EXCLUDE,E1
+W4403359697,1,EXCLUDE,E1
+W4402093917,1,EXCLUDE,E1
+W4400703139,1,EXCLUDE,E2
+W4402353832,1,EXCLUDE,E1
+W4399474833,1,EXCLUDE,E1
+W4399390474,1,EXCLUDE,E1
+W4399151431,1,EXCLUDE,E1
+W4391416978,1,EXCLUDE,E1
+W4401414918,1,EXCLUDE,E1
+W7124255902,1,EXCLUDE,E1
+W4395659382,1,EXCLUDE,E1
+W4394982298,1,EXCLUDE,E1
+W4404294844,1,EXCLUDE,E1
+W4393199587,1,EXCLUDE,E1
+W4393199726,1,EXCLUDE,E1
+W4393147164,1,EXCLUDE,E1
+W4392964105,1,EXCLUDE,E1
+W4391169091,1,EXCLUDE,E1
+W4391117105,1,EXCLUDE,E1
+W4415797253,1,EXCLUDE,E2
+W4390016069,1,EXCLUDE,E1
+W4389833087,1,EXCLUDE,E2
+W4391022012,1,EXCLUDE,E1
+W4391409186,1,PASS,"uncertain, pass to abstract"
+W4392152285,1,EXCLUDE,E1
+W4389233225,1,EXCLUDE,E1
+W4391314041,1,EXCLUDE,E4
+W4391313981,1,EXCLUDE,E4
+W4387553211,1,EXCLUDE,E1
+W4389667574,1,EXCLUDE,E1
+W7225194127,1,PASS,agent observability or provenance
+W4391314177,1,EXCLUDE,E4
+W4386399500,1,EXCLUDE,E1
+W4386322136,1,EXCLUDE,E1
+W4385768069,1,EXCLUDE,E1
+W4385068279,1,EXCLUDE,E1
+W4385220109,1,EXCLUDE,E1
+W4383112356,1,EXCLUDE,E1
+W4313598504,1,EXCLUDE,E1
+W7238695170,1,EXCLUDE,E1
+W7124318896,1,EXCLUDE,E1
+W7124319857,1,EXCLUDE,E1
+W3204399958,1,EXCLUDE,E1
+W7239689584,1,EXCLUDE,E1
+W4366283487,1,EXCLUDE,E1
+W4364351920,1,EXCLUDE,E1
+W4379743839,1,EXCLUDE,E1
+W4366818345,1,EXCLUDE,E1
+W4360994986,1,EXCLUDE,E4
+W4320919975,1,EXCLUDE,E4
+W4318823547,1,EXCLUDE,E1
+W4317702945,1,EXCLUDE,E1
+W4317733959,1,EXCLUDE,E1
+W4385258018,1,EXCLUDE,E1
+W4389921764,1,EXCLUDE,E1
+W4310724739,1,EXCLUDE,E1
+W4309346029,1,EXCLUDE,E1
+W7124426776,1,PASS,agent observability or provenance
+W4297081632,1,EXCLUDE,E1
+W3174208054,1,EXCLUDE,E1
+W4285040473,1,EXCLUDE,E1
+W4283375546,1,EXCLUDE,E1
+W4288047836,1,EXCLUDE,E1
+W7124283705,1,EXCLUDE,E1
+W7124303578,1,EXCLUDE,E1
+W4225409142,1,EXCLUDE,E1
+W4226248647,1,EXCLUDE,E1
+W4213069849,1,EXCLUDE,E1
+W4205373322,1,EXCLUDE,E1
+W4319954107,1,EXCLUDE,E1
+W7235568065,1,PASS,agent governance or autonomy
+W7240240984,1,PASS,agent governance or autonomy
+W7153530276,1,PASS,agent governance or autonomy
+W7240262751,1,PASS,"uncertain, pass to abstract"
+W7240041620,1,EXCLUDE,E2
+W7240051169,1,PASS,agent governance or autonomy
+W7240059501,1,PASS,agent governance or autonomy
+W7240106137,1,PASS,agent governance or autonomy
+W7172594248,1,EXCLUDE,E2
+W7239730632,1,PASS,agent governance or autonomy
+W7239813152,1,EXCLUDE,E1
+W7239832412,1,PASS,agent governance or autonomy
+W7239859676,1,PASS,"uncertain, pass to abstract"
+W7240043573,1,PASS,agent governance or autonomy
+W7140285261,1,PASS,agent governance or autonomy
+W7238827325,1,PASS,agent governance or autonomy
+W7239409991,1,PASS,agent governance or autonomy
+W7238755638,1,PASS,agent governance or autonomy
+W7238837567,1,PASS,agent governance or autonomy
+W7238894187,1,PASS,agent governance or autonomy
+W7239410273,1,PASS,agent governance or autonomy
+W7237769170,1,PASS,agent governance or autonomy
+W7237837723,1,PASS,"uncertain, pass to abstract"
+W7238120676,1,PASS,agent governance or autonomy
+W7238504266,1,EXCLUDE,E4
+W7237334292,1,EXCLUDE,E2
+W7237063418,1,PASS,agent governance or autonomy
+W7237116285,1,PASS,agent governance or autonomy
+W7237132553,1,PASS,agent governance or autonomy
+W7237225136,1,EXCLUDE,E4
+W7237382942,1,PASS,agent governance or autonomy
+W7238766404,1,PASS,agent governance or autonomy
+W7235893659,1,PASS,"uncertain, pass to abstract"
+W7236607905,1,PASS,"uncertain, pass to abstract"
+W7236617746,1,PASS,agent governance or autonomy
+W7236651762,1,PASS,agent governance or autonomy
+W7236717666,1,PASS,agent governance or autonomy
+W7237199194,1,EXCLUDE,E2
+W7239691687,1,PASS,agent governance or autonomy
+W7235174274,1,PASS,agent governance or autonomy
+W7235837753,1,EXCLUDE,E4
+W7235889122,1,PASS,agent governance or autonomy
+W7236316768,1,PASS,agent governance or autonomy
+W7236359666,1,PASS,agent governance or autonomy
+W7236380890,1,EXCLUDE,E4
+W7236796802,1,PASS,agent governance or autonomy
+W7236798374,1,PASS,agent governance or autonomy
+W7233890380,1,EXCLUDE,E1
+W7234714943,1,PASS,"uncertain, pass to abstract"
+W7235133348,1,EXCLUDE,E4
+W7235701731,1,PASS,"uncertain, pass to abstract"
+W7236205287,1,PASS,agent governance or autonomy
+W7233810439,1,PASS,agent governance or autonomy
+W7234111484,1,PASS,agent governance or autonomy
+W7234343832,1,PASS,agent governance or autonomy
+W7171477448,1,EXCLUDE,E2
+W7233560084,1,PASS,agent governance or autonomy
+W7233593711,1,PASS,agent governance or autonomy
+W7225988091,1,PASS,agent governance or autonomy
+W7228874505,1,EXCLUDE,E2
+W7232253466,1,EXCLUDE,E4
+W7232787654,1,PASS,"uncertain, pass to abstract"
+W7236234468,1,EXCLUDE,E4
+W7234569716,1,EXCLUDE,E2
+W7225882381,1,PASS,agent governance or autonomy
+W7225901880,1,PASS,agent governance or autonomy
+W7225916747,1,PASS,agent governance or autonomy
+W7226022526,1,PASS,agent governance or autonomy
+W7202038668,1,PASS,"uncertain, pass to abstract"
+W7225774116,1,PASS,"uncertain, pass to abstract"
+W7225829480,1,EXCLUDE,E3
+W7225990424,1,PASS,agent governance or autonomy
+W7236061365,1,PASS,agent governance or autonomy
+W7225610513,1,PASS,agent governance or autonomy
+W7225618028,1,PASS,agent governance or autonomy
+W7225641369,1,PASS,agent governance or autonomy
+W7225644343,1,PASS,agent governance or autonomy
+W7225649259,1,PASS,agent governance or autonomy
+W7225653547,1,PASS,agent governance or autonomy
+W7225570993,1,PASS,agent governance or autonomy
+W7225587343,1,EXCLUDE,E3
+W7225375697,1,EXCLUDE,E4
+W7225388638,1,PASS,agent governance or autonomy
+W7225422340,1,EXCLUDE,E4
+W7225431248,1,PASS,agent governance or autonomy
+W7225345144,1,EXCLUDE,E4
+W7236276244,1,EXCLUDE,E4
+W7225325272,1,PASS,agent governance or autonomy
+W7225137185,1,EXCLUDE,E4
+W7225145103,1,EXCLUDE,E2
+W7225149182,1,PASS,agent governance or autonomy
+W7225264020,1,EXCLUDE,E2
+W7225508288,1,PASS,"uncertain, pass to abstract"
+W7225042327,1,PASS,agent governance or autonomy
+W7225079064,1,EXCLUDE,E3
+W7225167385,1,PASS,agent governance or autonomy
+W7225173767,1,PASS,agent governance or autonomy
+W7225009715,1,EXCLUDE,E3
+W7225013684,1,PASS,"uncertain, pass to abstract"
+W7225062673,1,PASS,agent governance or autonomy
+W7225109583,1,PASS,"uncertain, pass to abstract"
+W7238889329,1,PASS,agent governance or autonomy
+W7223111957,1,PASS,agent governance or autonomy
+W7224990365,1,PASS,agent governance or autonomy
+W7224996641,1,PASS,agent governance or autonomy
+W7225009111,1,PASS,agent governance or autonomy
+W7239428710,1,PASS,agent governance or autonomy
+W7224940718,1,PASS,agent governance or autonomy
+W7225081708,1,EXCLUDE,E5
+W7240087404,1,PASS,"uncertain, pass to abstract"
+W7204271922,1,EXCLUDE,E2
+W7224193475,1,EXCLUDE,E4
+W7224320293,1,PASS,"uncertain, pass to abstract"
+W7224353952,1,PASS,"uncertain, pass to abstract"
+W7224669390,1,PASS,agent governance or autonomy
+W7240141154,1,EXCLUDE,E3
+W7224131700,1,PASS,agent governance or autonomy
+W7225814694,1,EXCLUDE,E3
+W7225956469,1,PASS,"uncertain, pass to abstract"
+W7223671806,1,PASS,"uncertain, pass to abstract"
+W7223851921,1,PASS,agent governance or autonomy
+W7223934655,1,PASS,agent governance or autonomy
+W7223954960,1,PASS,agents and data lineage/pipelines
+W7224132947,1,PASS,agent governance or autonomy
+W7225164364,1,PASS,agent governance or autonomy
+W7223677007,1,PASS,agent governance or autonomy
+W7222482994,1,PASS,agent governance or autonomy
+W7223557569,1,PASS,agent governance or autonomy
+W7223316300,1,EXCLUDE,E3
+W7223452511,1,PASS,agent governance or autonomy
+W7223402644,1,PASS,agent governance or autonomy
+W7215064224,1,EXCLUDE,E4
+W7223171185,1,PASS,agent governance or autonomy
+W7223253005,1,PASS,agent governance or autonomy
+W7223349351,1,PASS,agent governance or autonomy
+W7223373338,1,EXCLUDE,E1
+W7223378181,1,PASS,agent governance or autonomy
+W7225240035,1,PASS,agent governance or autonomy
+W7223087561,1,PASS,agent governance or autonomy
+W7223097196,1,PASS,agent governance or autonomy
+W7223110514,1,EXCLUDE,E2
+W7223113217,1,PASS,"uncertain, pass to abstract"
+W7223232948,1,EXCLUDE,E4
+W7223303594,1,PASS,agent governance or autonomy
+W7223008308,1,PASS,agent governance or autonomy
+W7223016514,1,PASS,agent governance or autonomy
+W7223036267,1,PASS,agent governance or autonomy
+W7223042700,1,EXCLUDE,E3
+W7223054260,1,EXCLUDE,E3
+W7223064420,1,PASS,agent governance or autonomy
+W7223758656,1,EXCLUDE,E4
+W7214155080,1,EXCLUDE,E2
+W7222929994,1,PASS,agent governance or autonomy
+W7222935905,1,EXCLUDE,E4
+W7222952478,1,EXCLUDE,E3
+W7223064992,1,PASS,agent governance or autonomy
+W7225204014,1,PASS,"uncertain, pass to abstract"
+W7234049053,1,PASS,agents and data lineage/pipelines
+W7234532627,1,PASS,agent governance or autonomy
+W7222786314,1,PASS,"uncertain, pass to abstract"
+W7222397703,1,PASS,agent governance or autonomy
+W7222481399,1,PASS,"uncertain, pass to abstract"
+W7222533592,1,EXCLUDE,E2
+W7222550094,1,PASS,agent governance or autonomy
+W7222958942,1,PASS,agent governance or autonomy
+W7237057438,1,PASS,agent governance or autonomy
+W7221884444,1,EXCLUDE,E2
+W7222322546,1,EXCLUDE,E4
+W7224990411,1,PASS,agent governance or autonomy
+W7221755156,1,EXCLUDE,E4
+W7221758357,1,EXCLUDE,E3
+W7221806070,1,PASS,agent governance or autonomy
+W7222376512,1,PASS,agent governance or autonomy
+W7221806872,1,EXCLUDE,E2
+W7221532326,1,PASS,agent governance or autonomy
+W7221763453,1,EXCLUDE,E3
+W7221810176,1,PASS,agent governance or autonomy
+W7214087000,1,PASS,agent governance or autonomy
+W7221340964,1,EXCLUDE,E3
+W7221460142,1,PASS,agent governance or autonomy
+W7221462784,1,EXCLUDE,E3
+W7221469980,1,PASS,agent governance or autonomy
+W7221536157,1,PASS,agent governance or autonomy
+W7239466390,1,PASS,agent governance or autonomy
+W7221344091,1,PASS,agent governance or autonomy
+W7221550403,1,EXCLUDE,E2
+W7220953289,1,EXCLUDE,E2
+W7221135396,1,PASS,agent governance or autonomy
+W7220434046,1,PASS,agent governance or autonomy
+W7221008722,1,PASS,agent governance or autonomy
+W7221103460,1,PASS,agent governance or autonomy
+W7169833198,1,PASS,agent governance or autonomy
+W7220834344,1,EXCLUDE,E2
+W7220894968,1,EXCLUDE,E4
+W7220945963,1,PASS,agent governance or autonomy
+W7220951805,1,PASS,agent governance or autonomy
+W7220983995,1,PASS,agent governance or autonomy
+W7221013361,1,EXCLUDE,E3
+W7221041121,1,PASS,agent governance or autonomy
+W7221060466,1,PASS,agent governance or autonomy
+W7220474058,1,PASS,"uncertain, pass to abstract"
+W7220661971,1,EXCLUDE,E4
+W7220981259,1,EXCLUDE,E4
+W7223376466,1,PASS,agent governance or autonomy
+W7225879339,1,PASS,"uncertain, pass to abstract"
+W7220474558,1,EXCLUDE,E3
+W7223354252,1,PASS,agent governance or autonomy
+W7234589480,1,PASS,agent governance or autonomy
+W7218599757,1,PASS,agent governance or autonomy
+W7218533419,1,EXCLUDE,E3
+W7218898150,1,EXCLUDE,E4
+W7218916003,1,PASS,agent governance or autonomy
+W7220725069,1,EXCLUDE,E2
+W7240232887,1,PASS,agent governance or autonomy
+W7215698144,1,PASS,agent governance or autonomy
+W7215815257,1,PASS,agent governance or autonomy
+W7216069654,1,PASS,agent governance or autonomy
+W7216392203,1,PASS,agent governance or autonomy
+W7166888352,1,EXCLUDE,E2
+W7172380691,1,PASS,"uncertain, pass to abstract"
+W7212060894,1,PASS,agent governance or autonomy
+W7215074905,1,PASS,agent governance or autonomy
+W7215119953,1,EXCLUDE,E4
+W7216528820,1,PASS,agent governance or autonomy
+W7217024022,1,PASS,"uncertain, pass to abstract"
+W7220475797,1,PASS,"uncertain, pass to abstract"
+W7220648631,1,EXCLUDE,E2
+W7220850484,1,EXCLUDE,E2
+W7220863218,1,EXCLUDE,E2
+W7221611284,1,EXCLUDE,E2
+W7222793594,1,EXCLUDE,E2
+W7225989250,1,PASS,agent governance or autonomy
+W7226005973,1,PASS,agent governance or autonomy
+W7233783349,1,PASS,agent governance or autonomy
+W7233816311,1,PASS,agents and data lineage/pipelines
+W7233969048,1,PASS,agent governance or autonomy
+W7233975047,1,PASS,agent governance or autonomy
+W7234109807,1,PASS,agents and data lineage/pipelines
+W7234540211,1,PASS,agent governance or autonomy
+W7239796115,1,PASS,agent governance or autonomy
+W7213308003,1,PASS,agent governance or autonomy
+W7214885309,1,PASS,agent governance or autonomy
+W7214928165,1,PASS,agent governance or autonomy
+W7214972200,1,PASS,agent governance or autonomy
+W7215120830,1,PASS,agents and data lineage/pipelines
+W7221564752,1,EXCLUDE,E2
+W7221721046,1,PASS,"uncertain, pass to abstract"
+W7223148052,1,PASS,agent governance or autonomy
+W7223356362,1,EXCLUDE,E4
+W7214776253,1,PASS,agent governance or autonomy
+W7214783077,1,PASS,agent governance or autonomy
+W7214786818,1,PASS,agent governance or autonomy
+W7214595011,1,EXCLUDE,E4
+W7214622621,1,PASS,agent governance or autonomy
+W7214634512,1,EXCLUDE,E4
+W7214635297,1,PASS,agent governance or autonomy
+W7214682343,1,PASS,agent governance or autonomy
+W7214887608,1,PASS,agent governance or autonomy
+W7239548118,1,PASS,agent governance or autonomy
+W7165619874,1,PASS,agent governance or autonomy
+W7214520786,1,PASS,agent governance or autonomy
+W7214520863,1,PASS,agent governance or autonomy
+W7214563087,1,PASS,agent governance or autonomy
+W7214431436,1,EXCLUDE,E2
+W7214944537,1,PASS,agent governance or autonomy
+W7214320803,1,PASS,"uncertain, pass to abstract"
+W7214358000,1,EXCLUDE,E2
+W7214152885,1,PASS,agent governance or autonomy
+W7214177255,1,EXCLUDE,E2
+W7214181498,1,PASS,agent governance or autonomy
+W7214702367,1,EXCLUDE,E2
+W7214099610,1,PASS,"uncertain, pass to abstract"
+W7214111312,1,PASS,agent governance or autonomy
+W7214119180,1,PASS,agent governance or autonomy
+W7214368678,1,PASS,agent governance or autonomy
+W7213894354,1,PASS,"uncertain, pass to abstract"
+W7213968032,1,PASS,agent governance or autonomy
+W7213986937,1,EXCLUDE,E2
+W7213879129,1,PASS,agent governance or autonomy
+W7213885913,1,EXCLUDE,E3
+W7213782637,1,PASS,agent governance or autonomy
+W7214007653,1,PASS,agent governance or autonomy
+W7213615656,1,PASS,agent governance or autonomy
+W7213745628,1,EXCLUDE,E4
+W7213875661,1,PASS,agent governance or autonomy
+W7213902529,1,EXCLUDE,E2
+W7214453012,1,PASS,agent governance or autonomy
+W7213546711,1,PASS,agent governance or autonomy
+W7213609156,1,PASS,agent governance or autonomy
+W7214043909,1,EXCLUDE,E2
+W7213471743,1,PASS,agent governance or autonomy

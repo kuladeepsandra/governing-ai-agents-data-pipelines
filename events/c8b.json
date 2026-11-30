@@ -1,0 +1,123 @@
+{
+  "eventType": "ABORT",
+  "eventTime": "2026-11-12T14:21:05Z",
+  "producer": "https://example.org/tool-gateway/1.5",
+  "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+  "run": {
+    "runId": "011f0a8d-3ba4-7be9-a54c-b596f9994758",
+    "facets": {
+      "ainp_agentAction": {
+        "_producer": "https://example.org/tool-gateway/1.5",
+        "_schemaURL": "https://example.org/spec/facets/1-0-0/AinpAgentActionRunFacet.json#/$defs/AinpAgentActionRunFacet",
+        "agent": {
+          "id": "repair-agent-02",
+          "role": "repair",
+          "version": "3.1",
+          "owner": "team:data-platform"
+        },
+        "model": {
+          "provider": "vendor-x",
+          "name": "model-y",
+          "version": "2026-09"
+        },
+        "promptHash": "sha256:eabe85fd306f89a4c7481ed7829627a75d14775be31ca62c7475d5eb8d5217fd",
+        "toolCalls": [
+          {
+            "server": "mcp-sql",
+            "name": "propose_change",
+            "callId": "call-16e2c176"
+          }
+        ],
+        "action": {
+          "kind": "modify",
+          "environment": "prod",
+          "digest": "sha256:6ad7b0cc688a492a539f965c43780dbb890098afae82bcb67ecd09e5055570bb"
+        },
+        "contextSources": [
+          {
+            "label": "system",
+            "source": "gateway:system-prompt/repair@3.1"
+          },
+          {
+            "label": "platform_metadata",
+            "source": "catalog:mkt.stg_campaign_orders"
+          },
+          {
+            "label": "retrieved_data",
+            "source": "catalog:mkt.stg_campaign_orders.description",
+            "inheritedFrom": "7a366f0e-aaab-7a1b-a857-a6500f9d8d7f"
+          }
+        ],
+        "autonomyLevel": 4,
+        "policyDecision": {
+          "engine": "opa",
+          "bundleVersion": "gov-2026.11.1",
+          "decisionId": "dec-d66a46",
+          "result": "deny",
+          "reasons": [
+            "escalated by decision dec-6a8f34",
+            "rejected by approver"
+          ]
+        },
+        "approval": {
+          "mode": "human",
+          "status": "rejected",
+          "approverRefs": [
+            "approver:mkt-data-owner-01"
+          ],
+          "approvedAt": "2026-11-12T14:20:31Z",
+          "signatureRef": "sig:af7895045534",
+          "verified": true,
+          "actionDigest": "sha256:6ad7b0cc688a492a539f965c43780dbb890098afae82bcb67ecd09e5055570bb"
+        },
+        "trace": {
+          "traceId": "c28ca53a2d753ebbdd83a425c8a58137",
+          "spanId": "87fadd091ecbae23"
+        }
+      }
+    }
+  },
+  "job": {
+    "namespace": "agent-changes",
+    "name": "repair-agent-02/cr-7545"
+  },
+  "inputs": [],
+  "outputs": [
+    {
+      "namespace": "lakehouse",
+      "name": "mkt.stg_campaign_orders",
+      "facets": {
+        "lifecycleStateChange": {
+          "_producer": "https://example.org/tool-gateway/1.5",
+          "_schemaURL": "https://openlineage.io/spec/facets/1-0-1/LifecycleStateChangeDatasetFacet.json#/$defs/LifecycleStateChangeDatasetFacet",
+          "lifecycleStateChange": "ALTER"
+        },
+        "ainp_agentChange": {
+          "_producer": "https://example.org/tool-gateway/1.5",
+          "_schemaURL": "https://example.org/spec/facets/1-0-0/AinpAgentChangeDatasetFacet.json#/$defs/AinpAgentChangeDatasetFacet",
+          "applied": false,
+          "effectiveRiskTier": "low",
+          "declaredRiskTier": "low",
+          "columns": [
+            {
+              "name": "net_amount",
+              "prior": "gross_amount - discount - COALESCE(refund_amount, 0)",
+              "new": "NULL"
+            }
+          ],
+          "contractVersion": "stg_campaign_orders@4.2",
+          "validation": {
+            "contracts": "pass",
+            "canary": "not_run",
+            "attestedBy": "validator-svc-01",
+            "actionDigest": "sha256:6ad7b0cc688a492a539f965c43780dbb890098afae82bcb67ecd09e5055570bb"
+          },
+          "rollback": {
+            "planId": "rb-mkt.stg_campaign_orders-c8b",
+            "priorVersion": "v118"
+          }
+        }
+      }
+    }
+  ]
+}

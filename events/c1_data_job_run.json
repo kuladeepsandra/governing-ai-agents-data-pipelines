@@ -1,0 +1,38 @@
+{
+  "eventType": "COMPLETE",
+  "eventTime": "2026-11-04T02:00:41Z",
+  "producer": "https://example.org/orchestrator/9.2",
+  "schemaURL": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/RunEvent",
+  "run": {
+    "runId": "2a17132d-6fe8-72b9-a352-da004b5ef7ea",
+    "facets": {}
+  },
+  "job": {
+    "namespace": "retail",
+    "name": "stg_orders_to_fct_revenue",
+    "facets": {
+      "ainp_agentProvenance": {
+        "_producer": "https://example.org/tool-gateway/1.5",
+        "_schemaURL": "https://example.org/spec/facets/1-0-0/AinpAgentProvenanceJobFacet.json#/$defs/AinpAgentProvenanceJobFacet",
+        "authoredBy": "mixed",
+        "authorAgentId": "repair-agent-02",
+        "changeRunId": "227f12eb-f9bd-738f-a8ca-81b7f9629978",
+        "changeRequestId": "cr-0d1a",
+        "diffHash": "sha256:4be3098657fc4d383170709660b15930b8fb058414b8609761d622c8bffab378",
+        "baseVersion": "git:4be1c09"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "namespace": "lakehouse",
+      "name": "finance.stg_orders"
+    }
+  ],
+  "outputs": [
+    {
+      "namespace": "lakehouse",
+      "name": "finance.fct_revenue"
+    }
+  ]
+}

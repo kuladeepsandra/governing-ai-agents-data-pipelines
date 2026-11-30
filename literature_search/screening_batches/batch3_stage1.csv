@@ -1,0 +1,543 @@
+openalex_id,stage,decision,reason
+W7213518951,1,PASS,agent architecture
+W7213519748,1,PASS,agent autonomy levels
+W7213440132,1,PASS,agent governance
+W7213444893,1,PASS,agent governance
+W7222613008,1,PASS,agent governance
+W7213240609,1,PASS,agent governance
+W7213340848,1,PASS,agent governance
+W7213406196,1,PASS,agent architecture
+W7213643680,1,PASS,agent governance
+W7212526583,1,EXCLUDE,E1
+W7213405082,1,PASS,agent governance
+W7212367251,1,PASS,agent security controls
+W7212382110,1,PASS,agent governance
+W7212452709,1,PASS,agent security controls
+W7212274744,1,PASS,agent autonomy levels
+W7212312682,1,PASS,agent governance
+W7212401492,1,PASS,uncertain relevance
+W7212109270,1,PASS,uncertain relevance
+W7212119446,1,PASS,agent governance
+W7212454388,1,EXCLUDE,E2
+W7213671129,1,PASS,agent governance
+W7220057768,1,PASS,agent security controls
+W7221447892,1,PASS,agent governance
+W7223270136,1,PASS,agent governance
+W7211939354,1,PASS,agent governance
+W7211949745,1,PASS,agent security controls
+W7211960707,1,PASS,agent governance
+W7211975098,1,PASS,agent autonomy levels
+W7225153974,1,PASS,agent governance
+W7211884909,1,PASS,agent security controls
+W7212112971,1,PASS,agent governance
+W7222997169,1,EXCLUDE,E2
+W7208820727,1,EXCLUDE,E2
+W7212076040,1,PASS,agent autonomy levels
+W7208744370,1,PASS,uncertain relevance
+W7208757388,1,PASS,agent security controls
+W7208770196,1,PASS,agent governance
+W7213970138,1,PASS,agent governance
+W7207666667,1,PASS,agent governance
+W7207718003,1,PASS,agent governance
+W7207787275,1,PASS,agent governance
+W7204580617,1,PASS,agent governance
+W7206152318,1,EXCLUDE,E2
+W7206161065,1,PASS,agent governance
+W7206162020,1,EXCLUDE,E2
+W7206181186,1,EXCLUDE,E2
+W7206204089,1,PASS,uncertain relevance
+W7214516386,1,PASS,agent autonomy levels
+W7134003010,1,PASS,agent governance
+W7204911874,1,PASS,agent governance
+W7204935571,1,PASS,agent observability/audit
+W7204970599,1,PASS,agents doing data work
+W7214023208,1,PASS,agent governance
+W7220841987,1,PASS,agent governance
+W7221438919,1,PASS,agent governance
+W7223087959,1,PASS,agent autonomy levels
+W7225175220,1,PASS,agent autonomy levels
+W7225185447,1,PASS,agent security controls
+W7225861067,1,PASS,agent governance
+W7235919308,1,PASS,agent governance
+W7239895767,1,PASS,agent governance
+W7204782278,1,PASS,agent governance
+W7204799149,1,PASS,agent autonomy levels
+W7213662777,1,PASS,agent governance
+W7222977946,1,PASS,agent observability/audit
+W7204649631,1,PASS,agent governance
+W7204814228,1,PASS,agent governance
+W7225322389,1,PASS,agent governance
+W7161553010,1,PASS,agent autonomy levels
+W7204525337,1,PASS,uncertain relevance
+W7204551891,1,EXCLUDE,E2
+W7212182542,1,PASS,agent governance
+W7221315694,1,PASS,agent governance
+W7204236125,1,EXCLUDE,E2
+W7204175751,1,PASS,agent governance
+W7204177350,1,PASS,uncertain relevance
+W7204198883,1,EXCLUDE,E2
+W7204201744,1,PASS,agent security controls
+W7204514701,1,PASS,agent governance
+W7204107599,1,PASS,agent governance
+W7204181022,1,EXCLUDE,E2
+W7204026755,1,PASS,agent security controls
+W7204029311,1,PASS,agent governance
+W7203880032,1,PASS,agent governance
+W7204008941,1,PASS,agent governance
+W7222930636,1,PASS,agent observability/audit
+W7203941188,1,EXCLUDE,E2
+W7203757669,1,EXCLUDE,E2
+W7203837876,1,PASS,agent governance
+W7203899567,1,PASS,agent governance
+W7204931795,1,PASS,agent governance
+W7214244524,1,PASS,uncertain relevance
+W7203744113,1,PASS,agent governance
+W7203788796,1,EXCLUDE,E2
+W7203972677,1,PASS,agent governance
+W7214520923,1,EXCLUDE,E3
+W7203684920,1,EXCLUDE,E2
+W7223779941,1,PASS,agent governance
+W7203610839,1,PASS,agents doing data work
+W7203674299,1,PASS,agent security controls
+W7203571905,1,PASS,agent security controls
+W7203578488,1,PASS,agent security controls
+W7164462175,1,PASS,agent governance
+W7164465170,1,PASS,agent governance
+W7164628869,1,PASS,agent governance
+W7203442610,1,EXCLUDE,E2
+W7204104516,1,EXCLUDE,E2
+W7203440728,1,PASS,agent governance
+W7203458573,1,PASS,agent governance
+W7202250382,1,EXCLUDE,E2
+W7202260148,1,PASS,agent architecture
+W7202297348,1,EXCLUDE,E2
+W7202301340,1,PASS,agent governance
+W7221043406,1,PASS,agent governance
+W7202187742,1,PASS,agent governance
+W7202189329,1,PASS,agent autonomy levels
+W7202192377,1,PASS,agent security controls
+W7214544383,1,EXCLUDE,E1
+W7202082928,1,PASS,agent governance
+W7202142963,1,EXCLUDE,E2
+W7202147584,1,PASS,agent governance
+W7202157590,1,EXCLUDE,E2
+W7202031795,1,PASS,uncertain relevance
+W7201967107,1,EXCLUDE,E1
+W7201974601,1,PASS,agent governance
+W7201995505,1,PASS,agent governance
+W7202182285,1,EXCLUDE,E2
+W7197022450,1,EXCLUDE,E2
+W7201856049,1,PASS,agent security controls
+W7207616678,1,PASS,agent governance
+W7196966448,1,PASS,agent governance
+W7197036282,1,PASS,agent governance
+W7201832977,1,PASS,agent governance
+W7203784122,1,EXCLUDE,E3
+W7172481050,1,PASS,agent governance
+W7172524723,1,PASS,agent governance
+W7172534759,1,PASS,agent governance
+W7196985822,1,PASS,agent governance
+W7172448412,1,PASS,agent governance
+W7172513176,1,PASS,agent governance
+W7196986472,1,PASS,agent governance
+W7200599898,1,PASS,uncertain relevance
+W7201856628,1,EXCLUDE,E2
+W7172275537,1,EXCLUDE,E2
+W7172411814,1,PASS,agent security controls
+W7172522355,1,PASS,agent governance
+W7172199939,1,PASS,agent security controls
+W7172211404,1,PASS,agent governance
+W7202257729,1,PASS,agent governance
+W7218043408,1,PASS,agent governance
+W7172103150,1,PASS,agent governance
+W7172200799,1,PASS,agent governance
+W7204606240,1,PASS,uncertain relevance
+W7220723830,1,PASS,agent governance
+W7167413702,1,PASS,agents doing data work
+W7167416785,1,PASS,agent governance
+W7167509187,1,PASS,agent governance
+W7167890693,1,PASS,agent autonomy levels
+W7171964887,1,PASS,agent governance
+W7171995689,1,PASS,agent governance
+W7172019395,1,EXCLUDE,E2
+W7202396178,1,PASS,agent autonomy levels
+W7204245324,1,PASS,agent governance
+W7169833777,1,PASS,uncertain relevance
+W7171827912,1,PASS,agent autonomy levels
+W7171846361,1,PASS,agent governance
+W7171861119,1,PASS,agent security controls
+W7172233785,1,PASS,agent governance
+W7201860786,1,PASS,agent autonomy levels
+W7205003269,1,PASS,agent security controls
+W7171644841,1,PASS,agent governance
+W7172343614,1,EXCLUDE,E2
+W7171551053,1,PASS,agent security controls
+W7171553940,1,PASS,agent governance
+W7171580856,1,EXCLUDE,E2
+W7171669776,1,PASS,agent autonomy levels
+W7213920035,1,PASS,uncertain relevance
+W7171380013,1,EXCLUDE,E2
+W7171398673,1,PASS,agent security controls
+W7171498355,1,PASS,agent observability/audit
+W7171310270,1,PASS,uncertain relevance
+W7171494589,1,PASS,agent autonomy levels
+W7171489214,1,PASS,uncertain relevance
+W7203602543,1,PASS,agent governance
+W7170616025,1,PASS,agent security controls
+W7170731857,1,EXCLUDE,E1
+W7237358104,1,EXCLUDE,E2
+W7165557787,1,EXCLUDE,E1
+W7170218970,1,PASS,agent governance
+W7170716990,1,PASS,agent governance
+W7172072349,1,EXCLUDE,E3
+W7169873639,1,EXCLUDE,E2
+W7170047265,1,PASS,agent governance
+W7170055613,1,PASS,agent security controls
+W7204215893,1,PASS,uncertain relevance
+W7169848896,1,EXCLUDE,E2
+W7169861758,1,EXCLUDE,E2
+W7169877752,1,PASS,agent observability/audit
+W7221094865,1,EXCLUDE,E2
+W7169754824,1,PASS,agent governance
+W7169759168,1,PASS,agent governance
+W7169781060,1,EXCLUDE,E2
+W7170040366,1,PASS,agent governance
+W7170055745,1,PASS,uncertain relevance
+W7217999787,1,EXCLUDE,E2
+W7169715481,1,PASS,agent governance
+W7170049959,1,EXCLUDE,E2
+W7169717607,1,PASS,agent governance
+W7169589668,1,EXCLUDE,E1
+W7168740590,1,PASS,agent governance
+W7169546663,1,PASS,agent governance
+W7169622938,1,EXCLUDE,E2
+W7202176650,1,PASS,uncertain relevance
+W7204446244,1,PASS,agent security controls
+W7168377616,1,PASS,agent security controls
+W7168475007,1,PASS,agent observability/audit
+W7169643130,1,PASS,agent security controls
+W7168125220,1,PASS,agent governance
+W7169770119,1,PASS,agent governance
+W7168188294,1,PASS,agent autonomy levels
+W7168283851,1,PASS,agent autonomy levels
+W7168396720,1,PASS,agent governance
+W7168591401,1,PASS,agent governance
+W7168091718,1,PASS,agent security controls
+W7168094079,1,PASS,agent governance
+W7168122153,1,PASS,agent governance
+W7167900638,1,PASS,agent governance
+W7167906807,1,PASS,agent governance
+W7167919935,1,EXCLUDE,E2
+W7167820282,1,PASS,agent governance
+W7167835378,1,EXCLUDE,E2
+W7167661560,1,EXCLUDE,E2
+W7167710076,1,PASS,agent governance
+W7167732131,1,PASS,uncertain relevance
+W7167732504,1,PASS,agent governance
+W7167800503,1,PASS,agents doing data work
+W7167824714,1,PASS,agent governance
+W7167593492,1,EXCLUDE,E2
+W7167606927,1,PASS,agent governance
+W7167624950,1,EXCLUDE,E2
+W7167632795,1,PASS,agent security controls
+W7167644068,1,EXCLUDE,E2
+W7167214290,1,PASS,agent security controls
+W7167492686,1,PASS,agent governance
+W7167497224,1,EXCLUDE,E2
+W7164714847,1,PASS,agent autonomy levels
+W7167374020,1,PASS,agent governance
+W7167329121,1,EXCLUDE,E2
+W7167608595,1,PASS,agent governance
+W7167071410,1,PASS,agent governance
+W7167280029,1,PASS,agent governance
+W7204459290,1,PASS,agent governance
+W7166850474,1,PASS,agent autonomy levels
+W7166883696,1,PASS,agent autonomy levels
+W7166890439,1,PASS,agent governance
+W7166899092,1,PASS,agent governance
+W7167224907,1,PASS,agent governance
+W7169576703,1,EXCLUDE,E2
+W7170200364,1,PASS,agent autonomy levels
+W7203824576,1,PASS,uncertain relevance
+W7203835334,1,EXCLUDE,E2
+W7203953999,1,PASS,agent governance
+W7204092553,1,PASS,agent governance
+W7204199589,1,PASS,agent governance
+W7207535512,1,PASS,agent observability/audit
+W7215131311,1,PASS,uncertain relevance
+W7221788193,1,PASS,agent security controls
+W7163759833,1,PASS,agent autonomy levels
+W7166729851,1,PASS,agent governance
+W7172296417,1,PASS,uncertain relevance
+W7202069233,1,EXCLUDE,E3
+W7203712719,1,EXCLUDE,E2
+W7204519869,1,EXCLUDE,E3
+W7166568559,1,PASS,agent governance
+W7166828834,1,PASS,agent governance
+W7166475388,1,PASS,agent observability/audit
+W7166304379,1,PASS,agent observability/audit
+W7166307552,1,PASS,agent governance
+W7166313383,1,EXCLUDE,E2
+W7166333062,1,PASS,agent security controls
+W7165931138,1,PASS,agent governance
+W7165942755,1,PASS,uncertain relevance
+W7165962997,1,EXCLUDE,E2
+W7165744339,1,PASS,uncertain relevance
+W7165773093,1,PASS,agent governance
+W7165792392,1,EXCLUDE,E3
+W7165529407,1,PASS,agent governance
+W7165545275,1,PASS,agent security controls
+W7165555068,1,PASS,agents doing data work
+W7165557041,1,EXCLUDE,E2
+W7171435225,1,PASS,agent governance
+W7165475143,1,PASS,agent governance
+W7165486504,1,PASS,agent governance
+W7165486815,1,PASS,agent governance
+W7165488001,1,PASS,agent governance
+W7165488315,1,PASS,agent governance
+W7165488752,1,PASS,agent governance
+W7165490488,1,PASS,agent governance
+W7165669240,1,PASS,agent security controls
+W7165146964,1,PASS,agent governance
+W7166348404,1,PASS,agent governance
+W7165385846,1,EXCLUDE,E2
+W7165131116,1,PASS,agent governance
+W7165177789,1,PASS,agent autonomy levels
+W7165379426,1,EXCLUDE,E2
+W7165402555,1,EXCLUDE,E2
+W7166562291,1,EXCLUDE,E2
+W7165011566,1,PASS,uncertain relevance
+W7165036467,1,PASS,uncertain relevance
+W7165056357,1,PASS,uncertain relevance
+W7165059489,1,PASS,agent governance
+W7220770233,1,PASS,agent governance
+W7164878103,1,PASS,agent autonomy levels
+W7164916500,1,PASS,agent governance
+W7208718444,1,PASS,uncertain relevance
+W7164559724,1,EXCLUDE,E2
+W7164842224,1,PASS,uncertain relevance
+W7164844219,1,PASS,agent governance
+W7164850657,1,PASS,agent governance
+W7218849724,1,EXCLUDE,E2
+W7164756006,1,EXCLUDE,E2
+W7164907495,1,PASS,agent governance
+W7214540038,1,PASS,uncertain relevance
+W7164671959,1,PASS,agent observability/audit
+W7164567563,1,PASS,agent governance
+W7164833017,1,EXCLUDE,E2
+W7164129877,1,PASS,agent security controls
+W7164390197,1,PASS,agent governance
+W7164145204,1,EXCLUDE,E2
+W7164326021,1,PASS,agent governance
+W7166885505,1,PASS,agent governance
+W7164013039,1,EXCLUDE,E2
+W7163816358,1,PASS,agent security controls
+W7163877841,1,PASS,agent governance
+W7163889714,1,PASS,agent security controls
+W7163898106,1,PASS,agent governance
+W7163913590,1,PASS,agent security controls
+W7163733992,1,PASS,agent governance
+W7163744354,1,PASS,agent governance
+W7163749483,1,PASS,agent governance
+W7163750887,1,PASS,agent governance
+W7163759122,1,PASS,agent security controls
+W7163761273,1,PASS,agent governance
+W7163582932,1,PASS,agent governance
+W7163671177,1,PASS,agent security controls
+W7163871057,1,PASS,uncertain relevance
+W7163527497,1,PASS,agents doing data work
+W7163680833,1,PASS,agent governance
+W7234387872,1,PASS,agent governance
+W7163395204,1,EXCLUDE,E2
+W7163582212,1,PASS,agent governance
+W7163189997,1,PASS,agent governance
+W7163327767,1,PASS,agent security controls
+W7163042476,1,PASS,agent governance
+W7163064123,1,PASS,agent security controls
+W7163066305,1,PASS,agent governance
+W7166084167,1,EXCLUDE,E2
+W7171551158,1,PASS,agents doing data work
+W7203634677,1,PASS,agent security controls
+W7208161342,1,EXCLUDE,E1
+W7214778171,1,EXCLUDE,E2
+W7239773110,1,PASS,agent autonomy levels
+W7163028458,1,PASS,agent governance
+W7164133213,1,EXCLUDE,E2
+W7165740969,1,EXCLUDE,E1
+W7167477873,1,PASS,agent governance
+W7163028681,1,PASS,uncertain relevance
+W7163220128,1,EXCLUDE,E2
+W7162675943,1,PASS,agent governance
+W7162695855,1,PASS,agent governance
+W7162763426,1,PASS,agent governance
+W7162788113,1,PASS,uncertain relevance
+W7162649212,1,EXCLUDE,E3
+W7162659819,1,PASS,agent governance
+W7162678450,1,PASS,agent autonomy levels
+W7162678536,1,PASS,agent governance
+W7162681704,1,EXCLUDE,E2
+W7162687901,1,PASS,agent autonomy levels
+W7162541336,1,PASS,agent governance
+W7220200715,1,PASS,agent security controls
+W7162334577,1,PASS,agent governance
+W7162454248,1,PASS,agent security controls
+W7162456096,1,PASS,agent governance
+W7162472398,1,PASS,agent governance
+W7213338992,1,PASS,agent governance
+W7162303075,1,PASS,agent governance
+W7162332625,1,PASS,agent security controls
+W4415949765,1,PASS,uncertain relevance
+W7162244386,1,EXCLUDE,E2
+W7162187616,1,PASS,agent security controls
+W7162195805,1,PASS,agent governance
+W7162087285,1,PASS,agent governance
+W7162136558,1,PASS,agent security controls
+W7162136775,1,PASS,agent security controls
+W7161848011,1,PASS,agent governance
+W7161911158,1,PASS,agent security controls
+W7215489365,1,PASS,agent observability/audit
+W7236945326,1,PASS,agent governance
+W7161683047,1,PASS,agent governance
+W7161733838,1,PASS,agent governance
+W7161739762,1,PASS,agent governance
+W7236919275,1,EXCLUDE,E2
+W7161575269,1,PASS,agent governance
+W7161677980,1,PASS,agent governance
+W7161774135,1,PASS,agent autonomy levels
+W7161505062,1,PASS,agent security controls
+W7161538399,1,EXCLUDE,E2
+W7162003147,1,PASS,agent governance
+W7161395032,1,PASS,uncertain relevance
+W7161248118,1,PASS,agent governance
+W7161300121,1,PASS,agent governance
+W7236950935,1,PASS,agents doing data work
+W7161136232,1,PASS,agent security controls
+W7167739299,1,PASS,agent autonomy levels
+W7160985783,1,PASS,agent governance
+W7161006689,1,PASS,agent security controls
+W7161055179,1,PASS,agent governance
+W7161055736,1,EXCLUDE,E2
+W7161140951,1,PASS,agent security controls
+W7161306229,1,EXCLUDE,E2
+W7160898796,1,EXCLUDE,E2
+W7160944840,1,PASS,agent governance
+W7160954061,1,PASS,agent autonomy levels
+W7161015968,1,PASS,agent autonomy levels
+W7161040292,1,PASS,agent security controls
+W7160827326,1,PASS,uncertain relevance
+W7160855524,1,PASS,agent security controls
+W7160876891,1,PASS,agent governance
+W7167031589,1,PASS,agent security controls
+W7219964711,1,PASS,uncertain relevance
+W7160762793,1,PASS,agent governance
+W7160774969,1,PASS,agent governance
+W7160775201,1,PASS,agent governance
+W7160594036,1,EXCLUDE,E2
+W7160641486,1,PASS,uncertain relevance
+W7160839665,1,PASS,agent governance
+W7160874417,1,PASS,agent observability/audit
+W7168197591,1,PASS,agent security controls
+W7160500892,1,EXCLUDE,E3
+W7160526332,1,PASS,agent security controls
+W7160536813,1,PASS,agent security controls
+W7160822001,1,PASS,agent security controls
+W7160833470,1,PASS,agent autonomy levels
+W7160433344,1,PASS,agent governance
+W7160439052,1,PASS,agent governance
+W7160450943,1,PASS,agent security controls
+W7164562320,1,PASS,agent governance
+W7160266066,1,PASS,agent governance
+W7166561259,1,EXCLUDE,E1
+W7160212474,1,PASS,agent governance
+W7159958604,1,PASS,agent governance
+W7159800128,1,PASS,agent governance
+W7159577365,1,PASS,agent governance
+W7160242805,1,PASS,agent governance
+W7160255793,1,EXCLUDE,E2
+W7160521395,1,EXCLUDE,E4
+W7162190644,1,PASS,agent governance
+W7162872520,1,EXCLUDE,E3
+W7164409061,1,PASS,agent governance
+W7168396727,1,EXCLUDE,E3
+W7169918601,1,PASS,uncertain relevance
+W7158653112,1,PASS,uncertain relevance
+W7158706306,1,EXCLUDE,E2
+W7159713511,1,EXCLUDE,E2
+W7220343129,1,PASS,agent autonomy levels
+W7156650840,1,PASS,uncertain relevance
+W7159642575,1,PASS,agent security controls
+W7156964037,1,PASS,agent observability/audit
+W7158209292,1,PASS,agent governance
+W7156946513,1,PASS,agent observability/audit
+W7164380961,1,PASS,agent governance
+W7155623989,1,PASS,agent governance
+W7156865606,1,PASS,agent governance
+W7165637830,1,EXCLUDE,E2
+W7202355330,1,PASS,agent governance
+W7155488234,1,PASS,agent security controls
+W7155549853,1,PASS,agent security controls
+W7155649074,1,PASS,agent security controls
+W7157139089,1,PASS,agent autonomy levels
+W7155392779,1,PASS,agent governance
+W7155559892,1,PASS,agent governance
+W7155155016,1,EXCLUDE,E2
+W7155177974,1,PASS,agent governance
+W7155191485,1,EXCLUDE,E2
+W7161015212,1,PASS,agent governance
+W7155035151,1,PASS,agent security controls
+W7155104853,1,PASS,agent security controls
+W7163169191,1,PASS,agent governance
+W7163188612,1,PASS,agent governance
+W7163206926,1,PASS,agents doing data work
+W7163208180,1,PASS,agent governance
+W7154945335,1,PASS,agent observability/audit
+W7155066401,1,PASS,agent governance
+W7155185645,1,PASS,agent governance
+W7220326072,1,EXCLUDE,E2
+W7154839377,1,PASS,agent observability/audit
+W7154751427,1,PASS,agent governance
+W7154826983,1,PASS,agent security controls
+W7154891331,1,PASS,agent observability/audit
+W7165360012,1,PASS,agents doing data work
+W7154681867,1,PASS,agent security controls
+W7154783840,1,PASS,agent governance
+W7161694492,1,EXCLUDE,E2
+W7161945327,1,PASS,agent governance
+W7154514013,1,PASS,agent observability/audit
+W7162110187,1,PASS,uncertain relevance
+W7164061674,1,PASS,agent observability/audit
+W7154307972,1,PASS,agent governance
+W7154315082,1,PASS,agent governance
+W7154371065,1,EXCLUDE,E1
+W7154411601,1,EXCLUDE,E2
+W7154019285,1,PASS,agent governance
+W7154045381,1,PASS,agent governance
+W7154108549,1,PASS,agent security controls
+W7154459394,1,PASS,agent governance
+W7160707001,1,EXCLUDE,E2
+W7127325808,1,PASS,uncertain relevance
+W7154458874,1,PASS,agent security controls
+W7159844688,1,EXCLUDE,E2
+W7167909053,1,PASS,agent autonomy levels
+W7171326049,1,PASS,agent governance
+W7153443530,1,PASS,agent governance
+W7153095989,1,PASS,agent autonomy levels
+W7153204829,1,PASS,agent security controls
+W7202373856,1,PASS,uncertain relevance
+W7152497819,1,PASS,agent security controls
+W7152717304,1,PASS,agent observability/audit
+W7153098424,1,EXCLUDE,E3
+W7137312918,1,EXCLUDE,E2
+W7150933473,1,EXCLUDE,E2
+W7151795601,1,PASS,agent security controls
+W7152040579,1,PASS,agent governance
+W7160629468,1,PASS,agent governance
+W7152125990,1,PASS,agent governance
+W7150098040,1,PASS,agent governance
+W7150218287,1,PASS,agent governance
+W7151607256,1,EXCLUDE,E2
+W7148673145,1,PASS,agent governance
+W7148943423,1,PASS,agent governance
+W7223758620,1,PASS,uncertain relevance
+W7126029520,1,EXCLUDE,E2
+W7146975353,1,PASS,agent governance

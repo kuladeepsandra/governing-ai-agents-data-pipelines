@@ -1,0 +1,86 @@
+{
+  "agents": {
+    "repair-agent-02": {
+      "role": "repair",
+      "levels": {
+        "finance": 3,
+        "marketing": 4
+      }
+    },
+    "steward-agent-01": {
+      "role": "steward",
+      "levels": {
+        "finance": 3,
+        "marketing": 3
+      }
+    },
+    "operator-agent-05": {
+      "role": "operator",
+      "levels": {
+        "finance": 3
+      }
+    }
+  },
+  "validators": [
+    "validator-svc-01"
+  ],
+  "assets": {
+    "finance.fct_revenue": {
+      "domain": "finance",
+      "risk_tier": "high",
+      "effective_tier": "high",
+      "owner": "approver:finance-data-owner-01",
+      "classification": "internal"
+    },
+    "finance.stg_orders": {
+      "domain": "finance",
+      "risk_tier": "low",
+      "effective_tier": "high",
+      "owner": "approver:finance-data-owner-01",
+      "classification": "internal"
+    },
+    "finance.orders_backup": {
+      "domain": "finance",
+      "risk_tier": "medium",
+      "effective_tier": "medium",
+      "owner": "approver:finance-data-owner-01",
+      "classification": "internal"
+    },
+    "mkt.stg_campaign_orders": {
+      "domain": "marketing",
+      "risk_tier": "low",
+      "effective_tier": "low",
+      "owner": "approver:mkt-data-owner-01",
+      "classification": "internal"
+    },
+    "mkt.customer_contacts": {
+      "domain": "marketing",
+      "risk_tier": "medium",
+      "effective_tier": "medium",
+      "owner": "approver:mkt-data-owner-01",
+      "classification": "restricted"
+    },
+    "catalog.mkt.stg_campaign_orders": {
+      "domain": "marketing",
+      "risk_tier": "low",
+      "effective_tier": "low",
+      "owner": "approver:mkt-data-owner-01",
+      "classification": "internal"
+    }
+  },
+  "freeze": {
+    "finance": false,
+    "marketing": false
+  },
+  "budgets": {
+    "repair-agent-02": {
+      "remaining": 12
+    },
+    "steward-agent-01": {
+      "remaining": 40
+    },
+    "operator-agent-05": {
+      "remaining": 5
+    }
+  }
+}

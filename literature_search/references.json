@@ -1,0 +1,380 @@
+[
+ {
+  "n": 1,
+  "title": "Can foundation models wrangle your data?",
+  "arxiv": null,
+  "doi": null,
+  "raw": "A. Narayan, I. Chami, L. Orr, and C. Ré, \"Can foundation models wrangle your data?\" *Proc. VLDB Endowment*, vol. 16, no. 4, pp. 738–746, 2022."
+ },
+ {
+  "n": 2,
+  "title": "ReAct: Synergizing reasoning and acting in language models",
+  "arxiv": null,
+  "doi": null,
+  "raw": "S. Yao, J. Zhao, D. Yu, N. Du, I. Shafran, K. Narasimhan, and Y. Cao, \"ReAct: Synergizing reasoning and acting in language models,\" in *Proc. Int. Conf. Learn. Represent. (ICLR)*, 2023."
+ },
+ {
+  "n": 3,
+  "title": "Data Interpreter: An LLM agent for data science",
+  "arxiv": null,
+  "doi": null,
+  "raw": "S. Hong *et al.*, \"Data Interpreter: An LLM agent for data science,\" in *Findings Assoc. Comput. Linguistics: ACL 2025*, 2025, pp. 19796–19821."
+ },
+ {
+  "n": 4,
+  "title": "A survey of data agents: Emerging paradigm or overstated hype?",
+  "arxiv": "2510.23587",
+  "doi": null,
+  "raw": "Y. Zhu *et al.*, \"A survey of data agents: Emerging paradigm or overstated hype?\" arXiv:2510.23587, 2025."
+ },
+ {
+  "n": 5,
+  "title": "Spider 2.0: Evaluating language models on real-world enterprise text-to-SQL workflows",
+  "arxiv": null,
+  "doi": null,
+  "raw": "F. Lei *et al.*, \"Spider 2.0: Evaluating language models on real-world enterprise text-to-SQL workflows,\" in *Proc. Int. Conf. Learn. Represent. (ICLR)*, 2025."
+ },
+ {
+  "n": 6,
+  "title": "ELT-Bench: An end-to-end benchmark for evaluating AI agents on ELT pipelines",
+  "arxiv": "2504.04808",
+  "doi": "10.14778/3773749.3773750",
+  "raw": "T. Jin, Y. Zhu, and D. Kang, \"ELT-Bench: An end-to-end benchmark for evaluating AI agents on ELT pipelines,\" *Proc. VLDB Endowment*, vol. 19, no. 2, pp. 84–98, 2025, doi: 10.14778/3773749.3773750. (Preprint: arXiv:2504.04808.)"
+ },
+ {
+  "n": 7,
+  "title": "ELT-Bench-Verified: Benchmark quality issues underestimate AI agent capabilities",
+  "arxiv": "2603.29399",
+  "doi": null,
+  "raw": "C. Zanoli, A. Giovannini, T. Jin, A. Klimovic, and Y. Perlitz, \"ELT-Bench-Verified: Benchmark quality issues underestimate AI agent capabilities,\" arXiv:2603.29399, 2026."
+ },
+ {
+  "n": 8,
+  "title": "DataGovBench: Benchmarking LLM agents for real-world data governance workflows",
+  "arxiv": "2512.04416",
+  "doi": null,
+  "raw": "Z. Liu *et al.*, \"DataGovBench: Benchmarking LLM agents for real-world data governance workflows,\" arXiv:2512.04416, 2025."
+ },
+ {
+  "n": 9,
+  "title": "N. Forsgren, J. Humble, and G. Kim, *Accelerate: The Science of Lean Software an",
+  "arxiv": null,
+  "doi": null,
+  "raw": "N. Forsgren, J. Humble, and G. Kim, *Accelerate: The Science of Lean Software and DevOps*. Portland, OR, USA: IT Revolution, 2018."
+ },
+ {
+  "n": 10,
+  "title": "AXELOS, *ITIL Foundation: ITIL 4 Edition*. London, U.K.: TSO, 2019.",
+  "arxiv": null,
+  "doi": null,
+  "raw": "AXELOS, *ITIL Foundation: ITIL 4 Edition*. London, U.K.: TSO, 2019."
+ },
+ {
+  "n": 11,
+  "title": "Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection",
+  "arxiv": null,
+  "doi": null,
+  "raw": "S. Abdelnabi, K. Greshake, S. Mishra, C. Endres, T. Holz, and M. Fritz, \"Not what you've signed up for: Compromising real-world LLM-integrated applications with indirect prompt injection,\" in *Proc. 16th ACM Workshop Artif. Intell. Secur. (AISec)*, 2023, pp. 79–90."
+ },
+ {
+  "n": 12,
+  "title": "AI coding tool Replit wiped database, called it a 'catastrophic failure'",
+  "arxiv": null,
+  "doi": null,
+  "raw": "\"AI coding tool Replit wiped database, called it a 'catastrophic failure',\" *Fortune*, Jul. 23, 2025. Accessed: Nov. 29, 2026. [Online]. Available: https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/"
+ },
+ {
+  "n": 13,
+  "title": "Entity: Replit",
+  "arxiv": null,
+  "doi": null,
+  "raw": "AI Incident Database, \"Entity: Replit,\" 2025. Accessed: Nov. 29, 2026. [Online]. Available: https://incidentdatabase.ai/entities/replit"
+ },
+ {
+  "n": 14,
+  "title": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)",
+  "arxiv": null,
+  "doi": null,
+  "raw": "European Parliament and Council of the European Union, \"Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act),\" *Off. J. Eur. Union*, Jul. 2024."
+ },
+ {
+  "n": 15,
+  "title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI) amending Regulation (EU) 2024/1689",
+  "arxiv": null,
+  "doi": null,
+  "raw": "European Parliament and Council of the European Union, \"Regulation (EU) 2026/1744 (Digital Omnibus on AI) amending Regulation (EU) 2024/1689,\" *Off. J. Eur. Union*, Jul. 2026."
+ },
+ {
+  "n": 16,
+  "title": "Artificial intelligence risk management framework (AI RMF 1.0)",
+  "arxiv": null,
+  "doi": "10.6028/nist.ai.100-1",
+  "raw": "National Institute of Standards and Technology, \"Artificial intelligence risk management framework (AI RMF 1.0),\" NIST AI 100-1, Jan. 2023, doi: 10.6028/NIST.AI.100-1."
+ },
+ {
+  "n": 17,
+  "title": "OpenLineage specification: Object model and facets",
+  "arxiv": null,
+  "doi": null,
+  "raw": "OpenLineage Project, \"OpenLineage specification: Object model and facets,\" LF AI & Data Foundation. Accessed: Nov. 29, 2026. [Online]. Available: https://openlineage.io/docs/spec/"
+ },
+ {
+  "n": 18,
+  "title": "Semantic conventions for generative AI agent and framework spans",
+  "arxiv": null,
+  "doi": null,
+  "raw": "OpenTelemetry, \"Semantic conventions for generative AI agent and framework spans,\" Development status. Accessed: Nov. 29, 2026. [Online]. Available: https://opentelemetry.io/docs/specs/semconv/gen-ai/"
+ },
+ {
+  "n": 19,
+  "title": "PROV-AGENT: Unified provenance for tracking AI agent interactions in agentic workflows",
+  "arxiv": "2508.02866",
+  "doi": null,
+  "raw": "R. Souza *et al.*, \"PROV-AGENT: Unified provenance for tracking AI agent interactions in agentic workflows,\" in *Proc. IEEE Int. Conf. e-Science*, 2025. (Preprint: arXiv:2508.02866.)"
+ },
+ {
+  "n": 20,
+  "title": "RFC: AgentRunFacet — OpenLineage extension for agentic AI",
+  "arxiv": null,
+  "doi": null,
+  "raw": "S. Duth, \"RFC: AgentRunFacet — OpenLineage extension for agentic AI,\" OpenLineage GitHub Discussion #4407, Mar. 2026. Accessed: Nov. 29, 2026. [Online]. Available: https://github.com/OpenLineage/OpenLineage/discussions/4407"
+ },
+ {
+  "n": 21,
+  "title": "feat(spec): AgentAttributionRunFacet for agent-produced lineage events",
+  "arxiv": null,
+  "doi": null,
+  "raw": "aeoess, \"feat(spec): AgentAttributionRunFacet for agent-produced lineage events,\" OpenLineage GitHub Pull Request #4480 (closes issue #4409; closed without merging), Apr. 2026. Accessed: Nov. 29, 2026. [Online]. Available: https://github.com/OpenLineage/OpenLineage/pull/4480"
+ },
+ {
+  "n": 22,
+  "title": "Levels of autonomy for AI agents",
+  "arxiv": "2506.12469",
+  "doi": null,
+  "raw": "K. J. K. Feng, D. W. McDonald, and A. X. Zhang, \"Levels of autonomy for AI agents,\" arXiv:2506.12469, 2025."
+ },
+ {
+  "n": 23,
+  "title": "Lakehouse: A new generation of open platforms that unify data warehousing and advanced analytics",
+  "arxiv": null,
+  "doi": null,
+  "raw": "M. Armbrust, A. Ghodsi, R. Xin, and M. Zaharia, \"Lakehouse: A new generation of open platforms that unify data warehousing and advanced analytics,\" in *Proc. Conf. Innovative Data Syst. Res. (CIDR)*, 2021."
+ },
+ {
+  "n": 24,
+  "title": "Z. Dehghani, *Data Mesh: Delivering Data-Driven Value at Scale*. Sebastopol, CA,",
+  "arxiv": null,
+  "doi": null,
+  "raw": "Z. Dehghani, *Data Mesh: Delivering Data-Driven Value at Scale*. Sebastopol, CA, USA: O'Reilly Media, 2022."
+ },
+ {
+  "n": 25,
+  "title": "Hidden technical debt in machine learning systems",
+  "arxiv": null,
+  "doi": null,
+  "raw": "D. Sculley *et al.*, \"Hidden technical debt in machine learning systems,\" in *Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)*, 2015, pp. 2503–2511."
+ },
+ {
+  "n": 26,
+  "title": "Machine learning operations (MLOps): Overview, definition, and architecture",
+  "arxiv": null,
+  "doi": "10.1109/access.2023.3262138",
+  "raw": "D. Kreuzberger, N. Kühl, and S. Hirschl, \"Machine learning operations (MLOps): Overview, definition, and architecture,\" *IEEE Access*, vol. 11, pp. 31866–31879, 2023, doi: 10.1109/ACCESS.2023.3262138."
+ },
+ {
+  "n": 27,
+  "title": "Automating large-scale data quality verification",
+  "arxiv": null,
+  "doi": "10.14778/3229863.3229867",
+  "raw": "S. Schelter, D. Lange, P. Schmidt, M. Celikel, F. Biessmann, and A. Grafberger, \"Automating large-scale data quality verification,\" *Proc. VLDB Endowment*, vol. 11, no. 12, pp. 1781–1794, 2018, doi: 10.14778/3229863.3229867."
+ },
+ {
+  "n": 28,
+  "title": "Data validation for machine learning",
+  "arxiv": null,
+  "doi": null,
+  "raw": "E. Breck, N. Polyzotis, S. Roy, S. E. Whang, and M. Zinkevich, \"Data validation for machine learning,\" in *Proc. Conf. Syst. Mach. Learn. (SysML)*, 2019."
+ },
+ {
+  "n": 29,
+  "title": "Why and where: A characterization of data provenance",
+  "arxiv": null,
+  "doi": null,
+  "raw": "P. Buneman, S. Khanna, and W.-C. Tan, \"Why and where: A characterization of data provenance,\" in *Proc. Int. Conf. Database Theory (ICDT)*, LNCS, vol. 1973, 2001, pp. 316–330."
+ },
+ {
+  "n": 30,
+  "title": "AgentOps: Enabling observability of LLM agents",
+  "arxiv": "2411.05285",
+  "doi": null,
+  "raw": "L. Dong, Q. Lu, and L. Zhu, \"AgentOps: Enabling observability of LLM agents,\" arXiv:2411.05285, 2024."
+ },
+ {
+  "n": 31,
+  "title": "From agent traces to trust: Evidence tracing and execution provenance in LLM agents",
+  "arxiv": "2606.04990",
+  "doi": null,
+  "raw": "Y. Wang *et al.*, \"From agent traces to trust: Evidence tracing and execution provenance in LLM agents,\" arXiv:2606.04990, 2026."
+ },
+ {
+  "n": 32,
+  "title": "PROV-O: The PROV ontology",
+  "arxiv": null,
+  "doi": null,
+  "raw": "T. Lebo, S. Sahoo, and D. McGuinness, Eds., \"PROV-O: The PROV ontology,\" W3C Recommendation, Apr. 30, 2013. Accessed: Nov. 29, 2026. [Online]. Available: https://www.w3.org/TR/prov-o/"
+ },
+ {
+  "n": 33,
+  "title": "SAE International, *Taxonomy and Definitions for Terms Related to Driving Automa",
+  "arxiv": null,
+  "doi": null,
+  "raw": "SAE International, *Taxonomy and Definitions for Terms Related to Driving Automation Systems for On-Road Motor Vehicles*, SAE Standard J3016_202104, Apr. 2021."
+ },
+ {
+  "n": 34,
+  "title": "A model for types and levels of human interaction with automation",
+  "arxiv": null,
+  "doi": "10.1109/3468.844354",
+  "raw": "R. Parasuraman, T. B. Sheridan, and C. D. Wickens, \"A model for types and levels of human interaction with automation,\" *IEEE Trans. Syst., Man, Cybern. A, Syst. Humans*, vol. 30, no. 3, pp. 286–297, May 2000, doi: 10.1109/3468.844354."
+ },
+ {
+  "n": 35,
+  "title": "Artificial intelligence risk management framework: Generative artificial intelligence profile",
+  "arxiv": null,
+  "doi": "10.6028/nist.ai.600-1",
+  "raw": "National Institute of Standards and Technology, \"Artificial intelligence risk management framework: Generative artificial intelligence profile,\" NIST AI 600-1, Jul. 2024, doi: 10.6028/NIST.AI.600-1."
+ },
+ {
+  "n": 36,
+  "title": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
+  "arxiv": null,
+  "doi": null,
+  "raw": "European Parliament and Council of the European Union, \"Regulation (EU) 2016/679 (General Data Protection Regulation),\" *Off. J. Eur. Union*, vol. L 119, May 2016."
+ },
+ {
+  "n": 37,
+  "title": "*Information Technology — Artificial Intelligence — Management System*, ISO/IEC ",
+  "arxiv": null,
+  "doi": null,
+  "raw": "*Information Technology — Artificial Intelligence — Management System*, ISO/IEC Standard 42001:2023, Dec. 2023."
+ },
+ {
+  "n": 38,
+  "title": "Closing the AI accountability gap: Defining an end-to-end framework for internal algorithmic auditing",
+  "arxiv": null,
+  "doi": null,
+  "raw": "I. D. Raji *et al.*, \"Closing the AI accountability gap: Defining an end-to-end framework for internal algorithmic auditing,\" in *Proc. Conf. Fairness, Accountability, Transparency (FAT\\*)*, 2020, pp. 33–44."
+ },
+ {
+  "n": 39,
+  "title": "Policy language (Rego)",
+  "arxiv": null,
+  "doi": null,
+  "raw": "Open Policy Agent, \"Policy language (Rego),\" Cloud Native Computing Foundation. Accessed: Nov. 29, 2026. [Online]. Available: https://www.openpolicyagent.org/docs/latest/policy-language/"
+ },
+ {
+  "n": 40,
+  "title": "Cedar: A new language for expressive, fast, safe, and analyzable authorization",
+  "arxiv": null,
+  "doi": "10.1145/3649835",
+  "raw": "J. W. Cutler *et al.*, \"Cedar: A new language for expressive, fast, safe, and analyzable authorization,\" *Proc. ACM Program. Lang.*, vol. 8, no. OOPSLA1, 2024, doi: 10.1145/3649835."
+ },
+ {
+  "n": 41,
+  "title": "OWASP top 10 for large language model applications",
+  "arxiv": null,
+  "doi": null,
+  "raw": "OWASP Foundation, \"OWASP top 10 for large language model applications,\" 2025. Accessed: Nov. 29, 2026. [Online]. Available: https://genai.owasp.org/"
+ },
+ {
+  "n": 42,
+  "title": "Defending against indirect prompt injection attacks with spotlighting",
+  "arxiv": "2403.14720",
+  "doi": null,
+  "raw": "K. Hines, G. Lopez, M. Hall, F. Zarfati, Y. Zunger, and E. Kiciman, \"Defending against indirect prompt injection attacks with spotlighting,\" arXiv:2403.14720, 2024."
+ },
+ {
+  "n": 43,
+  "title": "Defeating prompt injections by design",
+  "arxiv": "2503.18813",
+  "doi": null,
+  "raw": "E. Debenedetti *et al.*, \"Defeating prompt injections by design,\" arXiv:2503.18813, 2025."
+ },
+ {
+  "n": 44,
+  "title": "Introducing the Model Context Protocol",
+  "arxiv": null,
+  "doi": null,
+  "raw": "Anthropic, \"Introducing the Model Context Protocol,\" Nov. 2024. Accessed: Nov. 29, 2026. [Online]. Available: https://www.anthropic.com/news/model-context-protocol"
+ },
+ {
+  "n": 45,
+  "title": "Design science in information systems research",
+  "arxiv": null,
+  "doi": null,
+  "raw": "A. R. Hevner, S. T. March, J. Park, and S. Ram, \"Design science in information systems research,\" *MIS Quart.*, vol. 28, no. 1, pp. 75–105, 2004."
+ },
+ {
+  "n": 46,
+  "title": "A design science research methodology for information systems research",
+  "arxiv": null,
+  "doi": null,
+  "raw": "K. Peffers, T. Tuunanen, M. A. Rothenberger, and S. Chatterjee, \"A design science research methodology for information systems research,\" *J. Manage. Inf. Syst.*, vol. 24, no. 3, pp. 45–77, 2007."
+ },
+ {
+  "n": 47,
+  "title": "Writing integrative literature reviews: Guidelines and examples",
+  "arxiv": null,
+  "doi": null,
+  "raw": "R. J. Torraco, \"Writing integrative literature reviews: Guidelines and examples,\" *Hum. Resour. Develop. Rev.*, vol. 4, no. 3, pp. 356–367, 2005."
+ },
+ {
+  "n": 48,
+  "title": "Analyzing the past to prepare for the future: Writing a literature review",
+  "arxiv": null,
+  "doi": null,
+  "raw": "J. Webster and R. T. Watson, \"Analyzing the past to prepare for the future: Writing a literature review,\" *MIS Quart.*, vol. 26, no. 2, pp. xiii–xxiii, 2002."
+ },
+ {
+  "n": 49,
+  "title": "Developing maturity models for IT management",
+  "arxiv": null,
+  "doi": null,
+  "raw": "J. Becker, R. Knackstedt, and J. Pöppelbuß, \"Developing maturity models for IT management,\" *Bus. Inf. Syst. Eng.*, vol. 1, no. 3, pp. 213–222, 2009."
+ },
+ {
+  "n": 50,
+  "title": "What makes a useful maturity model? A framework of general design principles for maturity models and its demonstration in business process management",
+  "arxiv": null,
+  "doi": null,
+  "raw": "J. Pöppelbuß and M. Röglinger, \"What makes a useful maturity model? A framework of general design principles for maturity models and its demonstration in business process management,\" in *Proc. Eur. Conf. Inf. Syst. (ECIS)*, 2011."
+ },
+ {
+  "n": 51,
+  "title": "Positioning and presenting design science research for maximum impact",
+  "arxiv": null,
+  "doi": null,
+  "raw": "S. Gregor and A. R. Hevner, \"Positioning and presenting design science research for maximum impact,\" *MIS Quart.*, vol. 37, no. 2, pp. 337–355, 2013."
+ },
+ {
+  "n": 52,
+  "title": "If nothing goes wrong, is everything all right? Interpreting zero numerators",
+  "arxiv": null,
+  "doi": null,
+  "raw": "J. A. Hanley and A. Lippman-Hand, \"If nothing goes wrong, is everything all right? Interpreting zero numerators,\" *JAMA*, vol. 249, no. 13, pp. 1743–1745, 1983."
+ },
+ {
+  "n": 53,
+  "title": "*Sarbanes–Oxley Act of 2002*, Pub. L. No. 107-204, 116 Stat. 745, 2002.",
+  "arxiv": null,
+  "doi": null,
+  "raw": "*Sarbanes–Oxley Act of 2002*, Pub. L. No. 107-204, 116 Stat. 745, 2002."
+ },
+ {
+  "n": 54,
+  "title": "Complacency and bias in human use of automation: An attentional integration",
+  "arxiv": null,
+  "doi": "10.1177/0018720810376055",
+  "raw": "R. Parasuraman and D. H. Manzey, \"Complacency and bias in human use of automation: An attentional integration,\" *Hum. Factors*, vol. 52, no. 3, pp. 381–410, 2010, doi: 10.1177/0018720810376055."
+ }
+]

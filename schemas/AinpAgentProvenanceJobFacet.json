@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/spec/facets/1-0-0/AinpAgentProvenanceJobFacet.json",
+  "$defs": {
+    "AinpAgentProvenanceJobFacet": {
+      "description": "How the current definition of a data job came to be. Attached to the data job, not to the agent change run.",
+      "allOf": [
+        { "$ref": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/JobFacet" },
+        {
+          "type": "object",
+          "required": ["authoredBy", "changeRunId", "diffHash", "baseVersion"],
+          "properties": {
+            "authoredBy": { "enum": ["human", "agent", "mixed"] },
+            "authorAgentId": { "type": "string" },
+            "changeRunId": { "type": "string", "format": "uuid", "description": "runId of the agent change run that produced this job version" },
+            "changeRequestId": { "type": "string" },
+            "diffHash": { "type": "string", "pattern": "^sha256:[a-f0-9]{64}$" },
+            "baseVersion": { "type": "string" }
+          }
+        }
+      ],
+      "type": "object"
+    }
+  },
+  "type": "object",
+  "properties": {
+    "ainp_agentProvenance": { "$ref": "#/$defs/AinpAgentProvenanceJobFacet" }
+  }
+}

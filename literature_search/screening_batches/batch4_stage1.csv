@@ -1,0 +1,543 @@
+openalex_id,stage,decision,reason
+W7147056963,1,PASS,agent trust autonomy
+W7147164467,1,PASS,agentic AI governance
+W7147507285,1,PASS,agent governance maturity
+W7148658986,1,PASS,agent governability benchmark
+W7151746553,1,EXCLUDE,E2
+W7155698757,1,PASS,agent transparency autonomy
+W7155709460,1,PASS,agentic governance uncertain
+W7163337144,1,EXCLUDE,E3
+W7171444171,1,PASS,agent governance framework
+W7213409836,1,EXCLUDE,E2
+W7143504961,1,PASS,agent identity governance
+W7143959709,1,PASS,agent accountability autonomy
+W7144100264,1,PASS,agent oversight accountability
+W7153843243,1,PASS,agent delegation governance
+W7219959571,1,EXCLUDE,E2
+W7220202505,1,PASS,enterprise agent controls
+W7238803237,1,EXCLUDE,E2
+W7143424740,1,PASS,agent control planes
+W7140276719,1,PASS,enterprise agent governance
+W7141102156,1,PASS,agent authority model
+W7141250153,1,EXCLUDE,E2
+W7160599352,1,EXCLUDE,E2
+W7169585367,1,PASS,HITL agent governance
+W7140369418,1,EXCLUDE,E4
+W7140672145,1,PASS,governed agentic retrieval
+W7140696521,1,PASS,agent governance architecture
+W7140887320,1,PASS,agent tool trust security
+W7160288096,1,PASS,agentic release governance
+W7140273406,1,PASS,agent policy enforcement
+W7140274261,1,PASS,agent governance architecture
+W7140294848,1,EXCLUDE,E4
+W7140295809,1,PASS,agent permission controls
+W7140317604,1,PASS,LLM agent governance
+W7233635109,1,EXCLUDE,E2
+W7140201901,1,PASS,agent control plane
+W7140300304,1,PASS,agent attack surface
+W7140074332,1,PASS,executable agent governance
+W7140112391,1,PASS,agent memory governance
+W7163664383,1,PASS,agent risk taxonomy
+W7140035835,1,PASS,agent self-governance
+W7140037549,1,PASS,agent drift policy
+W7139922363,1,PASS,multi-agent governance contracts
+W7143406858,1,EXCLUDE,E3
+W7147355983,1,PASS,agentic architecture governance
+W7155722448,1,PASS,agent governance review data
+W7138959347,1,PASS,agent control plane
+W7139025451,1,PASS,agent governance framework
+W7139122253,1,PASS,agent architecture autonomy
+W7152245408,1,PASS,agentic enterprise systems governance
+W7137828557,1,PASS,agent security governance
+W7138145630,1,PASS,agent execution governance
+W7138825766,1,PASS,LLM governance architecture
+W7139105281,1,PASS,runtime agent governance
+W7136424892,1,PASS,agent governance uncertain
+W7135368295,1,PASS,agent accountability governance
+W7151742211,1,PASS,agent authorization
+W7135396110,1,PASS,agent accountability standard
+W7135404239,1,PASS,agent drift governance
+W7216378884,1,PASS,agent accountability
+W7135167089,1,PASS,agentic governance uncertain
+W7135190315,1,PASS,agentic architecture uncertain
+W7135216671,1,PASS,agent governance protocol
+W7155102994,1,PASS,agent sprawl governance
+W7135022995,1,PASS,deterministic agent governance
+W7134939542,1,PASS,agent ecosystem security
+W7134986560,1,PASS,executable agent governance
+W7134910536,1,EXCLUDE,E3
+W7134173764,1,PASS,multi-agent verification governance
+W7134191991,1,PASS,agent governance framework
+W7134832076,1,PASS,agent autonomy security
+W7134075485,1,PASS,human-agent collaboration review
+W7134130572,1,PASS,agent control plane
+W7149353690,1,PASS,agent execution boundaries
+W7133884949,1,EXCLUDE,E2
+W7133525389,1,EXCLUDE,E1
+W7133543622,1,PASS,agent regulatory compliance
+W7133953733,1,PASS,governed agent autonomy
+W7133951742,1,EXCLUDE,E2
+W7133138367,1,PASS,agent policy monitoring
+W7133152667,1,PASS,agent autonomy bounds
+W7139080159,1,PASS,agent architecture autonomy
+W7142758924,1,PASS,agent compliance oversight
+W7167402753,1,PASS,agentic risk governance
+W7168094740,1,PASS,agent liability accountability
+W7132827317,1,PASS,LLM agent governance
+W7132848584,1,PASS,agent reliability governance
+W7134077247,1,PASS,agent identity access
+W7131665620,1,PASS,tool-using agent ecosystems
+W7131835134,1,PASS,agent insider threat detection
+W7131658050,1,PASS,autonomous agent operations
+W7131821273,1,PASS,agent action design
+W7203990585,1,PASS,agentic AI governance
+W7131431550,1,PASS,agent governance architecture
+W7131670025,1,PASS,agent governance architecture
+W7131266176,1,PASS,agent governance substrate
+W7131435730,1,PASS,agent execution authorization
+W7131107522,1,PASS,agent oversight standards
+W7131130054,1,PASS,coding agent governance
+W7131107050,1,PASS,agent authorization governance
+W7131388341,1,PASS,agent tool access security
+W7130708008,1,EXCLUDE,E2
+W7130725968,1,PASS,agentic governance uncertain
+W7154942896,1,PASS,governed agentic software platforms
+W7155014162,1,PASS,agent machine identity
+W7223230868,1,PASS,agentic systems analysis
+W7130513042,1,EXCLUDE,E1
+W7130579902,1,PASS,agent governance uncertain
+W7130595833,1,PASS,agent EU AI Act assurance
+W7130606798,1,EXCLUDE,E2
+W7130653501,1,PASS,agentic governance risk
+W7130314237,1,EXCLUDE,E2
+W7130315323,1,PASS,executable agent governance
+W7130392031,1,PASS,agent governance architecture
+W7129044059,1,PASS,autonomous software governance
+W7128961298,1,PASS,agent governance layer
+W7128968991,1,PASS,agentic governance uncertain
+W7128976486,1,PASS,agent governance enforcement
+W7128904679,1,PASS,agent governance architecture
+W7128916309,1,EXCLUDE,E2
+W7129194285,1,PASS,agent governance
+W7128804685,1,PASS,coding agent governance
+W7134163505,1,PASS,agent governance uncertain
+W7140110429,1,PASS,agent operational safety
+W7128682502,1,PASS,agents in data meshes
+W7128715165,1,PASS,agent authorization primitive
+W7128776341,1,PASS,governable agent autonomy
+W7135219762,1,PASS,zero-trust agent governance
+W7170995648,1,PASS,agentic governance uncertain
+W7128598473,1,PASS,agent autonomy trust
+W7164320010,1,PASS,agent runtime enforcement
+W7131361383,1,PASS,agentic data pipelines
+W7160159410,1,PASS,agent autonomy governance
+W7127294164,1,PASS,agent governance architecture
+W7127382443,1,PASS,agent audit trail logging
+W7127162571,1,PASS,agent code generation governance
+W7134165364,1,PASS,agent governance uncertain
+W7130676032,1,PASS,agent autonomy levels
+W7162472983,1,PASS,agent governance reliability
+W7213347869,1,PASS,agentic dataset governance
+W7126193130,1,PASS,agent security frameworks
+W7126016718,1,PASS,agent identity accountability
+W7127972107,1,PASS,agentic governance framework
+W7125689736,1,PASS,agent execution governance
+W7125979342,1,PASS,agentic governance uncertain
+W7125639067,1,PASS,agent security governance
+W7125615050,1,PASS,agent operator governance
+W7125615708,1,PASS,agent risk monitoring
+W7125478654,1,PASS,agent auditability compliance
+W7125621276,1,PASS,agentic governance frameworks
+W7125405124,1,EXCLUDE,E4
+W7125411310,1,EXCLUDE,E2
+W7125479779,1,PASS,agent lifecycle governance
+W7125278661,1,PASS,agent authority governance
+W7165115097,1,PASS,agentic governance architectures
+W7124692319,1,PASS,agent governance uncertain
+W7126251742,1,PASS,agent deployment governance
+W7124459654,1,PASS,enterprise agent governance
+W7124545610,1,PASS,agentic governance
+W7124552615,1,PASS,agent governance constraints
+W7125507117,1,PASS,external agent governance layer
+W7140080651,1,PASS,agent compliance enforcement
+W7124142878,1,PASS,agent autonomy uncertain
+W7124506726,1,PASS,governance-constrained agents
+W7123166299,1,PASS,verifiable agent governance
+W7119860193,1,PASS,LLM agent governance
+W7119478584,1,PASS,agentic architecture governance
+W7159593644,1,PASS,AI Act agent governance
+W7122687123,1,EXCLUDE,E2
+W7138148618,1,PASS,LLM agent governance
+W7138239348,1,PASS,agentic decision governance
+W7160420506,1,PASS,agent governance red-teaming
+W7163144727,1,PASS,agent guardrails audit
+W7118359681,1,PASS,agent memory governance
+W7118990420,1,PASS,agent accountability
+W7118027134,1,PASS,agentic architectures autonomy
+W7135033038,1,PASS,agentic AI Act challenges
+W4417447081,1,PASS,agentic governance framework
+W7117972644,1,PASS,LLM agent constitutions
+W7118009575,1,PASS,coding agent governance
+W7119001738,1,PASS,agent accountability
+W7119515503,1,EXCLUDE,E2
+W7123342610,1,PASS,agent governance controls
+W7124443303,1,PASS,agent autonomy alignment
+W7125703691,1,PASS,agentic regulatory governance
+W7127092220,1,PASS,agentic AI governance
+W7127893829,1,PASS,agent finance controls
+W7128918094,1,PASS,zero-trust agent governance
+W7131115240,1,PASS,agent governance enforcement
+W7133767668,1,PASS,agent authorization governance
+W7133993608,1,PASS,agentic governance uncertain
+W7134139304,1,EXCLUDE,E3
+W7134810153,1,PASS,real-time agent governance
+W7134895475,1,PASS,BI agent governance
+W7134918506,1,PASS,acting AI governance
+W7134970384,1,PASS,agent economic governance
+W7140078322,1,PASS,agent action accountability
+W7140082020,1,PASS,LLM agent autonomy
+W7140208815,1,PASS,agent autonomy risk
+W7140237565,1,PASS,accountable agent workflows
+W7140290274,1,PASS,LLM governance architecture
+W7140381132,1,PASS,agent compliance uncertain
+W7143471579,1,PASS,agentic governance uncertain
+W7146947095,1,PASS,agent governance maturity
+W7146968025,1,EXCLUDE,E2
+W7147063185,1,PASS,enterprise agent data governance
+W7147283592,1,PASS,agent risk governance
+W7147745009,1,PASS,LLM agent execution governance
+W7148424060,1,PASS,continuous agent governance
+W7148522593,1,PASS,agent governance finance
+W7149959084,1,PASS,agent inventory governance
+W7151398782,1,EXCLUDE,E2
+W7151595709,1,PASS,agentic governance uncertain
+W7152053309,1,PASS,agent authorization audit
+W7153256727,1,PASS,agent network risk
+W7154213909,1,PASS,agent governance framework
+W7154581186,1,PASS,MCP tool governance
+W7154603400,1,PASS,agent governance planes
+W7154939475,1,PASS,automated agent governance
+W7154975712,1,PASS,agent human governance
+W7154991861,1,PASS,agent governance framework
+W7154995084,1,PASS,agent policy enforcement
+W7155048725,1,PASS,agent contract-gated execution
+W7155049992,1,PASS,agent memory security
+W7155184781,1,PASS,agent policy-as-code
+W7155207370,1,PASS,agent orchestration governance
+W7155407875,1,PASS,agentic autonomy report
+W7155489989,1,PASS,agent lifecycle governance
+W7155510009,1,PASS,agent security privacy controls
+W7155637081,1,PASS,runtime agent governance
+W7155769249,1,PASS,agent decision infrastructure
+W7156251240,1,PASS,agent governance oracle
+W7159650651,1,PASS,runtime agent decision governance
+W7159718671,1,PASS,agentic governance uncertain
+W7159736033,1,PASS,agentic AI Act assessment
+W7159842340,1,PASS,agent governance architecture
+W7160065148,1,PASS,agent governance gap
+W7160084623,1,EXCLUDE,E3
+W7160104459,1,PASS,agent memory governance
+W7160268810,1,PASS,agent auditing standards
+W7160269110,1,PASS,agent safety governance
+W7160287668,1,EXCLUDE,E2
+W7160334317,1,PASS,agent reasoning governance
+W7160431519,1,PASS,agent authorization runtime
+W7160548169,1,PASS,agent risk governance
+W7160595758,1,PASS,agent identity accountability
+W7160658963,1,PASS,agent security governance
+W7160704023,1,PASS,agent identity governance
+W7160766506,1,PASS,agent hallucination verification
+W7160781068,1,PASS,agent governance uncertain
+W7160893788,1,PASS,agent governance failure
+W7160910004,1,PASS,agent architectures autonomy
+W7161022083,1,PASS,agent replayability governance
+W7161414605,1,PASS,agent identity governance
+W7161730961,1,PASS,agentic governance uncertain
+W7161738177,1,PASS,AI autonomy levels
+W7162021802,1,PASS,multi-agent governance verification
+W7162260352,1,PASS,agentic governance gaps
+W7162291095,1,PASS,agent trace assurance
+W7162504461,1,EXCLUDE,E2
+W7162528785,1,PASS,agentic governance architecture
+W7162792660,1,PASS,agent liability governance
+W7163048557,1,PASS,agent delegated autonomy
+W7163351176,1,PASS,agent risk governance
+W7163587277,1,PASS,agent runtime audit
+W7163752170,1,PASS,enterprise agent governance
+W7163825430,1,PASS,agentic governance architecture
+W7163988002,1,PASS,agent runtime measurement
+W7164575945,1,PASS,agentic AIOps governance
+W7165034497,1,PASS,agent knowledge ingestion safety
+W7165127819,1,PASS,agent AI Act compliance
+W7165297346,1,PASS,multi-agent governance reliability
+W7165566496,1,PASS,agent human accountability
+W7166496103,1,PASS,agent oversight banking
+W7167251632,1,PASS,agent CI/CD containment
+W7167493359,1,PASS,agent runtime monitoring
+W7167595295,1,EXCLUDE,E2
+W7167602063,1,PASS,agent autonomy framework
+W7167796477,1,PASS,agent governance disclosure
+W7167937572,1,EXCLUDE,E3
+W7168014535,1,PASS,agent accountability
+W7168107218,1,PASS,agent accountability
+W7168814097,1,PASS,human-AI agent governance
+W7169597224,1,PASS,agentic data architecture
+W7169857719,1,PASS,LLM agent governance
+W7169872934,1,EXCLUDE,E2
+W7170058791,1,PASS,agent authentication control
+W7171235962,1,PASS,multi-agent regulatory framework
+W7171616716,1,PASS,agent governance separation
+W7171617993,1,PASS,agent runtime governance
+W7171627681,1,PASS,agent internal controls
+W7171648742,1,PASS,agent HITL governance
+W7171653048,1,PASS,agent governance architecture
+W7171657203,1,PASS,agent execution authority
+W7171673037,1,PASS,agent tool governance
+W7171677045,1,PASS,agent decision governance
+W7171686057,1,PASS,agentic governance uncertain
+W7171690552,1,PASS,agent continuous auditing
+W7171700238,1,PASS,agent HITL control
+W7171705025,1,PASS,agent risk scoring
+W7171708711,1,PASS,agent governance architecture
+W7171713967,1,PASS,agent human governance
+W7171720151,1,PASS,agent governance soundness
+W7171966125,1,PASS,agent runtime governance
+W7171982315,1,PASS,agent governance-by-design
+W7172229529,1,PASS,agent bounded autonomy
+W7172231021,1,PASS,agent deployer governance
+W7172274336,1,EXCLUDE,E2
+W7172382961,1,PASS,agent authority governance
+W7172501091,1,EXCLUDE,E3
+W7196962863,1,PASS,zero-trust agent governance
+W7196993022,1,PASS,agents over enterprise data
+W7197011606,1,PASS,analytics agents controls
+W7202175642,1,EXCLUDE,E2
+W7202367719,1,PASS,agent autonomy constraints
+W7203532626,1,PASS,agent controlled autonomy
+W7203571824,1,PASS,agent governance-by-design
+W7203710082,1,PASS,agentic architectures governance
+W7204154236,1,PASS,agent autonomy governance
+W7204193600,1,PASS,LLM agent memory governance
+W7204220726,1,PASS,agent accountability governance
+W7204228438,1,EXCLUDE,E3
+W7204252415,1,PASS,agent audit accountability
+W7204596587,1,PASS,agent delegation control
+W7204665420,1,PASS,agents in data trusts
+W7204727763,1,PASS,agent deployment governance
+W7204924722,1,PASS,agent decision audit
+W7204924795,1,PASS,agent incident accountability
+W7207621597,1,PASS,agent payments assurance
+W7207733689,1,PASS,agentic cloud governance
+W7212464809,1,PASS,multi-agent security auditability
+W7212843833,1,PASS,agent testing failures
+W7213244519,1,PASS,agent certification
+W7213268716,1,PASS,agent runtime governance evidence
+W7213435453,1,PASS,agent autonomy allocation
+W7213506166,1,PASS,agent audit trail
+W7213535576,1,PASS,agent authorization
+W7213558715,1,PASS,enterprise agent governance
+W7213899643,1,PASS,LLM agent authority
+W7213906402,1,PASS,agent interruptibility
+W7214091195,1,PASS,agent human oversight
+W7214094458,1,PASS,agentic governance toolkit
+W7214112326,1,PASS,DevSecOps agent governance
+W7214346234,1,PASS,agent governance framework
+W7214519756,1,EXCLUDE,E3
+W7214524565,1,EXCLUDE,E4
+W7214542833,1,EXCLUDE,E4
+W7214558502,1,EXCLUDE,E3
+W7214560108,1,EXCLUDE,E3
+W7214601661,1,EXCLUDE,E2
+W7214691398,1,PASS,agent AI Act accountability
+W7214742450,1,PASS,agent autonomy boundaries
+W7215690187,1,PASS,agentic governance uncertain
+W7220373613,1,PASS,agent policy-as-code
+W7220382826,1,PASS,agent monitoring governance
+W7220837018,1,PASS,agent accountability boards
+W7221141678,1,PASS,agent identity propagation
+W7221233268,1,EXCLUDE,E3
+W7221510720,1,PASS,agentic governance survey
+W7221567108,1,PASS,process automation autonomy
+W7221772943,1,PASS,agent governance architecture
+W7221805874,1,PASS,multi-agent ERP governance
+W7221925226,1,PASS,agent governance simulation
+W7222405865,1,PASS,explainable agentic governance
+W7222411884,1,PASS,governance-aware agentic framework
+W7222453271,1,PASS,MCP agent risk governance
+W7222787820,1,PASS,agent governance benchmark
+W7223162612,1,PASS,agent AI Act compliance
+W7223220727,1,PASS,tiered agent autonomy
+W7223349164,1,PASS,agent action governance
+W7223372476,1,PASS,auditable agentic AI
+W7223452204,1,PASS,agentic regulatory challenges
+W7224222674,1,PASS,agentic compliance automation
+W7224419745,1,PASS,agent autonomy benchmark
+W7224992949,1,PASS,agent execution governance
+W7225094687,1,PASS,agent governance orchestration
+W7225099809,1,PASS,agentic testing accountability
+W7225121455,1,PASS,agentic automation governance
+W7225125257,1,PASS,agent autonomy measurement
+W7225655415,1,PASS,progressive agent autonomy
+W7225734919,1,PASS,agent identity security
+W7225778052,1,PASS,principal-agent governance
+W7225812274,1,PASS,runtime governance evaluation
+W7226027951,1,PASS,cloud agent governance
+W7234203265,1,PASS,agentic governance uncertain
+W7234670780,1,PASS,agentic RPA governance
+W7237136637,1,PASS,agent security governance survey
+W7240061932,1,EXCLUDE,E2
+W7240263250,1,PASS,agent authorization accountability
+W7117894691,1,PASS,agent behavioral monitoring
+W7130855504,1,PASS,agentic governance uncertain
+W7117556123,1,PASS,multi-agent risk governance
+W7159835197,1,PASS,agentic governance uncertain
+W7197185364,1,EXCLUDE,E2
+W7117453227,1,PASS,agentic architecture governance
+W7117588442,1,PASS,agent legal governance
+W7166642301,1,PASS,agentic autonomy uncertain
+W7117450167,1,PASS,governance uncertain
+W7134978477,1,PASS,agent policy governance
+W7147395135,1,PASS,LLM agent security governance
+W7119491132,1,PASS,agent autonomy quantification
+W7123357338,1,PASS,agentic control planes
+W7116676178,1,PASS,scoped agent authority
+W7160062337,1,EXCLUDE,E3
+W4417521633,1,EXCLUDE,E2
+W7116075625,1,PASS,agentic governance framework
+W4417325425,1,PASS,agentic oversight accountability
+W7127232097,1,PASS,agentic autonomy design
+W7123405959,1,PASS,enterprise agent architecture
+W7114772046,1,PASS,agentic safety governance
+W7160378778,1,EXCLUDE,E2
+W7108475821,1,PASS,agentic regulatory reform
+W4416955380,1,PASS,agentic RAG evaluation
+W4417025163,1,PASS,agentic assurance governance
+W7108315649,1,PASS,agentic autonomy uncertain
+W7125913323,1,PASS,agent auditing accountability
+W7162465342,1,PASS,agentic governance twin
+W7163171226,1,PASS,agentic cloud governance
+W4416954985,1,PASS,agent governance interfaces
+W7124145696,1,PASS,agent human oversight
+W7215221436,1,PASS,agentic autonomy interpretability
+W4416801322,1,EXCLUDE,E2
+W4416801328,1,EXCLUDE,E2
+W7154381813,1,PASS,agent policy-as-code
+W7106233827,1,PASS,agent rollback autonomy
+W4416415109,1,EXCLUDE,E2
+W7106322598,1,PASS,agentic lakehouse governance
+W7125632305,1,EXCLUDE,E2
+W7133482980,1,EXCLUDE,E3
+W7123342569,1,PASS,agent IT governance
+W7117456069,1,PASS,agentic systems governance
+W4415937892,1,PASS,enterprise agent governance
+W4415800106,1,EXCLUDE,E2
+W7160306387,1,PASS,agent audit trail HITL
+W7240030570,1,EXCLUDE,E2
+W7159766247,1,PASS,agent security trust
+W4416662102,1,EXCLUDE,E4
+W7221572615,1,PASS,agent cloud operations
+W4415115236,1,EXCLUDE,E2
+W4416330290,1,PASS,LLM agent privacy trust
+W7123706938,1,PASS,agent auditability governance
+W4414828867,1,PASS,agentic systems review
+W4414527104,1,PASS,agentic autonomy uncertain
+W4414527943,1,PASS,agent identity governance
+W4414550791,1,PASS,agentic AI governance
+W4414550848,1,PASS,agentic autonomy evolution
+W4415382803,1,PASS,agent risk controls
+W7220245548,1,PASS,agent autonomy dynamics
+W4416268582,1,PASS,agent policy guardrails
+W4414537640,1,PASS,agentic governance tools
+W4414513303,1,PASS,agentic governance interoperability
+W4414942735,1,PASS,agentic policy-as-code compliance
+W7216165277,1,PASS,agentic governance challenges
+W4414365039,1,PASS,agentic governance regulation
+W7236068591,1,PASS,agentic infrastructure governance
+W4416259122,1,EXCLUDE,E2
+W4414263322,1,PASS,agent autonomy
+W4416259101,1,EXCLUDE,E2
+W4414133540,1,PASS,agent threat governance review
+W4414074592,1,PASS,agentic regulation
+W4414008459,1,PASS,agent governance regulation
+W4413880655,1,PASS,agentic security governance
+W4414403719,1,EXCLUDE,E1
+W4413807944,1,PASS,agent governance processes
+W4413216892,1,PASS,agent autonomy alignment
+W7217677966,1,PASS,agentic MLOps control plane
+W7135167886,1,EXCLUDE,E2
+W4414463276,1,EXCLUDE,E2
+W7112290402,1,PASS,agent governance system
+W4413053015,1,PASS,agentic IT governance
+W4415190846,1,PASS,runtime agent governance
+W4417101730,1,PASS,agent identity governance
+W4414134052,1,PASS,agentic AI governance
+W4416553137,1,EXCLUDE,E2
+W7219941118,1,PASS,agent oversight autonomy
+W7237349370,1,PASS,agentic workflow governance
+W4412670936,1,PASS,agent autonomy measurement
+W7223199533,1,PASS,agent access governance
+W4414888113,1,PASS,agent autonomy control
+W4414590446,1,EXCLUDE,E2
+W4413268304,1,EXCLUDE,E2
+W4414514866,1,PASS,agentic accounting processes
+W4415162365,1,PASS,agentic LLM governance
+W4411642126,1,EXCLUDE,E3
+W4415111841,1,PASS,agent autonomy levels
+W4412950302,1,PASS,agentic identity governance
+W4410988410,1,PASS,MCP agent governance
+W4411043545,1,PASS,agentic IT operations
+W4410905562,1,PASS,agent autonomy levels
+W4416046397,1,PASS,agent governance guide
+W4410348899,1,EXCLUDE,E1
+W4417079393,1,PASS,decentralized agent governance
+W4410451132,1,PASS,agentic enterprise autonomy
+W4409637697,1,PASS,agent governance-by-design
+W4414829884,1,PASS,agent autonomy evaluation
+W4411608571,1,PASS,agentic autonomy collaboration
+W7215034241,1,EXCLUDE,E1
+W7239816615,1,PASS,agents over enterprise data
+W7123940404,1,PASS,agentic architecture governance
+W4409143698,1,PASS,agent accountability
+W4409742514,1,EXCLUDE,E3
+W4410029150,1,PASS,agentic AI Act
+W4410111881,1,PASS,agent liability
+W4410294045,1,EXCLUDE,E3
+W4413591848,1,EXCLUDE,E1
+W4414687526,1,PASS,agent governance stack
+W4415152404,1,PASS,agent responsibility
+W4416436704,1,PASS,agent accountability compliance
+W4416640414,1,PASS,agent governance-as-code
+W4417043241,1,PASS,agent governance architecture
+W4417043380,1,PASS,agent smart contract governance
+W4417058805,1,PASS,agent policy-as-code
+W4417276218,1,PASS,agentic AI Act
+W7105804574,1,PASS,agentic AI Act
+W7108326662,1,PASS,multi-agent risk governance
+W7108478868,1,PASS,agentic architecture autonomy
+W7110947129,1,PASS,agentic CI/CD pipelines
+W7114906097,1,PASS,agent policy engine
+W7116090464,1,EXCLUDE,E3
+W7117676542,1,PASS,agent governance security
+W7117724783,1,PASS,agentic internet governance
+W7118990336,1,PASS,LLM agent security
+W7162326747,1,PASS,governance-constrained agents
+W7171860679,1,PASS,agent human oversight
+W7164512356,1,PASS,agentic security governance
+W7104022734,1,PASS,agentic governance controls
+W4404008845,1,PASS,agentic AIOps
+W4403378640,1,PASS,agentic governance framework
+W4402159931,1,PASS,LLM agent assistant
+W4399712723,1,PASS,agent policy sandbox
+W7217771727,1,EXCLUDE,E1
+W4385950405,1,EXCLUDE,E1
+W4399865463,1,EXCLUDE,E1
+W7142026504,1,PASS,agents in data governance
+W7217363509,1,PASS,agentic compliance
+W7111489995,1,EXCLUDE,E1
+W7236501650,1,EXCLUDE,E2
+W4385428284,1,EXCLUDE,E1
+W4377823426,1,EXCLUDE,E1
+W4386297149,1,EXCLUDE,E5
+W4313890848,1,EXCLUDE,E1
+W4290830340,1,EXCLUDE,E1
+W4297033903,1,EXCLUDE,E1

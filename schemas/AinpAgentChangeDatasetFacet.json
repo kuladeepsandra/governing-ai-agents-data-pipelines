@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/spec/facets/1-0-0/AinpAgentChangeDatasetFacet.json",
+  "$defs": {
+    "AinpAgentChangeDatasetFacet": {
+      "description": "What an agent change did, or tried to do, to an output dataset. Lifecycle operations (ALTER, DROP, ...) and dataset versions use the standard lifecycleStateChange and version facets.",
+      "allOf": [
+        { "$ref": "https://openlineage.io/spec/2-0-2/OpenLineage.json#/$defs/DatasetFacet" },
+        {
+          "type": "object",
+          "required": ["applied", "effectiveRiskTier", "validation", "rollback"],
+          "properties": {
+            "applied": { "type": "boolean" },
+            "effectiveRiskTier": { "enum": ["low", "medium", "high"] },
+            "declaredRiskTier": { "enum": ["low", "medium", "high"] },
+            "columns": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["name"],
+                "properties": {
+                  "name": { "type": "string" },
+                  "prior": { "type": ["string", "null"] },
+                  "new": { "type": ["string", "null"] }
+                }
+              }
+            },
+            "contractVersion": { "type": "string" },
+            "validation": {
+              "type": "object",
+              "required": ["contracts"],
+              "properties": {
+                "contracts": { "enum": ["pass", "fail", "not_run"] },
+                "canary": { "enum": ["pass", "fail", "not_run"] },
+                "attestedBy": { "type": "string" },
+                "actionDigest": { "type": "string" }
+              }
+            },
+            "rollback": {
+              "type": "object",
+              "required": ["planId"],
+              "properties": {
+                "planId": { "type": "string" },
+                "priorVersion": { "type": "string" }
+              }
+            }
+          }
+        }
+      ],
+      "type": "object"
+    }
+  },
+  "type": "object",
+  "properties": {
+    "ainp_agentChange": { "$ref": "#/$defs/AinpAgentChangeDatasetFacet" }
+  }
+}
