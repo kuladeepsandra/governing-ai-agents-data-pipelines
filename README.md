@@ -5,7 +5,7 @@ production data platforms (K. Sandra, A. Ramesh Kumar, T. Gankidi, K. Bhusanurma
 P. Maganur), submitted for publication, 2026.
 
 The repository contains every checkable artefact described in the paper: the three
-agent-aware OpenLineage facets, the events of the evaluation scenario, the autonomy-gate
+agent-aware OpenLineage facets, the events of the demonstration scenario, the autonomy-gate
 policy and its tests, the forensic queries, and a script that executes them.
 
 ## Contents
@@ -43,7 +43,7 @@ python dedup_and_match.py
 python finalize.py          # needs the screening decision files
 ```
 
-Results reported in the paper (OPA 1.23.0, SQLite 3.53.4, run 29 November 2026, release 1.0.0):
+Results reported in the paper (OPA 1.23.0, SQLite 3.53.4, run 29 November 2026, release 1.0.1):
 
 - all 23 facet instances in ten scenario events and two probe events are valid, and the malformed and incomplete probes are rejected;
 - Q1 to Q4 return their expected rows, and Q3 reports each of the three probes exactly once, with its reason;

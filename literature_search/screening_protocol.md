@@ -4,7 +4,7 @@ The review question is the paper's research question. What architectural compone
 
 ## Inclusion criteria
 
-A record is **INCLUDED** when it is a scholarly work (paper, preprint, thesis, standard, or technical report), published 2022–2026, that substantively addresses at least one of the following:
+A record is **INCLUDED** when it is a scholarly work (paper, preprint, thesis, standard, or technical report), published 2022 to 2026, that substantively addresses at least one of the following:
 
 - **SQ1.** LLM or AI agents performing data work: data management, data engineering, ETL/ELT, text-to-SQL, data pipelines, data preparation, data analysis, or data governance tasks.
 - **SQ2.** Observability, tracing, lineage, or provenance of LLM or AI agents and their actions.
@@ -12,19 +12,19 @@ A record is **INCLUDED** when it is a scholarly work (paper, preprint, thesis, s
 
 ## Exclusion criteria
 
-A record is **EXCLUDED** when any of the following applies. Each code says why.
+A record is **EXCLUDED** when any of the following applies.
 
 | Code | Reason |
 |---|---|
 | E1 off-topic | "Agent" or "agentic" in another sense: agent-based modelling, chemical/biological agents, insurance or travel agents, human agency, agentic in philosophy or education with no AI-agent systems. Or the topic terms are in another sense: cell lineage, art provenance, and so on. |
-| E2 domain | AI agents applied in a domain unrelated to data platforms (for example clinical care, robotics hardware, games, marketing), with no contribution to SQ1–SQ3 that transfers to data systems. |
+| E2 domain | AI agents applied in a domain unrelated to data platforms (for example clinical care, robotics hardware, games, marketing), with no contribution to SQ1 to SQ3 that transfers to data systems. |
 | E3 general governance | General AI policy, ethics or society commentary that does not address agents acting in systems (for example opinion pieces on AI regulation). |
 | E4 not scholarly | Editorial, news item, book review, abstract only, erratum, or paratext. |
 | E5 language | Not in English. |
 
 ## Procedure
 
-1. **Stage 1, title screening.** Every deduplicated record is judged on its title. A record with a plausibly relevant title, or an uncertain one, passes to Stage 2. A record is excluded at this stage only when its title clearly meets E1–E5.
+1. **Stage 1, title screening.** Every deduplicated record is judged on its title. A record with a plausibly relevant title, or an uncertain one, passes to Stage 2. A record is excluded at this stage only when its title clearly meets E1 to E5.
 2. **Stage 2, abstract screening.** Every record that passed Stage 1 is judged on its title and abstract. When OpenAlex has no abstract, the title decides, and the reason column says `no abstract`.
 3. **Recording.** Every decision is written to `screening_decisions.csv` with record id, stage, decision and reason code.
 

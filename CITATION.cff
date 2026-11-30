@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these artefacts, please cite this software archive."
 title: "AI-Native Data Platforms: supplementary artefacts (agent-aware lineage facets, autonomy-gate policy, forensic queries)"
 type: software
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-11-29"
 license: MIT
 authors:
